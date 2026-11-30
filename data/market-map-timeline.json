@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-30",
   "products": [
     {
       "id": "dots",
@@ -1000,8 +1000,7 @@
       "logo": "/logos/map/midas.webp",
       "mapped": true,
       "first": "2026-11",
-      "closed": null,
-      "availability": "Waitlist"
+      "closed": null
     },
     {
       "id": "slashy",
@@ -2091,8 +2090,7 @@
       "logo": "/logos/map/roundtable.webp",
       "mapped": true,
       "first": "2026-10",
-      "closed": null,
-      "availability": "Invite-only"
+      "closed": null
     },
     {
       "id": "picnic",

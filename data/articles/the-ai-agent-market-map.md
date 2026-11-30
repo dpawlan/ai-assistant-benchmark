@@ -2,10 +2,10 @@
 title: "The AI Agent Market Map: 318 Products to Know"
 dek: "A directory of AI assistants, specialized agents, and the infrastructure behind them. Find product descriptions, websites, and X accounts where available."
 date: 2026-11-23
-updated: 2026-11-28
+updated: 2026-11-30
 author: David Pawlan
 kind: Market map
-hero: /images/articles/ai-agent-market-map-eefde1a88e.png
+hero: /images/articles/ai-agent-market-map-fbcd57b787.png
 ---
 
 V3 maps 318 AI products across 14 categories. Replies and quote posts surfaced 24 additions, including the teams building tools to coordinate agents and marketplaces where agents can take on paid work. We also added Bitrefill’s agent commerce connector.
@@ -56,7 +56,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[The Shadow](https://theshadow.io/)** — Shadow, your personal assistant for real life: bookings, shopping and everyday to-dos. · [@get_shadow_ai](https://x.com/get_shadow_ai)
 - **[Today](https://today.ai/)** — A proactive assistant that uses personal context to anticipate tasks. · [@TodayAIofficial](https://x.com/TodayAIofficial)
 - **[aila](https://www.myai.la/)** — An Istanbul lifestyle assistant that handles requests with your approval.
-- **[Airtap](https://airtap.ai/)** — Invite-only personal AI that operates real phone apps over chat. · [@airtap_ai](https://x.com/airtap_ai)
+- **[Airtap](https://airtap.ai/)** — Personal AI that operates real phone apps over chat. · [@airtap_ai](https://x.com/airtap_ai)
 - **[Doti](https://heydoti.co/)** — The AI assistant you can text, in iMessage and RCS. · [@heydoti](https://x.com/heydoti)
 - **[Faff](https://usefaff.com/)** — A WhatsApp assistant for life admin in India. · [@usefaff](https://x.com/usefaff)
 - **[Familiar](https://withfamiliar.ai/)** — A proactive personal AI agent.
@@ -86,7 +86,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[wiive](https://wiive.it/)** — An early personal agent that learns preferences and coordinates decisions with other people’s agents. · [@wiiveai](https://x.com/wiiveai)
 - **[rabbit OS3](https://rabbit.tech/)** — A personal agent operating system for carrying out tasks across the web and connected devices. · [@rabbit_hmi](https://x.com/rabbit_hmi)
 - **[Comma](https://comma.surf/)** — An open-source, always-on personal agent available across desktop, web, and mobile. · [@CommaAgents](https://x.com/CommaAgents)
-- **[Ira](https://ira.so/)** — An invite-only personal assistant for email, bookings, shopping, and calls. · [@iradotso](https://x.com/iradotso)
+- **[Ira](https://ira.so/)** — A personal assistant for email, bookings, shopping, and calls. · [@iradotso](https://x.com/iradotso)
 - **[Nemo](https://heynemo.ai/)** — Telegram assistant for everyday tasks, reminders, and creating images and video. *Beta.* · [@HeyNemoAI](https://x.com/HeyNemoAI)
 - **[Toqi](https://www.toqi.life/)** — Personal assistant from Prosus for email, reminders, calendars, and family admin. · [@toqi_ai](https://x.com/toqi_ai)
 - **[Kaval](https://kaval.chat/)** — WhatsApp assistant for managing bookings, reminders, and everyday errands. · [@AskKaval](https://x.com/AskKaval)
@@ -127,7 +127,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Conviction](https://www.convictiontrade.ai/)** — Describe a trading idea; an AI agent backtests it, monitors the market and trades. · [@tryconviction](https://x.com/tryconviction)
 - **[Instinct.xyz](https://instinct.xyz/)** — Trading intelligence with agents that monitor markets and find trades 24/7. · [@instinct_xyz](https://x.com/instinct_xyz)
 - **[Blue Agent](https://blueagent.dev/)** — An agent on Base for market research, onchain tools, and transactions users approve. · [@blueagent_](https://x.com/blueagent_)
-- **[Midas](https://heymidas.ai/)** — Personal investing agent for tracking portfolios and researching stocks and crypto. *Waitlist.* · [@heyMidasAI](https://x.com/heyMidasAI)
+- **[Midas](https://heymidas.ai/)** — Personal investing agent for tracking portfolios and researching stocks and crypto. · [@heyMidasAI](https://x.com/heyMidasAI)
 
 ## Email & calendar
 
@@ -137,7 +137,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Prio](https://prio.sh/)** — AI chief of staff and personal agent for founders and CEOs. · [@useprio](https://x.com/useprio)
 - **[Skej](https://skej.com/)** — Assistant in email, SMS and Slack that schedules, drafts and follows up. · [@ccskej](https://x.com/ccskej)
 - **[Howie](https://howie.com/)** — A calendar assistant that schedules meetings through email and text. · [@howie_ai](https://x.com/howie_ai)
-- **[Hachi](https://hachi.im/)** — A proactive inbox that prepares research, files, and replies across messaging channels; currently on a waitlist. · [@HachiHQ](https://x.com/HachiHQ)
+- **[Hachi](https://hachi.im/)** — A proactive inbox that prepares research, files, and replies across messaging channels. · [@HachiHQ](https://x.com/HachiHQ)
 
 ## Multiplayer & group chat
 
@@ -257,7 +257,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Paperclip](https://paperclip.ing/)** — Open-source control plane for assigning work, tracking costs, and running teams of AI agents. · [@papercliping](https://x.com/papercliping)
 - **[Multica](https://multica.ai/)** — Workspace for assigning, tracking, and reviewing work across people and coding agents. · [@MulticaAI](https://x.com/MulticaAI)
 - **[OpenAgents](https://openagents.org/)** — Open-source workspace and SDK for people and agents to collaborate in shared threads and files. · [@OpenAgentsAI](https://x.com/OpenAgentsAI)
-- **[Roundtable](https://roundtable.bot/)** — Shared workspace that lets one assistant coordinate other agents, tools, and project context. *Invite-only.* · [@roundtable_bot](https://x.com/roundtable_bot)
+- **[Roundtable](https://roundtable.bot/)** — Shared workspace that lets one assistant coordinate other agents, tools, and project context. · [@roundtable_bot](https://x.com/roundtable_bot)
 - **[Picnic](https://agentpicnic.com/)** — Control plane for giving multiple agents shared context and access to tools with permissions. · [@agentpicnic](https://x.com/agentpicnic)
 - **[Lemongraph](https://www.lemongraph.dev/)** — Shared context and priorities for agents, drawn from your meetings, messages, and tasks. · [@withlemongraph](https://x.com/withlemongraph)
 - **[OrcBots](https://orcbots.com/)** — Local-first workspace for coordinating coding agents across parallel Git worktrees. *Announced.* · [@orcbots](https://x.com/orcbots)

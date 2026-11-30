@@ -973,7 +973,7 @@
     "name": "Airtap",
     "website": "https://airtap.ai/",
     "category": "Consumer personal assistants",
-    "description": "Invite-only personal AI that operates real phone apps over chat.",
+    "description": "Personal AI that operates real phone apps over chat.",
     "mapped": true,
     "events": [
       {
@@ -7372,7 +7372,7 @@
     "name": "Ira",
     "website": "https://ira.so/",
     "category": "Consumer personal assistants",
-    "description": "An invite-only personal assistant for email, bookings, shopping, and calls.",
+    "description": "A personal assistant for email, bookings, shopping, and calls.",
     "mapped": true,
     "events": [
       {
@@ -7509,7 +7509,7 @@
     "name": "Hachi",
     "website": "https://hachi.im/",
     "category": "Email & calendar",
-    "description": "A proactive inbox that prepares research, files, and replies across messaging channels; currently on a waitlist.",
+    "description": "A proactive inbox that prepares research, files, and replies across messaging channels.",
     "mapped": true,
     "events": [
       {
@@ -7651,8 +7651,7 @@
       }
     ],
     "research_status": "events_verified",
-    "research_note": "Public CLI release verified. Earliest workspace availability remains open.",
-    "availability": "Invite-only"
+    "research_note": "Public CLI release verified. Earliest workspace availability remains open."
   },
   {
     "id": "picnic",
@@ -7956,8 +7955,7 @@
       }
     ],
     "research_status": "events_verified",
-    "research_note": "Original launch may precede the earliest documented milestone.",
-    "availability": "Waitlist"
+    "research_note": "Original launch may precede the earliest documented milestone."
   },
   {
     "id": "supernormal",

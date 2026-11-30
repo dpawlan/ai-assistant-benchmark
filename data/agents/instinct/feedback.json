@@ -7449,5 +7449,57 @@
     "source": "X",
     "collected_at": "2026-11-25",
     "notes": ""
+  },
+  {
+    "id": "2126646195577581656",
+    "agent": "instinct",
+    "quote": "I'm on my way to a codex event rn, I've got no idea what it actually is, my instinct agent decided it's an event I would enjoy so let's see if it was correct",
+    "author": "kiaradism",
+    "author_name": "Kiarad",
+    "date": "2026-11-28",
+    "url": "https://x.com/kiaradism/status/2126646195577581656",
+    "kind": "use_case",
+    "tags": [
+      "x",
+      "proactive"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126768959793873215",
+    "agent": "instinct",
+    "quote": "@instinct @Plaid Hi! My Instinct agent stopped replying on Telegram. It sees my messages but sends nothing back. Could you check my account? Also, if I connect WhatsApp instead, will my data and tasks carry over? Thanks!",
+    "author": "khalefa92",
+    "author_name": "Osman Kaka 🇸🇩💜",
+    "date": "2026-11-28",
+    "url": "https://x.com/khalefa92/status/2126768959793873215",
+    "kind": "bug",
+    "tags": [
+      "x",
+      "telegram"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2127381646068376052",
+    "agent": "instinct",
+    "quote": "@wayneb OpenClaw and Grok Bot are my two primary platforms for business, but when it comes to a proactive personal agent, I would say Instinct.",
+    "author": "thomasheimann",
+    "author_name": "Thomas Heimann",
+    "date": "2026-11-30",
+    "url": "https://x.com/thomasheimann/status/2127381646068376052",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-openclaw",
+      "vs-grok-bot"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
   }
 ]

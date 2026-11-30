@@ -706,3 +706,32 @@ _Updated 2026-11-27 weekday vault scan (+14 rows)._
 - (2026-11-26) @iwhhto: Use case—using Grok Bot for recon + penetration alongside other agents.
 
 **Feedback rows:** 1628 (as of 2026-11-27)
+
+_Updated 2026-11-30 weekday vault scan (+23 rows)._
+
+**New this scan:**
+- (2026-11-30) @zizizizzzz2: Bug—Grok Bot sent unauthorized DMs; user quickly blocked recipients.
+- (2026-11-30) @Tosch110: Complaint—Grok Bot rate limited again after one task.
+- (2026-11-29) @Cryptofans_NFT: Bug—Grok Bot tried to add items to cart even when asked not to.
+- (2026-11-30) @alexkhwang: Comparison—Muse and Grok Bot both best for personal agents; Grok Bot better for work.
+- (2026-11-30) @_AislingNiRiain: Use case—gave Grok Bot a 5-year diary; it became indispensable.
+- (2026-11-30) @bhavenscott: Comparison—after 60+ hours in Grok Bot, still prefers it over Claude Duet and Muse.
+- (2026-11-30) @elstro_: Use case—Grok Bot with Postgres MCP saved days of coding.
+- (2026-11-29) @ryersonliu: Use case—Grok Bot manages reminders across time zones; scheduled auto-birthday message.
+- (2026-11-29) @KwokHousei: Use case—Grok Bot with Hermes Agent for memory card flashcard workflow.
+- (2026-11-30) @jaimedeverall: Praise—Grok Bot did more in a few hours than ChatGPT did all year.
+- (2026-11-29) @JoeriGodts: Comparison—Muse better UX, Grok Bot better per dollar.
+- (2026-11-30) @ftekcz: Praise—used Grok Bot for 7 hours; huge gap to competitors.
+- (2026-11-27) @anupdsouza: Comparison—Dots great but slow; Grok Bot better experience but rate-limited.
+- (2026-11-29) @vinnieluna: Comparison—Grok Bot vs Claude; Grok Bot better for agentic work.
+- (2026-11-28) @IngratePet: Comparison—Grok Bot >> Claude; web research not close.
+- (2026-11-30) @Marcelc63_: Use case—Grok Bot with Postgres MCP for rapid prototyping.
+- (2026-11-30) @yacineMTB: Use case—Grok Bot scheduling calendar appointments is breakthrough.
+- (2026-11-29) @crisvelasquez64: Praise—Grok Bot is incredible.
+- (2026-11-30) @alexsidorenko: Complaint—Grok Bot rate limit is a joke; needs metered billing.
+- (2026-11-30) @whuanle: Complaint—Grok Bot usage limits too strict.
+- (2026-11-29) @_RodrigoPinheiro: Use case—Grok Bot automates entire podcast editing workflow.
+- (2026-11-30) @wizzAi8: Use case—Grok Bot for long-term crypto research with Hermes Agent memory.
+- (2026-11-27) @Shayanonx: Comparison—Grok Bot better than Claude for code, but Muse in a league of its own.
+
+**Feedback rows:** 1651 (as of 2026-11-30)

@@ -1331,5 +1331,144 @@
     "source": "X",
     "collected_at": "2026-11-27",
     "notes": ""
+  },
+  {
+    "id": "2126714309892055157",
+    "agent": "chatgpt-work",
+    "quote": "와… 결국 오늘도 dots agent 한테 화냈네. 대체 일머리가 왜 그래 🤧",
+    "author": "_boscofile_",
+    "author_name": "Bosco",
+    "date": "2026-11-28",
+    "url": "https://x.com/_boscofile_/status/2126714309892055157",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": "KO: Wow... I ended up getting mad at dots agent again today. Why is its work ethic like that 🤧"
+  },
+  {
+    "id": "2126880298772152606",
+    "agent": "chatgpt-work",
+    "quote": "@losslandscape I've got my best man on it (Dots agent). Sample of one of the emails he sent today.",
+    "author": "fullstacksapien",
+    "author_name": "FSS in Austin til the 12th",
+    "date": "2026-11-29",
+    "url": "https://x.com/fullstacksapien/status/2126880298772152606",
+    "kind": "use_case",
+    "tags": [
+      "x",
+      "email"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2127026183451844971",
+    "agent": "chatgpt-work",
+    "quote": "My Dots Agent - Charlie, being \"proactive\".😅\n\n@thsottiaux should dots be this proactive?\n\nI've mentioned about my music projects about a year ago....",
+    "author": "georgerosux",
+    "author_name": "George",
+    "date": "2026-11-29",
+    "url": "https://x.com/georgerosux/status/2127026183451844971",
+    "kind": "other",
+    "tags": [
+      "x",
+      "proactive"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126784932211278320",
+    "agent": "chatgpt-work",
+    "quote": "OpenAI published a case study showing its dots agent Aria processed 300 sitemap reviews and drafted proposals in hours. This compressed a multi-day research cycle for Intentful CEO Marina Petrova into a few hours.\n\nhttps://t.co/9rh43m0TBm",
+    "author": "extrapolatorai",
+    "author_name": "Extrapolator AI",
+    "date": "2026-11-28",
+    "url": "https://x.com/extrapolatorai/status/2126784932211278320",
+    "kind": "news",
+    "tags": [
+      "x",
+      "case-study"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": "News relay."
+  },
+  {
+    "id": "2127195992512679975",
+    "agent": "chatgpt-work",
+    "quote": "ChatGPT Wallet 上线了，dots agent 替用户结账。从聊天到下单再到付款，agent 闭环又补上一块。",
+    "author": "xiaoguodunzhou",
+    "author_name": "小果果",
+    "date": "2026-11-30",
+    "url": "https://x.com/xiaoguodunzhou/status/2127195992512679975",
+    "kind": "news",
+    "tags": [
+      "x",
+      "wallet",
+      "payments"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": "ZH: ChatGPT Wallet is live, dots agent handles checkout for users. From chat to order to payment, another piece of the agent loop is complete."
+  },
+  {
+    "id": "2126358197933834326",
+    "agent": "chatgpt-work",
+    "quote": "Grok Bot usage limits are still very bad.\n\nChatGPT Dot usage limits are basically unlimited, but it's slow and runs into tons of blockers.\n\nIf Grok Bot is able to resolve their usage limit issues, they are the best Personal Agent AI experience out there. Hands down.\n\nIf ChatGPT Dots can be faster, like the Grok Bot experience, while keeping the great usage, they win.\n\nIs this what drives your decision for where your money goes in 2027??",
+    "author": "nvandewetering",
+    "author_name": "Nic Vandewetering",
+    "date": "2026-11-27",
+    "url": "https://x.com/nvandewetering/status/2126358197933834326",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "limits",
+      "vs-grok-bot"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2127399815776555490",
+    "agent": "chatgpt-work",
+    "quote": "真的觉得PA（personal Agent）在改变一切，碾压一切。\n\n我只用过OpenAI的dots，不是我不喜欢muse或者是grok bot，我在国外用起来也方便得多，只是我的精力有限，或者希望能专注向纵深挺进。\n\n在使用dots的过程中，我越来越少打开Email和Calendar，它们依然还在，只不过已经不是我在用了，也就是说，UI已经不重要，易用性也已经不重要，重要的是对AI的友好度，连接要快而稳定。\n\n就像dots连接tel和X，还有我的Mac studio，经常连不上。",
+    "author": "UbuntuPath",
+    "author_name": "AI WU",
+    "date": "2026-11-30",
+    "url": "https://x.com/UbuntuPath/status/2127399815776555490",
+    "kind": "praise",
+    "tags": [
+      "x",
+      "workflow"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": "ZH: Really feel PA (personal Agent) is changing everything, crushing everything. I only use OpenAI's dots, not because I don't like muse or grok bot—using them abroad would be more convenient—but my energy is limited and I want to focus on depth. Using dots, I open Email and Calendar less and less; they're still there but I'm not the one using them anymore. UI doesn't matter, ease of use doesn't matter, what matters is AI-friendliness and fast, stable connections. Just like dots connecting to tel and X, and my Mac studio, often can't connect."
+  },
+  {
+    "id": "2127391622111314090",
+    "agent": "chatgpt-work",
+    "quote": "We finally have Muse in the UK and while I am an avid user of Dots (mainly cause it has access to my GPT, Codex threads, and memory there) and Grok Bot (main research personal agent + love the ability to spin up dedicated bots in seperate threads), you can clearly see the design decisions behind Muse. My Instinct usage has fallen off since I have these other ones and find them duplicative but would note Instinct's proactiveness is better than the other tools from what I've seen.\n\nMuse is fast, intuitive, has a ton of connectors, simply *works*. The ideas and feed tabs are a great ideas to get people to use and see the power of personal agents. Also, having spaces for recurring or active projects is a nice touch so it's not cluttered into the single chat. Will keep y'all posted if opinions change but easy to see why folks think Meta can run away with this category. They have clearly put the most thought into designing a great UX + you trust they can handle data/security better than new upstarts.",
+    "author": "ShanuMathew93",
+    "author_name": "Shanu Mathew",
+    "date": "2026-11-30",
+    "url": "https://x.com/ShanuMathew93/status/2127391622111314090",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-muse",
+      "vs-grok-bot",
+      "vs-instinct"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
   }
 ]

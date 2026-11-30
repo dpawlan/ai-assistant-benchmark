@@ -176,3 +176,17 @@ _Updated 2026-11-27 weekday vault scan (+4 rows)._
 - (2026-11-26) @Ionkosm: Other—needs flowchart to understand ChatGPT/Work/Codex naming confusion.
 
 **Feedback rows:** 73 (as of 2026-11-27)
+
+_Updated 2026-11-30 weekday vault scan (+8 rows)._
+
+**New this scan:**
+- (2026-11-28) @_boscofile_: Complaint—got mad at Dots agent again; poor work ethic.
+- (2026-11-29) @fullstacksapien: Use case—Dots agent sending emails; sample shown.
+- (2026-11-29) @georgerosux: Other—Dots agent Charlie being too proactive; mentioned music from a year ago.
+- (2026-11-28) @extrapolatorai: News—OpenAI case study: Dots agent Aria processed 300 sitemap reviews in hours.
+- (2026-11-30) @xiaoguodunzhou: News—ChatGPT Wallet live; Dots agent handles checkout for users.
+- (2026-11-27) @nvandewetering: Comparison—Dots basically unlimited but slow; Grok Bot better experience but rate-limited.
+- (2026-11-30) @UbuntuPath: Praise—PA changing everything; Dots reducing need for Email/Calendar UI.
+- (2026-11-30) @ShanuMathew93: Comparison—Muse fast and intuitive vs Dots/Grok Bot/Instinct; GPT/Codex memory is plus.
+
+**Feedback rows:** 81 (as of 2026-11-30)

@@ -5645,5 +5645,232 @@
     "source": "X",
     "collected_at": "2026-11-27",
     "notes": ""
+  },
+  {
+    "id": "2126741261516435482",
+    "agent": "hermes-agent",
+    "quote": "@05jetstream I hand off everything to hermes-agent. Regardless of what frontier model, harness, etc. It all goes to my central intelligence hermes-agent.",
+    "author": "alexcovo_eth",
+    "author_name": "Alex C.",
+    "date": "2026-11-28",
+    "url": "https://x.com/alexcovo_eth/status/2126741261516435482",
+    "kind": "use_case",
+    "tags": [
+      "x",
+      "workflow"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126383399615058181",
+    "agent": "hermes-agent",
+    "quote": "When cloud AI goes down, my agents keep working.\n\nHere's the setup:\n\nI swapped the paid coordinator on my main Hermes Agent for Grok Bot.\nHermes Agent is the workforce, 100% locally hosted.\n\nEvery Hermes Agent profile has a /v1 endpoint. Point Grok Bot at it, and it tasks, QAs and improves your local agents.\n\nThe routing:\n• NVIDIA Switchyard sends every job to the right model\n• Nemotron 3.5 Lightning judges each job\n• GLM-5.3-Flash takes the hard work\n• Nemotron 3.5 Super VL takes the fast work\n\nWhen my paid cloud Grok Bot hits its token limits or a policy changes, 90% of my operations stay up. Most of my crons are Hermes Agent crons: minimal cost, no token limits. One small config change and they keep running.\n\nWhat's your fallback when the API goes down?",
+    "author": "JASONMCNAB",
+    "author_name": "JASON MCNAB",
+    "date": "2026-11-27",
+    "url": "https://x.com/JASONMCNAB/status/2126383399615058181",
+    "kind": "use_case",
+    "tags": [
+      "x",
+      "hybrid",
+      "vs-grok-bot"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126831106771026032",
+    "agent": "hermes-agent",
+    "quote": "Hermes-Agent, through USB from my MacBook, installed GrapheneOS on my refurbished Pixel Fold, is setting up the Hermes-Agent app, and is organizing my dock for me.",
+    "author": "vSouthvPawv",
+    "author_name": "sovthpaw",
+    "date": "2026-11-29",
+    "url": "https://x.com/vSouthvPawv/status/2126831106771026032",
+    "kind": "use_case",
+    "tags": [
+      "x",
+      "mobile",
+      "setup"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126358313558573390",
+    "agent": "hermes-agent",
+    "quote": "@witcheer Hermes Agent gets dangerous permissions, full access always, browser use, the works.\n\nOver the last year, all small issues have been ironed out and the rules and skills established have made my Hermes Agent irreplaceable in my workflows.",
+    "author": "o_oNexCrafto_o",
+    "author_name": "Rev",
+    "date": "2026-11-27",
+    "url": "https://x.com/o_oNexCrafto_o/status/2126358313558573390",
+    "kind": "praise",
+    "tags": [
+      "x",
+      "permissions"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126892042316132429",
+    "agent": "hermes-agent",
+    "quote": "Use Gemini Neon 4 High in Hermes Agent and you will absolutely not regret it. Wow I am very very impressed by both Hermes Agent and even more so Neon!\n\n-Franklin",
+    "author": "Franklin_ETH1",
+    "author_name": "Franklin",
+    "date": "2026-11-29",
+    "url": "https://x.com/Franklin_ETH1/status/2126892042316132429",
+    "kind": "praise",
+    "tags": [
+      "x",
+      "gemini-neon"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126808181318013226",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent v0.23.5 just dropped. Here's an easy way to run it.\n\nMy Grok Bot template Hermes is a front end to the Hermes Agent CLI on your computer. It runs your prompts, keeps the CLI updated, and replies with receipts.\n\nhttps://t.co/roJEnW6po2\n\nWhat would you hand it first?",
+    "author": "wikiwayne",
+    "author_name": "Wayne Lowry",
+    "date": "2026-11-28",
+    "url": "https://x.com/wikiwayne/status/2126808181318013226",
+    "kind": "other",
+    "tags": [
+      "x",
+      "release",
+      "vs-grok-bot"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126728657892733039",
+    "agent": "hermes-agent",
+    "quote": "338 PRs in Four Days: What Hermes Agent v0.23.5 Actually Changed\nHermes Agent shipped v0.23.5 on Thanksgiving: 338 merged PRs, 1,262 commits, gateway chats that compact themselves while idle, a read_file that can tail and list, and a plugin preflight that fails fast before the gateway starts. Here's what changed and the two-minute check to run on your install.",
+    "author": "MichaelGannotti",
+    "author_name": "Mike Gannotti 🔳",
+    "date": "2026-11-28",
+    "url": "https://x.com/MichaelGannotti/status/2126728657892733039",
+    "kind": "news",
+    "tags": [
+      "x",
+      "release"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126341361280356468",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent is game of the year",
+    "author": "mxjxn",
+    "author_name": "𝕸𝖆𝖝 𝕵𝖆𝖈𝖐𝖘𝖔𝖓",
+    "date": "2026-11-27",
+    "url": "https://x.com/mxjxn/status/2126341361280356468",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126340655475818751",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent in a Docker Container is like a caffeinated Border Collie in a fenced Yard.",
+    "author": "koehlersimon",
+    "author_name": "Simon Köhler",
+    "date": "2026-11-27",
+    "url": "https://x.com/koehlersimon/status/2126340655475818751",
+    "kind": "other",
+    "tags": [
+      "x",
+      "docker"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126341844623667407",
+    "agent": "hermes-agent",
+    "quote": "@alexcovo_eth @johnrobinsn Not what I mean. I don't need to talk to a CG woman, I have a real one. What I need is to have a persistent Hermes agent on my desktop that I can use there, or on my phone or another computer.",
+    "author": "uncommnephemera",
+    "author_name": "Uncommon Ephemera",
+    "date": "2026-11-27",
+    "url": "https://x.com/uncommnephemera/status/2126341844623667407",
+    "kind": "other",
+    "tags": [
+      "x",
+      "desktop",
+      "mobile"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126325171313381718",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent is getting a full desktop redesign, a Bots Market and a mobile app 🤖\n\nThe roadmap: a marketplace of prebuilt agents where you pick a bot and it becomes your own profile, a mobile app in December, and proactivity as the first step. The redesign lands next week.\n\nThe shareable idea: agents stop being something you build and start being something you choose. Pick one, it's yours, it starts acting on your behalf.",
+    "author": "ianjcam",
+    "author_name": "Ian J Media",
+    "date": "2026-11-27",
+    "url": "https://x.com/ianjcam/status/2126325171313381718",
+    "kind": "news",
+    "tags": [
+      "x",
+      "roadmap",
+      "mobile"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126327067080024307",
+    "agent": "hermes-agent",
+    "quote": "Hermes agent如何节省token的消耗？\n\n月底了，我发现token额度紧张了，去查原因发现有两个我一直没有注意的点导致了额度消耗高却没有实际效益。\n\n1、一直没有/new的习惯，导致每次对话都携带着超过20万的上下文，对话的轮次多，这个消耗是很大的，而且也没必要，很多对话是不相关联的。\n\n怎么解决？其实也很简单，每个话题聊完后/new下。\n作为一个AI的爱好者，我马上想到可以自动化吗？\n是可以的，安装插件hermes-session-reset-policy即可，它的规则是每天 04:00 重置，或者闲置 24 小时重置。\n\n2、将后台的自动整理任务（memory和skill）改为由基础模型（例如sonnet）来处理，这些基础工作没必要用opus等级的。\n\n上面大头是第一点，第二点只占小头。如果你用hermes agent，上面的方法肯定帮到你。\n\n#Hermes  #token",
+    "author": "LuoRayson",
+    "author_name": "北回归线",
+    "date": "2026-11-27",
+    "url": "https://x.com/LuoRayson/status/2126327067080024307",
+    "kind": "other",
+    "tags": [
+      "x",
+      "tokens",
+      "tips"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": "ZH: How to save token consumption in Hermes Agent. Two tips: 1) Use /new after each topic to avoid 200k+ context carryover; can automate with hermes-session-reset-policy plugin. 2) Use base models like Sonnet for background tasks instead of Opus."
+  },
+  {
+    "id": "2126337756309618985",
+    "agent": "hermes-agent",
+    "quote": "My whole AI agent setup after 5 months of trying everything, on one Mac mini M4 Pro (48 GB):\n\n1. Orca as my desk. Worktrees, diffs and terminals, with Claude Code and my bots inside.\n2. Hermes Agent, because it's model agnostic. I can swap the model without touching memory or plugins.\n3. DeepSeek V4 Flash as the default model. 12 of Hermes' 13 side tasks run on it too.\n4. Opus 5.5 only for the hard stuff.\n5. Vision runs locally: deepseek-ocr on Ollama. Images never leave the Mac.\n6. Memory lives outside the agent, in Hindsight, running locally. That's why my agent moved from Hermes to Orca without losing a single memory.\n7. A local backup brain: Qwen3.8 27B in 4-bit (17 GB). Testing Ternary Bonsai 2.5, same size class in 7 GB.\n8. Two safety plugins I wrote: Tenure (undo any file change for 24h) and airlock (nothing gets sent after the agent reads untrusted content).\n\nIf I had to keep one rule: put your agent's memory outside the agent. Models change every month, your memory shouldn't have to.",
+    "author": "otsoa_d",
+    "author_name": "Otsoa",
+    "date": "2026-11-27",
+    "url": "https://x.com/otsoa_d/status/2126337756309618985",
+    "kind": "use_case",
+    "tags": [
+      "x",
+      "setup",
+      "local"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
   }
 ]

@@ -392,3 +392,21 @@ _Updated 2026-11-27 weekday vault scan (+10 rows)._
 - (2026-11-26) @Krystalize_ai: Tip—16GB on M4 mini gets tight; smaller quantized model or cloud model helps.
 
 **Feedback rows:** 195 (as of 2026-11-27)
+
+_Updated 2026-11-30 weekday vault scan (+12 rows)._
+
+**New this scan:**
+- (2026-11-27) @lfayala: Other—shipped openclaw-bee plugin for @bee__computer integration on ClawHub.
+- (2026-11-28) @clawcalldev: Other—origin story of ClawCall; built calling for OpenClaw from a skill file.
+- (2026-11-28) @SOwashington26: Other—OpenClaw running on pocket-sized ESP32 hardware.
+- (2026-11-28) @8Examples: Other—improved phone-call-gateway for OpenClaw with self-improvement loop.
+- (2026-11-28) @hanawo_neki: Complaint—OpenClaw×GPTOAuth update frequency causes migration burden.
+- (2026-11-28) @f24sales1337: Complaint—upgrades feel like refactoring; gateway didn't start, schema migrations across 13 agents.
+- (2026-11-28) @craneissogood: Other—OpenClaw on Windows in 2026; simpler install than docs suggest.
+- (2026-11-27) @LilithLiJapan: News—latest stable release: Deep Research, Knowledge memory, browser handoff.
+- (2026-11-27) @aitidetalk: Other—happy birthday OpenClaw; from weekend project to 400k stars in one year.
+- (2026-11-27) @BenjaminBadejo: Praise—OpenClaw is legit now, very smooth.
+- (2026-11-27) @Jvitela91: Other—using external 2 TB SSD for OpenClaw file management.
+- (2026-11-30) @thomasheimann: Comparison—OpenClaw and Grok Bot primary for business; Instinct for proactive personal.
+
+**Feedback rows:** 207 (as of 2026-11-30)

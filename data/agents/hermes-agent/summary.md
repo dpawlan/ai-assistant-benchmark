@@ -507,3 +507,22 @@ _Updated 2026-11-27 weekday vault scan (+10 rows)._
 - (2026-11-26) @thumay9700: Praise—no personal agent with higher capabilities than Gemini Spark, outside of Hermes.
 
 **Feedback rows:** 319 (as of 2026-11-27)
+
+_Updated 2026-11-30 weekday vault scan (+13 rows)._
+
+**New this scan:**
+- (2026-11-28) @alexcovo_eth: Use case—hands off everything to Hermes Agent as central intelligence.
+- (2026-11-27) @JASONMCNAB: Use case—local Hermes workforce with Grok Bot as coordinator; 90% uptime when cloud goes down.
+- (2026-11-29) @vSouthvPawv: Use case—Hermes Agent installed GrapheneOS on Pixel Fold via USB.
+- (2026-11-27) @o_oNexCrafto_o: Praise—Hermes Agent gets full permissions; irreplaceable in workflows.
+- (2026-11-29) @Franklin_ETH1: Praise—Gemini Neon 4 High in Hermes Agent is very impressive.
+- (2026-11-28) @wikiwayne: Other—Hermes Agent v0.23.5 dropped; Grok Bot template for front-end CLI.
+- (2026-11-28) @MichaelGannotti: News—338 PRs in four days; v0.23.5 changelog breakdown.
+- (2026-11-27) @mxjxn: Praise—Hermes Agent is game of the year.
+- (2026-11-27) @koehlersimon: Other—Hermes Agent in Docker is like a caffeinated Border Collie.
+- (2026-11-27) @uncommnephemera: Other—wants persistent Hermes agent on desktop, phone, and other computers.
+- (2026-11-27) @ianjcam: News—roadmap: desktop redesign, Bots Market, mobile app in December.
+- (2026-11-27) @LuoRayson: Other—tips for saving token consumption in Hermes Agent.
+- (2026-11-27) @otsoa_d: Use case—full AI agent setup on Mac mini M4 Pro with Hermes Agent.
+
+**Feedback rows:** 332 (as of 2026-11-30)

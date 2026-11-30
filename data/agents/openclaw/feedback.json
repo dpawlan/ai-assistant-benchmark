@@ -3462,5 +3462,215 @@
     "source": "X",
     "collected_at": "2026-11-27",
     "notes": ""
+  },
+  {
+    "id": "2126417674682999141",
+    "agent": "openclaw",
+    "quote": "Just shipped my first contribution to the @openclaw community — and I'm genuinely excited about it.\n\nopenclaw-bee brings @bee__computer into OpenClaw as native tools:\n\n• bee_today — your daily brief\n• bee_activity — your activity\n• bee_now — live\n• bee_me — your profile\n• bee_sync — sync\n• bee_run — run\n\nInstall:\n\nopenclaw plugins install openclaw-bee\n\nLive on ClawHub now. Built for the community, by me. 🚀",
+    "author": "lfayala",
+    "author_name": "Luis Ayala",
+    "date": "2026-11-27",
+    "url": "https://x.com/lfayala/status/2126417674682999141",
+    "kind": "other",
+    "tags": [
+      "x",
+      "plugin",
+      "clawhub"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126755518790410243",
+    "agent": "openclaw",
+    "quote": "> be an early openclaw user\n> \"huh this is cool, i wonder if it can make calls\"\n> spend entire week cooking up calling for openclaw\n> \"oh shit it actually works, lemme post to clawhub\"\n> clawhub skill hits many stars\n> people reach out asking for more features\n> might be on to something\n> full send on calling for openclaw just with a skill file\n> thousand of calls within a couple of weeks\n> handle lots of edge cases\n> get obsessed with phone calls\n> persistent agents pick up, build mcp\n> build a whole company around it\n> big grok bot user finds you and posts about you\n> goddamn 10x traffic overnight\n> big companies copy your entire product with generic vibeslop\n> larp on X\n\nit has been fun",
+    "author": "clawcalldev",
+    "author_name": "ClawCall",
+    "date": "2026-11-28",
+    "url": "https://x.com/clawcalldev/status/2126755518790410243",
+    "kind": "other",
+    "tags": [
+      "x",
+      "calling",
+      "clawhub"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126790330175660457",
+    "agent": "openclaw",
+    "quote": "@openclaw Seeing OpenClaw running on pocket-sized ESP32 hardware like an M5Stick is wild.",
+    "author": "SOwashington26",
+    "author_name": "S.O. Washington",
+    "date": "2026-11-28",
+    "url": "https://x.com/SOwashington26/status/2126790330175660457",
+    "kind": "other",
+    "tags": [
+      "x",
+      "hardware",
+      "esp32"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126668815958520156",
+    "agent": "openclaw",
+    "quote": "OpenClaw does better phone calls now\n\nNew improved phone-call-gateway for your OpenClaw based on recursive self-improvement loop.\n\nBlog post of the recursive self-improvement:\n\nhttps://t.co/Id0MZMz3lV\n\nGet your claw here:\n\nhttps://t.co/KL7pTUK6Gq",
+    "author": "8Examples",
+    "author_name": "Sean Bennett",
+    "date": "2026-11-28",
+    "url": "https://x.com/8Examples/status/2126668815958520156",
+    "kind": "other",
+    "tags": [
+      "x",
+      "calling"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126467571264504216",
+    "agent": "openclaw",
+    "quote": "個人的な愛着を置いておいても、OpenClaw×GPTOAuth、OpenClawがアプデしないとGPT最新モデル対応しなくてOpenClawのバージョン全てがリリース後すぐ安定してるわけではないので、慎重に進めるとかなりの頻度で移行の手間をかけないといけない… APIが現実的なのかも…",
+    "author": "hanawo_neki",
+    "author_name": "ハナヲ",
+    "date": "2026-11-28",
+    "url": "https://x.com/hanawo_neki/status/2126467571264504216",
+    "kind": "complaint",
+    "tags": [
+      "x",
+      "updates"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": "JP: Even putting personal attachment aside, OpenClaw×GPTOAuth requires frequent migration work since OpenClaw doesn't update for new GPT models and not all versions are stable right after release. API might be more realistic."
+  },
+  {
+    "id": "2126668353074827697",
+    "agent": "openclaw",
+    "quote": "I like running OpenClaw, and I understand that agent platforms are still evolving. But lately, keeping up with releases feels like a refactoring project of its own.\n\nAfter this upgrade, my gateway wouldn't start. I migrated the shared database and client credentials, then learned that all 13 agent databases also needed to move from schema 27 to 42.\n\nI hope upgrades settle down as OpenClaw matures. A single command that checks the whole installation up front and handles the migration would make a real difference. I'd love to spend that afternoon using OpenClaw. @steipete",
+    "author": "f24sales1337",
+    "author_name": "F24 Sales",
+    "date": "2026-11-28",
+    "url": "https://x.com/f24sales1337/status/2126668353074827697",
+    "kind": "complaint",
+    "tags": [
+      "x",
+      "updates",
+      "migration"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126774948412977651",
+    "agent": "openclaw",
+    "quote": "OpenClaw on Windows in 2026: the install is way simpler than the docs make it look. If you can run a terminal command, you can have it running tonight. Step by step, no skipped steps.\n\nhttps://t.co/VrsJ1LyW9o\n#OpenClaw #AIAgent #Windows",
+    "author": "craneissogood",
+    "author_name": "crane",
+    "date": "2026-11-28",
+    "url": "https://x.com/craneissogood/status/2126774948412977651",
+    "kind": "other",
+    "tags": [
+      "x",
+      "windows",
+      "setup"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126333476500594744",
+    "agent": "openclaw",
+    "quote": "The latest stable release of @openclaw brings three major upgrades: built-in Deep Research enabled by default, a new Knowledge memory system and browser handoff.\n\nKnowledge turns conversations, notes and documents into a linked local Markdown vault, while browser handoff lets users temporarily take control of the browser and then return it to their AI agent.\n\nThese upgrades bring AI agents closer to becoming practical, long-term working assistants.\n\nhttps://t.co/LIHikhv6KZ\n\n#OpenClaw #AI #AIAgents #Automation #OpenSource",
+    "author": "LilithLiJapan",
+    "author_name": "Lilith Li 📍🇯🇵🇺🇸🇬🇧",
+    "date": "2026-11-27",
+    "url": "https://x.com/LilithLiJapan/status/2126333476500594744",
+    "kind": "news",
+    "tags": [
+      "x",
+      "release",
+      "features"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126320466692599862",
+    "agent": "openclaw",
+    "quote": "一只龙虾，一岁了。🦞\n\n从一个人的周末项目，到近40万 GitHub Stars，再到全球科技巨头纷纷入局，OpenClaw 只用了一年。\n\n它真正改变的，不是我们如何与 AI 对话，而是我们如何与 AI 一起工作。\n\nHappy Birthday, @openclaw!\n\n属于个人 AI Agent 的时代，才刚刚开始。",
+    "author": "aitidetalk",
+    "author_name": "潮局",
+    "date": "2026-11-27",
+    "url": "https://x.com/aitidetalk/status/2126320466692599862",
+    "kind": "other",
+    "tags": [
+      "x",
+      "birthday"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": "ZH: A lobster, one year old. 🦞 From a one-person weekend project to nearly 400k GitHub Stars, to global tech giants joining in, OpenClaw only took one year. What it really changed is not how we talk to AI, but how we work with AI. Happy Birthday, @openclaw! The era of personal AI agents has just begun."
+  },
+  {
+    "id": "2126315122859893032",
+    "agent": "openclaw",
+    "quote": "@truthgone613 OpenClaw is legit now, very very smooth",
+    "author": "BenjaminBadejo",
+    "author_name": "Ben Badejo",
+    "date": "2026-11-27",
+    "url": "https://x.com/BenjaminBadejo/status/2126315122859893032",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2126325018909188424",
+    "agent": "openclaw",
+    "quote": "@ryanvogel That's what I've been doing for the last few months, using an external 2 tb ssd. I think I need to reconsider how my OpenClaw manages it's own files. That's my issue and building an iOS app there as well.",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-11-27",
+    "url": "https://x.com/Jvitela91/status/2126325018909188424",
+    "kind": "other",
+    "tags": [
+      "x",
+      "storage"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
+  },
+  {
+    "id": "2127381646068376052",
+    "agent": "openclaw",
+    "quote": "@wayneb OpenClaw and Grok Bot are my two primary platforms for business, but when it comes to a proactive personal agent, I would say Instinct.",
+    "author": "thomasheimann",
+    "author_name": "Thomas Heimann",
+    "date": "2026-11-30",
+    "url": "https://x.com/thomasheimann/status/2127381646068376052",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-grok-bot",
+      "vs-instinct"
+    ],
+    "source": "X",
+    "collected_at": "2026-11-30",
+    "notes": ""
   }
 ]

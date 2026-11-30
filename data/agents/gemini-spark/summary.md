@@ -185,3 +185,10 @@ _Updated 2026-11-27 weekday vault scan (+3 rows)._
 - (2026-11-26) @thumay9700: Praise—no personal agent with higher capabilities than Gemini Spark outside of Hermes.
 
 **Feedback rows:** 65 (as of 2026-11-27)
+
+_Updated 2026-11-30 weekday vault scan (+1 row)._
+
+**New this scan:**
+- (2026-11-27) @pHequals7: Other—asks what happened to Gemini Spark.
+
+**Feedback rows:** 66 (as of 2026-11-30)

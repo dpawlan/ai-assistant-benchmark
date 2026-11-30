@@ -604,3 +604,25 @@ _Updated 2026-11-27 weekday vault scan (+9 rows)._
 - (2026-11-26) @April_is_SY: Comparison—ByteDance's Xiaodou might have better shot than Muse/Grok/Dots.
 
 **Feedback rows:** 468 (as of 2026-11-27)
+
+_Updated 2026-11-30 weekday vault scan (+16 rows)._
+
+**New this scan:**
+- (2026-11-30) @alexkhwang: Comparison—Muse and Grok Bot both best for personal agents; Grok Bot better for work.
+- (2026-11-30) @bhavenscott: Comparison—after 60+ hours in Grok Bot, Muse tied for second.
+- (2026-11-29) @JoeriGodts: Comparison—Muse better UX, Grok Bot better per dollar.
+- (2026-11-30) @JohnAbao_: Comparison—upgraded to Muse Pro after trial; previously on Grok Bot.
+- (2026-11-30) @JohnAbao_: Use case—Muse booked barber appointments while user shopped.
+- (2026-11-27) @Shayanonx: Praise—Muse is in a league of its own; Grok Bot better than Claude for code.
+- (2026-11-29) @arjunkhemani: Use case—Muse scraped Craigslist apartments, filtered and organized by quality.
+- (2026-11-29) @NicolasZanotti: Use case—Muse Agent did 3-4 hrs of real estate research on 15 houses.
+- (2026-11-30) @samwisely_: Praise—Muse feels like the next iteration of computers.
+- (2026-11-30) @stevenluangkote: Complaint—Muse still slow and expensive compared to ChatGPT.
+- (2026-11-28) @shanselman: Praise—Muse crossed the threshold of usefulness.
+- (2026-11-29) @thekatrinastone: Praise—Muse is incredible for research.
+- (2026-11-30) @Exogenic_: Bug—Muse Pro free trial didn't start properly.
+- (2026-11-29) @brxwn_guy: Praise—Muse just made first payment for user; we're in a new era.
+- (2026-11-30) @DFHilbert: Praise—Muse Pro has never felt as futuristic; integrated 50+ accounts.
+- (2026-11-30) @ShanuMathew93: Comparison—Muse fast and intuitive; better design than Dots/Grok Bot/Instinct.
+
+**Feedback rows:** 484 (as of 2026-11-30)

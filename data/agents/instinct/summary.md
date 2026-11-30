@@ -398,3 +398,12 @@ _Updated 2026-11-25 weekday vault scan (+1 row)._
 - (2026-11-25) @AlexanderTw33ts: Complaint—banned from Handshake for trying to create a job posting using Instinct agent.
 
 **Feedback rows:** 359 (as of 2026-11-25)
+
+_Updated 2026-11-30 weekday vault scan (+3 rows)._
+
+**New this scan:**
+- (2026-11-28) @kiaradism: Use case—Instinct agent decided on a codex event; going to see if it was correct.
+- (2026-11-28) @khalefa92: Bug—Instinct agent stopped replying on Telegram; sees messages but sends nothing back.
+- (2026-11-30) @thomasheimann: Comparison—Instinct best for proactive personal agent vs OpenClaw/Grok Bot for business.
+
+**Feedback rows:** 362 (as of 2026-11-30)

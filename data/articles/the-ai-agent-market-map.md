@@ -8,7 +8,7 @@ kind: Market map
 hero: /images/articles/ai-agent-market-map-fbcd57b787.png
 ---
 
-V3 maps 318 AI products across 14 categories. Replies and quote posts surfaced 24 additions, including the teams building tools to coordinate agents and marketplaces where agents can take on paid work. We also added Bitrefill’s agent commerce connector.
+We mapped 318 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
 
 The directory links to each product and its X account where available. [Explore the interactive map](/market-map) to browse by category and see how the market has changed over time.
 

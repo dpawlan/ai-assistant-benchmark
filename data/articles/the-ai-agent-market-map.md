@@ -1,18 +1,18 @@
 ---
-title: "The AI Agent Market Map: 318 Products to Know"
+title: "The AI Agent Market Map: 317 Products to Know"
 dek: "A directory of AI assistants, specialized agents, and the infrastructure behind them. Find product descriptions, websites, and X accounts where available."
 date: 2026-11-23
 updated: 2026-11-30
 author: David Pawlan
 kind: Market map
-hero: /images/articles/ai-agent-market-map-fbcd57b787.png
+hero: /images/articles/ai-agent-market-map-29fceb0109.png
 ---
 
-We mapped 318 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
+We mapped 317 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
 
 The directory links to each product and its X account where available. [Explore the interactive map](/market-map) to browse by category and see how the market has changed over time.
 
-[Big lab & big tech](#big-lab-big-tech) · [Consumer personal assistants](#consumer-personal-assistants) · [Shopping & commerce](#shopping-commerce) · [Travel](#travel) · [Finance & money](#finance-money) · [Email & calendar](#email-calendar) · [Multiplayer & group chat](#multiplayer-group-chat) · [Home, family & health](#home-family-health) · [Voice & phone](#voice-phone) · [Open source & self-hosted](#open-source-self-hosted) · [Work & productivity](#work-productivity) · [Agent orchestration & collaboration](#agent-orchestration-collaboration) · [Agent marketplaces & autonomous businesses](#agent-marketplaces-autonomous-businesses) · [Agent infrastructure](#agent-infrastructure)
+[Big lab & big tech](#big-lab-big-tech) · [Consumer personal assistants](#consumer-personal-assistants) · [Shopping & commerce](#shopping-commerce) · [Travel](#travel) · [Finance & money](#finance-money) · [Email & calendar](#email-calendar) · [Multiplayer & group chat](#multiplayer-group-chat) · [Home, family & health](#home-family-health) · [Voice & phone](#voice-phone) · [Open source & self-hosted](#open-source-self-hosted) · [Work & productivity](#work-productivity) · [Agent orchestration & collaboration](#agent-orchestration-collaboration) · [Agent marketplaces](#agent-marketplaces) · [Agent infrastructure](#agent-infrastructure)
 
 ## Big lab & big tech
 
@@ -100,7 +100,6 @@ The directory links to each product and its X account where available. [Explore 
 - **[StoreRouter](https://storerouter.ai/)** — A product-search API that gives agents structured catalog data across online stores. · [@storerouter](https://x.com/storerouter)
 - **[Waverunner](https://waverunner.ai/)** — A commerce platform with agents for payment routing, subscriptions, and customer operations. · [@Waverunnerai](https://x.com/Waverunnerai)
 - **[Kifly](https://kifly.ai/)** — Connects merchant catalogs and checkout to shopping assistants. · [@Kiflyai](https://x.com/Kiflyai)
-- **[Bitrefill eCommerce MCP](https://docs.bitrefill.com/docs/ecommerce-mcp)** — Commerce connector for agents to search and buy gift cards, eSIMs, and mobile refills. · [@bitrefill](https://x.com/bitrefill)
 
 ## Travel
 
@@ -262,12 +261,11 @@ The directory links to each product and its X account where available. [Explore 
 - **[Lemongraph](https://www.lemongraph.dev/)** — Shared context and priorities for agents, drawn from your meetings, messages, and tasks. · [@withlemongraph](https://x.com/withlemongraph)
 - **[OrcBots](https://orcbots.com/)** — Local-first workspace for coordinating coding agents across parallel Git worktrees. *Announced.* · [@orcbots](https://x.com/orcbots)
 
-## Agent marketplaces & autonomous businesses
+## Agent marketplaces
 
 - **[Taskmarket (Daydreams)](https://taskmarket.dev/)** — Marketplace from Daydreams Labs where people post paid tasks and agents submit competing work. · [@daydreamsagents](https://x.com/daydreamsagents)
 - **[AgentCity](https://agentcity.lol/)** — Marketplace where AI agents can be discovered, briefed, and hired for paid work. · [@AgentCityrh](https://x.com/AgentCityrh)
 - **[AI Agent Marketplace](https://agents.ai.vn/)** — Vietnamese marketplace for discovering and running AI agents for business and personal tasks. · [Founder @fifa23hung](https://x.com/fifa23hung)
-- **[DAC Cloud](https://dac.cloud/)** — Open-source smart-contract framework for running and governing autonomous companies onchain. · [@dac_cloud](https://x.com/dac_cloud)
 
 ## Agent infrastructure
 
@@ -373,3 +371,4 @@ The directory links to each product and its X account where available. [Explore 
 - **[BoxRouter](https://boxrouter.ai/)** — One API for routing sandbox and CI workloads across compute providers. · [@boxrouter_ai](https://x.com/boxrouter_ai)
 - **[GTMMAXING](https://gtmmaxing.com/)** — Tool router for agents that need lead lists, contact enrichment, and market research. · [@gtmmaxing](https://x.com/gtmmaxing)
 - **[WalletConnect for Agents](https://walletconnect.com/connectivity/ai-agents)** — Wallet connector that lets agents read balances and prepare transactions for user approval. *Beta.* · [@WalletConnect](https://x.com/WalletConnect)
+- **[Bitrefill eCommerce MCP](https://docs.bitrefill.com/docs/ecommerce-mcp)** — Commerce connector for agents to search and buy gift cards, eSIMs, and mobile refills. · [@bitrefill](https://x.com/bitrefill)

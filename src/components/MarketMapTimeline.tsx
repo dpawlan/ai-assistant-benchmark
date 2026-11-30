@@ -5,7 +5,7 @@ import { monthIndex, formatMonth, type TimelineProduct } from '@/lib/market-map-
 import styles from './MarketMapTimeline.module.css';
 
 const ALL_CATEGORIES = 'All categories';
-const COORDINATION_CATEGORIES = new Set(['Agent orchestration & collaboration', 'Agent marketplaces & autonomous businesses']);
+const COORDINATION_CATEGORIES = new Set(['Agent orchestration & collaboration', 'Agent marketplaces']);
 
 export function MarketMapTimeline({ products, asOf }: { products: TimelineProduct[]; asOf: string }) {
   const currentMonth = monthIndex(asOf);

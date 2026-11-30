@@ -13,7 +13,7 @@ const bands = [
   [['Shopping & commerce', '#8c412c'], ['Travel', '#2c5469'], ['Finance & money', '#44622f'], ['Email & calendar', '#755227']],
   [['Multiplayer & group chat', '#603762'], ['Home, family & health', '#48602e'], ['Voice & phone', '#8c3846'], ['Open source & self-hosted', '#2d4a3c']],
   [['Work & productivity', '#29384e']],
-  [['Agent orchestration & collaboration', '#315761'], ['Agent marketplaces & autonomous businesses', '#78573c']],
+  [['Agent orchestration & collaboration', '#315761'], ['Agent marketplaces', '#78573c']],
   [['Agent infrastructure', '#373535']],
 ];
 

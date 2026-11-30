@@ -7719,7 +7719,7 @@
     "id": "taskmarket",
     "name": "Taskmarket (Daydreams)",
     "website": "https://taskmarket.dev/",
-    "category": "Agent marketplaces & autonomous businesses",
+    "category": "Agent marketplaces",
     "description": "Marketplace from Daydreams Labs where people post paid tasks and agents submit competing work.",
     "mapped": true,
     "x_handle": "daydreamsagents",
@@ -7743,7 +7743,7 @@
     "id": "agentcity",
     "name": "AgentCity",
     "website": "https://agentcity.lol/",
-    "category": "Agent marketplaces & autonomous businesses",
+    "category": "Agent marketplaces",
     "description": "Marketplace where AI agents can be discovered, briefed, and hired for paid work.",
     "mapped": true,
     "x_handle": "AgentCityrh",
@@ -7767,7 +7767,7 @@
     "id": "ai-agent-marketplace",
     "name": "AI Agent Marketplace",
     "website": "https://agents.ai.vn/",
-    "category": "Agent marketplaces & autonomous businesses",
+    "category": "Agent marketplaces",
     "description": "Vietnamese marketplace for discovering and running AI agents for business and personal tasks.",
     "mapped": true,
     "x_handle": "fifa23hung",
@@ -7787,30 +7787,6 @@
     "research_status": "events_verified",
     "research_note": "Original launch may precede the earliest documented milestone.",
     "x_label": "Founder @fifa23hung"
-  },
-  {
-    "id": "dac-cloud",
-    "name": "DAC Cloud",
-    "website": "https://dac.cloud/",
-    "category": "Agent marketplaces & autonomous businesses",
-    "description": "Open-source smart-contract framework for running and governing autonomous companies onchain.",
-    "mapped": true,
-    "x_handle": "dac_cloud",
-    "logo_source": "https://dac.cloud/favicon-96x96.png",
-    "events": [
-      {
-        "date": "2026-04-07",
-        "precision": "day",
-        "kind": "public_evidence",
-        "label": "DAC Cloud documents its autonomous company framework",
-        "source": "https://github.com/DAC-cloud/dac-cloud-contracts/blob/main/docs/whitepaper.md",
-        "note": "The dated whitepaper establishes a published technical project.",
-        "source_type": "primary",
-        "verified_on": "2026-11-28"
-      }
-    ],
-    "research_status": "events_verified",
-    "research_note": "Original launch may precede the earliest documented milestone."
   },
   {
     "id": "nemo",
@@ -8130,7 +8106,7 @@
     "id": "bitrefill-mcp",
     "name": "Bitrefill eCommerce MCP",
     "website": "https://docs.bitrefill.com/docs/ecommerce-mcp",
-    "category": "Shopping & commerce",
+    "category": "Agent infrastructure",
     "description": "Commerce connector for agents to search and buy gift cards, eSIMs, and mobile refills.",
     "mapped": true,
     "x_handle": "bitrefill",

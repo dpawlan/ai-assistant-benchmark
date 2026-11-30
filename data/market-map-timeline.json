@@ -783,16 +783,6 @@
       "closed": null
     },
     {
-      "id": "bitrefill-mcp",
-      "name": "Bitrefill eCommerce MCP",
-      "category": "Shopping & commerce",
-      "website": "https://docs.bitrefill.com/docs/ecommerce-mcp",
-      "logo": "/logos/map/bitrefill-mcp.webp",
-      "mapped": true,
-      "first": "2026-02",
-      "closed": null
-    },
-    {
       "id": "miso",
       "name": "Miso",
       "category": "Travel",
@@ -2126,7 +2116,7 @@
     {
       "id": "taskmarket",
       "name": "Taskmarket (Daydreams)",
-      "category": "Agent marketplaces & autonomous businesses",
+      "category": "Agent marketplaces",
       "website": "https://taskmarket.dev/",
       "logo": "/logos/map/taskmarket.webp",
       "mapped": true,
@@ -2136,7 +2126,7 @@
     {
       "id": "agentcity",
       "name": "AgentCity",
-      "category": "Agent marketplaces & autonomous businesses",
+      "category": "Agent marketplaces",
       "website": "https://agentcity.lol/",
       "logo": "/logos/map/agentcity.webp",
       "mapped": true,
@@ -2146,21 +2136,11 @@
     {
       "id": "ai-agent-marketplace",
       "name": "AI Agent Marketplace",
-      "category": "Agent marketplaces & autonomous businesses",
+      "category": "Agent marketplaces",
       "website": "https://agents.ai.vn/",
       "logo": "/logos/map/ai-agent-marketplace.webp",
       "mapped": true,
       "first": "2026-09",
-      "closed": null
-    },
-    {
-      "id": "dac-cloud",
-      "name": "DAC Cloud",
-      "category": "Agent marketplaces & autonomous businesses",
-      "website": "https://dac.cloud/",
-      "logo": "/logos/map/dac-cloud.webp",
-      "mapped": true,
-      "first": "2026-04",
       "closed": null
     },
     {
@@ -3183,6 +3163,16 @@
       "first": "2026-11",
       "closed": null,
       "availability": "Beta"
+    },
+    {
+      "id": "bitrefill-mcp",
+      "name": "Bitrefill eCommerce MCP",
+      "category": "Agent infrastructure",
+      "website": "https://docs.bitrefill.com/docs/ecommerce-mcp",
+      "logo": "/logos/map/bitrefill-mcp.webp",
+      "mapped": true,
+      "first": "2026-02",
+      "closed": null
     },
     {
       "id": "del",

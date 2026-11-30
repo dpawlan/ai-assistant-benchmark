@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "scope": {
-    "current_map": 318,
+    "current_map": 317,
     "historical_additions": 7,
-    "total": 325
+    "total": 324
   },
   "complete": false,
   "rules": [
@@ -34,8 +34,8 @@
     "readable": 583,
     "note": "Collection is not manual verification; unresolved products remain open."
   },
-  "sourced_event_or_bound_records": 437,
-  "products_with_at_least_one_event_or_bound": 323,
+  "sourced_event_or_bound_records": 436,
+  "products_with_at_least_one_event_or_bound": 322,
   "products_without_dated_event_or_bound": [
     "sunny",
     "picnic"
@@ -49,7 +49,7 @@
     "note": "Checked saved claims and searched earlier leads across the inventory. Some sources are unavailable and some earliest or closure dates remain open."
   },
   "timeline": {
-    "products_with_dated_placement": 321,
+    "products_with_dated_placement": 320,
     "products_without_dated_placement": [
       "ka",
       "sunny",
@@ -74,6 +74,7 @@
     "submitted": 24,
     "additional_connectors": 1,
     "new_categories": 2,
-    "official_logo_assets_added": 25
+    "official_logo_assets_added": 24,
+    "excluded_submissions": 1
   }
 }

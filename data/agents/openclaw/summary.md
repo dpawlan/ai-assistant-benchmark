@@ -410,3 +410,15 @@ _Updated 2026-11-30 weekday vault scan (+12 rows)._
 - (2026-11-30) @thomasheimann: Comparison—OpenClaw and Grok Bot primary for business; Instinct for proactive personal.
 
 **Feedback rows:** 207 (as of 2026-11-30)
+
+_Updated 2026-12-01 vault scan (+6 rows)._
+
+**New this scan:**
+- (2026-12-01) @6summits: Use case—using GBrain with OpenClaw setup since April; sets up agents for clients with OpenClaw+GBrain.
+- (2026-11-30) @fagamericano: Use case—ditching Slack for multiplayer coding using web app with Threads via OpenClaw enterprise deployment.
+- (2026-11-30) @Mu_Alexius000: Complaint—Terra and OpenClaw incompatible; Sol better for routine tasks.
+- (2026-12-01) @blurryclaire: Use case—mainly using Hermes+OpenClaw and Grok Bot together.
+- (2026-11-30) @ravi2706kumar: Comparison—Grok Bot too costly; OpenClaw is better.
+- (2026-12-01) @ashishhnq: Comparison—ranking Hermes #1, OpenClaw #2, Muse #3.
+
+**Feedback rows:** 213 (as of 2026-12-01)

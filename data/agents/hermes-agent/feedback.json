@@ -5872,5 +5872,122 @@
     "source": "X",
     "collected_at": "2026-11-30",
     "notes": ""
+  },
+  {
+    "id": "2127734204263813591",
+    "agent": "hermes-agent",
+    "quote": "I switched to Hermes agent in April after the whole OpenClaw craze cooled down, but haven't made much use of it. \n\nMy reliance on Claude was one key reason. For a Hermes agent to be useful, it has to know a lot about me. I didn't want to power my Hermes agent with Claude, or any",
+    "author": "herbertyang",
+    "author_name": "Herbert Yang",
+    "date": "2026-12-01",
+    "url": "https://x.com/herbertyang/status/2127734204263813591",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127690782391878002",
+    "agent": "hermes-agent",
+    "quote": "I'm using Hermes agent inside a container, it is connected through MCP to @t3dotcodes that acts as a technician for the Hermes agent, fixing issue, upgrading version, and making sure everything run smoothly",
+    "author": "ekrako",
+    "author_name": "Eran Krakovsky",
+    "date": "2026-12-01",
+    "url": "https://x.com/ekrako/status/2127690782391878002",
+    "kind": "use_case",
+    "tags": [
+      "x",
+      "coding"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127484824248041875",
+    "agent": "hermes-agent",
+    "quote": "@AunySillyMe @rodydavis @omarchy It can host a hermes agent too. I have an old s20 running a hermes agent. You can also run it as a micro server for small things. Host a photo gallery,  host a small service, etc. All kinds of cool things.",
+    "author": "BlackRainLabs",
+    "author_name": "Black Rain Labs",
+    "date": "2026-11-30",
+    "url": "https://x.com/BlackRainLabs/status/2127484824248041875",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127445493861245191",
+    "agent": "hermes-agent",
+    "quote": "@tonysimons Hermes agent \n- i want full control over my bots and data \n- Autonomus",
+    "author": "iknow_smth",
+    "author_name": "Yash",
+    "date": "2026-11-30",
+    "url": "https://x.com/iknow_smth/status/2127445493861245191",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127447205040779606",
+    "agent": "hermes-agent",
+    "quote": "I built out the Hermes agent, and @Lopesilvero built the web app MCP for @startupweeklou.\n\nNice results for v1. https://t.co/r1qfpzBACJ",
+    "author": "russbroomell",
+    "author_name": "Russ Broomell",
+    "date": "2026-11-30",
+    "url": "https://x.com/russbroomell/status/2127447205040779606",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127734199675417075",
+    "agent": "hermes-agent",
+    "quote": "@wayneb For me \n1. Hermes \n2. OpenClaw \n3. Muse",
+    "author": "ashishhnq",
+    "author_name": "Ashish",
+    "date": "2026-12-01",
+    "url": "https://x.com/ashishhnq/status/2127734199675417075",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-openclaw",
+      "vs-muse"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127757943953379406",
+    "agent": "hermes-agent",
+    "quote": "@Ernest_Ng115 係呢，我依家主要用 Hermes+Openclaw 同 Grok bot 🫶",
+    "author": "blurryclaire",
+    "author_name": "clacla*",
+    "date": "2026-12-01",
+    "url": "https://x.com/blurryclaire/status/2127757943953379406",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-grok-bot",
+      "vs-openclaw"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": "Cantonese: Right, I mainly use Hermes+OpenClaw and Grok Bot now."
   }
 ]

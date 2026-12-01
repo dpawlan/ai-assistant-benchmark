@@ -1,6 +1,6 @@
 # Grok Bot
 
-**Feedback rows:** 1173 (as of 2026-09-22)
+**Feedback rows:** 1671 (as of 2026-12-01)
 **Kinds:** other=1019, use-case=72, complaint=32, praise=19, comparison=17, bug=11
 **Top tags:** reply(531), cursor(19), limits(6), hermes(6), routines(5), security(5), pricing(5), multi-bot(5)
 
@@ -735,3 +735,17 @@ _Updated 2026-11-30 weekday vault scan (+23 rows)._
 - (2026-11-27) @Shayanonx: Comparison—Grok Bot better than Claude for code, but Muse in a league of its own.
 
 **Feedback rows:** 1651 (as of 2026-11-30)
+
+_Updated 2026-12-01 vault scan (+20 rows)._
+
+**New this scan:**
+- (2026-12-01) @leon_mindhack: Use case—META ad operations using Grok Bot for LP scripts, server management, LINE flow design and harness building.
+- (2026-11-30) @lunariaxbt: Use case—Grok Bot found apartment in 9 days while sleeping; nightly Zillow scans, scam filtering, landlord review checks.
+- (2026-11-30) @EricSoundMinds: News—group chats going away; workaround is chief-of-staff pattern with single Bot owner per stage.
+- (2026-11-30) @velddev: Complaint—premium user seeing Grok Bot ads all over timeline plus unprompted messages.
+- (2026-11-30) @TomSolidPM: Complaint—Grok Bot useless for coding/token-heavy tasks; only use is connectivity and cross-platform accessibility.
+- (2026-12-01) @VLorebound: Tip—don't waste usage; Grok Bot defaults to Fast mode; ask it not to use that.
+- (2026-12-01) @capitalflows: Comparison—loves Grok Bot but quality is 1/10th of Claude; can't nail efficient workflows.
+- (2026-11-30) @o_dium: Comparison—ranks Grokbot #1 for AI agents, ChatGPT work mode #2.
+
+**Feedback rows:** 1671 (as of 2026-12-01)

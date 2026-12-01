@@ -3672,5 +3672,108 @@
     "source": "X",
     "collected_at": "2026-11-30",
     "notes": ""
+  },
+  {
+    "id": "2127706256748200260",
+    "agent": "openclaw",
+    "quote": "@cyburke @garrytan Been using GBrain with my Openclaw setup since 0.9.0 in April - I use it every day, and every day it gets a little better and more powerful as its memory grows. I'm now setting up agents for clients with Openclaw+Gbrain.",
+    "author": "6summits",
+    "author_name": "Karl Yoder",
+    "date": "2026-12-01",
+    "url": "https://x.com/6summits/status/2127706256748200260",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127534980968644654",
+    "agent": "openclaw",
+    "quote": "@davemorin @petervoell @openclaw Yup, we ditching Slack for multiplayer coding using our own web app with Threads, thanks to our @openclaw enterprise deployment.\n\nSuch a game changer, Slack isn't AI friendly at all.",
+    "author": "fagamericano",
+    "author_name": "Damián🦞",
+    "date": "2026-11-30",
+    "url": "https://x.com/fagamericano/status/2127534980968644654",
+    "kind": "complaint",
+    "tags": [
+      "x",
+      "coding",
+      "ads"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127734199675417075",
+    "agent": "openclaw",
+    "quote": "@wayneb For me \n1. Hermes \n2. OpenClaw \n3. Muse",
+    "author": "ashishhnq",
+    "author_name": "Ashish",
+    "date": "2026-12-01",
+    "url": "https://x.com/ashishhnq/status/2127734199675417075",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-hermes-agent",
+      "vs-muse"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127423225730867705",
+    "agent": "openclaw",
+    "quote": "TerraとOpenclaw相性悪そう\n定常タスク遂行できないならSolの方がいいわ",
+    "author": "Mu_Alexius000",
+    "author_name": "ムー / 夢野 炎理🔥",
+    "date": "2026-11-30",
+    "url": "https://x.com/Mu_Alexius000/status/2127423225730867705",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "2127757943953379406",
+    "agent": "openclaw",
+    "quote": "@Ernest_Ng115 係呢，我依家主要用 Hermes+Openclaw 同 Grok bot 🫶",
+    "author": "blurryclaire",
+    "author_name": "clacla*",
+    "date": "2026-12-01",
+    "url": "https://x.com/blurryclaire/status/2127757943953379406",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-grok-bot",
+      "vs-hermes-agent"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": "Cantonese: Right, I mainly use Hermes+OpenClaw and Grok Bot now."
+  },
+  {
+    "id": "2127409315581689868",
+    "agent": "openclaw",
+    "quote": "@elonmusk @bot Too costly, openclaw is better",
+    "author": "ravi2706kumar",
+    "author_name": "Shailesh",
+    "date": "2026-11-30",
+    "url": "https://x.com/ravi2706kumar/status/2127409315581689868",
+    "kind": "comparison",
+    "tags": [
+      "x",
+      "vs-grok-bot"
+    ],
+    "source": "X",
+    "collected_at": "2026-12-01",
+    "notes": ""
   }
 ]

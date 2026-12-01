@@ -407,3 +407,10 @@ _Updated 2026-11-30 weekday vault scan (+3 rows)._
 - (2026-11-30) @thomasheimann: Comparison—Instinct best for proactive personal agent vs OpenClaw/Grok Bot for business.
 
 **Feedback rows:** 362 (as of 2026-11-30)
+
+_Updated 2026-12-01 vault scan (+1 row)._
+
+**New this scan:**
+- (2026-12-01) @louiskishfy: Other—doesn't understand horizontal personal agent hype; feels like a fad.
+
+**Feedback rows:** 363 (as of 2026-12-01)

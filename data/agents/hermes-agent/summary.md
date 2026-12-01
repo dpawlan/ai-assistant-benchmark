@@ -526,3 +526,16 @@ _Updated 2026-11-30 weekday vault scan (+13 rows)._
 - (2026-11-27) @otsoa_d: Use case—full AI agent setup on Mac mini M4 Pro with Hermes Agent.
 
 **Feedback rows:** 332 (as of 2026-11-30)
+
+_Updated 2026-12-01 vault scan (+7 rows)._
+
+**New this scan:**
+- (2026-12-01) @herbertyang: Other—switched to Hermes in April after OpenClaw craze; Claude reliance made it underused.
+- (2026-12-01) @ekrako: Use case—Hermes Agent in container connected via MCP to @t3dotcodes as technician for upgrades.
+- (2026-11-30) @BlackRainLabs: Use case—old S20 running Hermes agent; also works as micro server for small services.
+- (2026-11-30) @iknow_smth: Praise—wants full control over bots and data; autonomous.
+- (2026-11-30) @russbroomell: Use case—built Hermes agent + web app MCP for @startupweeklou.
+- (2026-12-01) @blurryclaire: Use case—mainly using Hermes+OpenClaw and Grok Bot together.
+- (2026-12-01) @ashishhnq: Comparison—ranking Hermes #1, OpenClaw #2, Muse #3.
+
+**Feedback rows:** 339 (as of 2026-12-01)

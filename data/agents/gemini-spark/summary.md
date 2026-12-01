@@ -192,3 +192,13 @@ _Updated 2026-11-30 weekday vault scan (+1 row)._
 - (2026-11-27) @pHequals7: Other—asks what happened to Gemini Spark.
 
 **Feedback rows:** 66 (as of 2026-11-30)
+
+_Updated 2026-12-01 vault scan (+4 rows)._
+
+**New this scan:**
+- (2026-12-01) @brazCS2: Praise—Gemini Spark way better and smarter models for half the cost.
+- (2026-12-01) @asno3030: Praise—Gemini Spark great with generous limits; recommends over alternatives.
+- (2026-11-30) @chd: Use case—using Gemini Spark to synthesize and summarize newsletters periodically.
+- (2026-11-30) @KOTOHAlink: Use case—outsourcing Threads posting and artist activities to Kagari-kun (Gemini Spark origin); external persona forming.
+
+**Feedback rows:** 70 (as of 2026-12-01)

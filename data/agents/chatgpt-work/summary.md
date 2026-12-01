@@ -190,3 +190,12 @@ _Updated 2026-11-30 weekday vault scan (+8 rows)._
 - (2026-11-30) @ShanuMathew93: Comparison—Muse fast and intuitive vs Dots/Grok Bot/Instinct; GPT/Codex memory is plus.
 
 **Feedback rows:** 81 (as of 2026-11-30)
+
+_Updated 2026-12-01 vault scan (+3 rows)._
+
+**New this scan:**
+- (2026-11-30) @DataChaz: Praise—loves how ChatGPT Work taps into context, emails, and chats to suggest custom ChatGPT Sites.
+- (2026-11-30) @leo12bryant: Question—why does ChatGPT Work no longer have goal mode?
+- (2026-11-30) @o_dium: Comparison—ranks Grokbot #1, ChatGPT work mode #2, Claude #3 for vibecoding.
+
+**Feedback rows:** 84 (as of 2026-12-01)

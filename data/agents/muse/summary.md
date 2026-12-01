@@ -626,3 +626,18 @@ _Updated 2026-11-30 weekday vault scan (+16 rows)._
 - (2026-11-30) @ShanuMathew93: Comparison—Muse fast and intuitive; better design than Dots/Grok Bot/Instinct.
 
 **Feedback rows:** 484 (as of 2026-11-30)
+
+_Updated 2026-12-01 vault scan (+12 rows)._
+
+**New this scan:**
+- (2026-12-01) @investorjagdeep: News—security vulnerability allows attackers to steal chats/memories via malicious webpage (NebuSec report).
+- (2026-11-30) @JJEnglert: Complaint—model quality not good enough for artifacts; needs multiplayer and Amazon/Target connections.
+- (2026-12-01) @mark_delacroix: Use case—created music video with Muse automating whole editing process using Concat in headless mode.
+- (2026-11-30) @iwasat0kareo: Use case—Muse scheduling idol live events to Google Calendar from hashtags; convenience is indispensable.
+- (2026-12-01) @TheAIEditionPod: News—Reuters gave Muse $200 for holiday gifts; store bot blockers stopped some purchases.
+- (2026-12-01) @Aurora0x3f: Comparison—Grok Bot higher specs but Muse more generous quota.
+- (2026-11-30) @mocchalera: Comparison—for VM tasks Grok Bot completes while Muse and Dots failed same request.
+- (2026-12-01) @ashishhnq: Comparison—ranking Hermes #1, OpenClaw #2, Muse #3.
+- (2026-12-01) @Tolaniomitokun: Praise—Muse best free personal agent if you run business on Instagram/Facebook/WhatsApp.
+
+**Feedback rows:** 496 (as of 2026-12-01)

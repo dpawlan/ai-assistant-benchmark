@@ -414,3 +414,13 @@ _Updated 2026-12-01 vault scan (+1 row)._
 - (2026-12-01) @louiskishfy: Other—doesn't understand horizontal personal agent hype; feels like a fad.
 
 **Feedback rows:** 363 (as of 2026-12-01)
+
+_Updated 2026-12-02 vault scan (+4 rows)._
+
+**New this scan:**
+- (2026-12-01) @JakeKern: Praise—"free Instinct agent. Pretty handy once it's going."
+- (2026-12-02) @JuanG294: Use case—Instinct agent reading @levelsio newsletter.
+- (2026-12-02) @AnshulGarg1986: Use case—asks products on agents before purchasing; they research, price, order.
+- (2026-12-02) @balovespizza: Tip—memory persistence via SenseLabAI room; write then read.
+
+**Feedback rows:** 367 (as of 2026-12-02)

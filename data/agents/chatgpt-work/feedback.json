@@ -1523,5 +1523,234 @@
     "source": "X",
     "collected_at": "2026-12-01",
     "notes": ""
+  },
+  {
+    "id": "2128080793792848109",
+    "agent": "chatgpt-work",
+    "quote": "@seriouspeopleai I have my Dot connected https://t.co/GnPoqH8POq over MCP and my Grok Bot over webhooks. they set it up for you if you just ask. Grok Bot sends the request to my Dot and once it's done, Dot pings Grok Bot back\n\nhttps://t.co/HsPqjZgzKh",
+    "author": "telegraphic_dev",
+    "author_name": "Vladimir Orany",
+    "date": "2026-12-02",
+    "url": "https://x.com/telegraphic_dev/status/2128080793792848109",
+    "kind": "other",
+    "tags": [
+      "integration",
+      "automation",
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127781528683868526",
+    "agent": "chatgpt-work",
+    "quote": "Paste them yourself. In a WordStream test, ChatGPT Agent Mode spent 26 minutes on a plumber's reviews, but the report didn't show specific customer quotes: it couldn't read Google (trade-press-reported). https://t.co/adI7aeAytt",
+    "author": "AIWorkRecipes",
+    "author_name": "AIWorkRecipes",
+    "date": "2026-12-01",
+    "url": "https://x.com/AIWorkRecipes/status/2127781528683868526",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127924464755335513",
+    "agent": "chatgpt-work",
+    "quote": "#ChatGPT Work ล่มอยู่ไหมอะสั่งงานไปเป็นชุด แล้วก็นิ่งเฉยเลย หรือเป็นที่เน็ตบ้านเรานะ",
+    "author": "zhetoze",
+    "author_name": "ชีโต๊สรสป๊อกกะแลต",
+    "date": "2026-12-02",
+    "url": "https://x.com/zhetoze/status/2127924464755335513",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128058348998132166",
+    "agent": "chatgpt-work",
+    "quote": "My ChatGPT work agent has just been blatantly flirting with me,\n\nHow's your day going?",
+    "author": "DomainDanHQ",
+    "author_name": "DomainDan",
+    "date": "2026-12-02",
+    "url": "https://x.com/DomainDanHQ/status/2128058348998132166",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128074195313823903",
+    "agent": "chatgpt-work",
+    "quote": "Codex users!!\n\nToday at about 4pm PST, OpenAI resets Codex and ChatGPT Work limits for paid users.\n\nHow much of yours is left?",
+    "author": "ahamam101",
+    "author_name": "Ahmed Hamam",
+    "date": "2026-12-02",
+    "url": "https://x.com/ahamam101/status/2128074195313823903",
+    "kind": "other",
+    "tags": [
+      "limits",
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127956540456095821",
+    "agent": "chatgpt-work",
+    "quote": "I've run into an issue where ChatGPT Work doesn't recognize the documents I upload. Is this some kind of bug?",
+    "author": "PeoplewhotipGod",
+    "author_name": "People Who Tip God",
+    "date": "2026-12-02",
+    "url": "https://x.com/PeoplewhotipGod/status/2127956540456095821",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128102604010045448",
+    "agent": "chatgpt-work",
+    "quote": "so now limits are combined, that means chatgpt chat is redundant as it is now a worse version of chatgpt work?",
+    "author": "JacobRothfield",
+    "author_name": "Jacob Rothfield",
+    "date": "2026-12-02",
+    "url": "https://x.com/JacobRothfield/status/2128102604010045448",
+    "kind": "complaint",
+    "tags": [
+      "limits"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127766968719847598",
+    "agent": "chatgpt-work",
+    "quote": "@thsottiaux global reset sounds great. my nov 5 doesnt reset though. dot looped in ChatGPT Work, about 40k codex credits gone. day 26, no reply",
+    "author": "ST_Automation",
+    "author_name": "ST-Automation",
+    "date": "2026-12-01",
+    "url": "https://x.com/ST_Automation/status/2127766968719847598",
+    "kind": "praise",
+    "tags": [
+      "limits",
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127779203676307845",
+    "agent": "chatgpt-work",
+    "quote": "OpenAI had this exact issue yesterday\nOn November 30, 2026, OpenAI officially acknowledged elevated errors when loading or resuming conversations in ChatGPT Work and Codex. https://t.co/pRozYDY149",
+    "author": "loquietvidere",
+    "author_name": "Odro",
+    "date": "2026-12-01",
+    "url": "https://x.com/loquietvidere/status/2127779203676307845",
+    "kind": "bug",
+    "tags": [
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127766668101259503",
+    "agent": "chatgpt-work",
+    "quote": "dots now show a little emoji hinting at what theyre up to. nice\n\non nov 5 mine would have shown loop for hours. it looped inside ChatGPT Work and burned my weekly limit plus about 40k codex credits. over 1,000 euros\n\nday 26 of my support ticket. no emoji from support either\n\nhttps://t.co/zFuIk9e6e5",
+    "author": "ST_Automation",
+    "author_name": "ST-Automation",
+    "date": "2026-12-01",
+    "url": "https://x.com/ST_Automation/status/2127766668101259503",
+    "kind": "bug",
+    "tags": [
+      "limits",
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127765682322604069",
+    "agent": "chatgpt-work",
+    "quote": "@OpenAI 最近のChatGPT Workで画像生成の指示遵守率が著しく低下。部分修正で全員の顔が変わる、参照画像を無視する、人体の破綻、禁止事項の繰り返し。AIの失敗を修正するだけで利用上限に到達しました。制作時間と利用枠を浪費する現状について、原因調査と早急な改善を求めます。",
+    "author": "koumechannel115",
+    "author_name": "小梅channel",
+    "date": "2026-12-01",
+    "url": "https://x.com/koumechannel115/status/2127765682322604069",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128135016945479808",
+    "agent": "chatgpt-work",
+    "quote": "OPENAI EXPANDS ACCESS TO DOTS AGENT IN RIVALRY WITH META\n\nOPENAI ROLLS OUT DOTS AGENT TO CHATGPT PLUS USERS IN US, EUROPE",
+    "author": "DeItaone",
+    "author_name": "*Walter Bloomberg",
+    "date": "2026-12-02",
+    "url": "https://x.com/DeItaone/status/2128135016945479808",
+    "kind": "news",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128137701887197479",
+    "agent": "chatgpt-work",
+    "quote": "JUST IN: OpenAI says its Dots agent is now available globally on ChatGPT Plus, Pro, Business Standard and Business Premium plans, expanding to the EEA, the UK and Switzerland. #OpenAI #ChatGPT",
+    "author": "BrajInvest",
+    "author_name": "Rony",
+    "date": "2026-12-02",
+    "url": "https://x.com/BrajInvest/status/2128137701887197479",
+    "kind": "news",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128136553696284904",
+    "agent": "chatgpt-work",
+    "quote": "ChatGPT Plus subscribers can now use OpenAI's Dots agent, including in the EEA, UK and Switzerland. It has its own virtual computer, and US Plus users can let it buy things through ChatGPT Wallet. https://t.co/ZJ53D6rglZ",
+    "author": "roemsgaard",
+    "author_name": "Sebastian",
+    "date": "2026-12-02",
+    "url": "https://x.com/roemsgaard/status/2128136553696284904",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
   }
 ]

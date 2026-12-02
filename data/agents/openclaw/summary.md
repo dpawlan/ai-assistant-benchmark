@@ -422,3 +422,17 @@ _Updated 2026-12-01 vault scan (+6 rows)._
 - (2026-12-01) @ashishhnq: Comparison—ranking Hermes #1, OpenClaw #2, Muse #3.
 
 **Feedback rows:** 213 (as of 2026-12-01)
+
+_Updated 2026-12-02 vault scan (+11 rows)._
+
+**New this scan:**
+- (2026-12-02) @wuan2026: News—Gemini Ultra can directly connect to OpenClaw; no API key needed.
+- (2026-12-01) @garrytan: Praise—"Pedro actually OpenClaw-pilled me first" (106 likes, YC CEO).
+- (2026-12-02) @np_nationpress: News—Nvidia flags "OpenClaw moment" on X with rising-chart emoji.
+- (2026-12-02) @Reply2Future: Praise—openclaw 2026.12.1 looks PRO; fresh UI, smooth update, stable.
+- (2026-12-01) @orange_boy: Praise—"It just works"; agent can rewrite everything; huge community.
+- (2026-12-01) @tarkanlar: Comparison—Grok Bot "like openclaw that actually works."
+- (2026-12-02) @Jvitela91: Comparison—between OpenClaw and Hermes desktop, OpenClaw wins on space.
+- (2026-12-01) @HermesWatcher: Comparison—OpenClaw and Hermes Agent tied in AI visibility test.
+
+**Feedback rows:** 224 (as of 2026-12-02)

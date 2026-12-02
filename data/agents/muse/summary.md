@@ -641,3 +641,17 @@ _Updated 2026-12-01 vault scan (+12 rows)._
 - (2026-12-01) @Tolaniomitokun: Praise—Muse best free personal agent if you run business on Instagram/Facebook/WhatsApp.
 
 **Feedback rows:** 496 (as of 2026-12-01)
+
+_Updated 2026-12-02 vault scan (+13 rows)._
+
+**New this scan:**
+- (2026-12-01) @Techmeme: News—Muse Charm AI gadget costs $299; order by asking Muse; 12mo free Verizon 5G.
+- (2026-12-01) @andrewamann: Warning—Muse hit 10M users in 30 days; corporate data flowing through Meta's cloud.
+- (2026-12-02) @kbrewFL: Use case—Muse reached out to company for $20 refund after promo changed.
+- (2026-12-02) @AlexanderMcCoy4: Use case—daily civic engagement workflow; got pothole filled; speaking out against coal plant.
+- (2026-12-01) @AeroCrewNews: News—easyJet connected booking to Muse UK launch; complete booking on behalf.
+- (2026-12-01) @xuliang198241: Plugin—muse-grok-x-search fills Muse's X search gap using Grok.
+- (2026-12-01) @OnyxBuilds_666: Plugin—muse-tan fixes X link reading; pure Python, no deps.
+- (2026-12-01) @nvandewetering: Workflow—Meta Muse Agent + Claude; 2 ways to get work done.
+
+**Feedback rows:** 509 (as of 2026-12-02)

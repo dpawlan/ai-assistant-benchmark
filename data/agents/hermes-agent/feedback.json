@@ -5989,5 +5989,225 @@
     "source": "X",
     "collected_at": "2026-12-01",
     "notes": "Cantonese: Right, I mainly use Hermes+OpenClaw and Grok Bot now."
+  },
+  {
+    "id": "2128031075171770510",
+    "agent": "hermes-agent",
+    "quote": "@draslan_eth Everything goes through the Hermes agent. I send voice notes with any product idea or any thought I have, and the Hermes agent will process that transcript. Once there is something in place, it will add to my Obsidian vault.",
+    "author": "nelson687",
+    "author_name": "nelson",
+    "date": "2026-12-02",
+    "url": "https://x.com/nelson687/status/2128031075171770510",
+    "kind": "other",
+    "tags": [
+      "voice"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127808966092894270",
+    "agent": "hermes-agent",
+    "quote": "Fact of the day: \n\n> If you use a GPT model within Hermes Agent, Hermes Agent turn into a dim-witted deceiver...",
+    "author": "nzhurakov",
+    "author_name": "Nikita Zhurakov",
+    "date": "2026-12-01",
+    "url": "https://x.com/nzhurakov/status/2127808966092894270",
+    "kind": "other",
+    "tags": [
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128103136761966999",
+    "agent": "hermes-agent",
+    "quote": "the third time someone asks the same question in Discord, i'd have Hermes Agent flag it in Obsidian as a docs todo. fix the page once and give the next person an answer they can find on their own.\n\n@boxmining spotted and broke down a detail worth copying from witcheer's workflow at @NousResearch: Hermes Agent sorts questions, tracks feedback, and drafts replies. @witcheer still decides what gets posted",
+    "author": "real_kukuruza",
+    "author_name": "Daniil Kukuruza",
+    "date": "2026-12-02",
+    "url": "https://x.com/real_kukuruza/status/2128103136761966999",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127826141608095836",
+    "agent": "hermes-agent",
+    "quote": "AgentMail is now in the official Hermes Agent Plugin Marketplace.\n\nhermes plugins install theagentmail\n\nGives your Hermes agent its own @theagentmail.net inbox (send, read, attachments, webhooks with pre_tool_call approval). MIT open source, $1/mo flat, first month free.\n\nhttps://t.co/FLDhw7AeVM",
+    "author": "urivalev",
+    "author_name": "Uri",
+    "date": "2026-12-01",
+    "url": "https://x.com/urivalev/status/2127826141608095836",
+    "kind": "other",
+    "tags": [
+      "email",
+      "voice",
+      "mobile",
+      "integration",
+      "automation"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128115932753273095",
+    "agent": "hermes-agent",
+    "quote": "Releasing the @thinkymachines Inkling-2-Mini harness adapter for @NousResearch hermes agent!\n\nTrained on high reasoning mode, SWE-Bench Pro goes from pass@3: 72% -> 84% with 40% fewer tokens\n\nInkling-2-Mini is now more efficient and more decisive, inside Hermes agent.\n\nTrained on the hard subset of UltraTerminal RL envs!\n\nhttps://t.co/GlybW6uIxe",
+    "author": "yb2698",
+    "author_name": "younes",
+    "date": "2026-12-02",
+    "url": "https://x.com/yb2698/status/2128115932753273095",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127854080269676764",
+    "agent": "hermes-agent",
+    "quote": "New article from @bankless:\n\nVenice Joins Nous Research's Hermes Agent Plugin Catalog\n\nVenice announced it is now available as a plugin for Nous Research's open-source Hermes Agent, allowing users to run the plugin and select Venice models by name. https://t.co/oO3RMaoHw4",
+    "author": "onchainpulsenet",
+    "author_name": "Onchainpulse",
+    "date": "2026-12-01",
+    "url": "https://x.com/onchainpulsenet/status/2127854080269676764",
+    "kind": "other",
+    "tags": [
+      "integration",
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128038249700671818",
+    "agent": "hermes-agent",
+    "quote": "なんかHermes Agent＋Qwen3.8-Flash-Nextが、日に日に賢くなってきている気がしていて、これがローカル環境だけで動いているということを時々思い出しては「ハッ！」とする今日このごろです。\n\nこれはいったい！？\n\nHermes Agentのおかげでしょうか？\n\nもう自分の中では、Claude Code＋Opus5.5とHermes Agent＋Qwen3.8-Flash-Nextの境界線がどんどん曖昧になってきています。",
+    "author": "webkenbee",
+    "author_name": "POSSWEB代表",
+    "date": "2026-12-02",
+    "url": "https://x.com/webkenbee/status/2128038249700671818",
+    "kind": "other",
+    "tags": [
+      "coding",
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127968445316649219",
+    "agent": "hermes-agent",
+    "quote": "I reached OpenCode's limit, so I'm reorganizing my AI stack for a more stable subscription system.\n\n1. Hark — brainstorms everything and larger ideas  \n2. Hermes Agent — the best there is  \n3. Grok - The new Grok Build is great just sucks can't use the other models like before but still strong use cases.\n\nWhat is your current stack? \n\nI used up my Grok, OpenCode, and Hark limits. \n\nI enjoy OpenCode for coding; it has mostly replaced Grok over the last month. \n\nThese past 3 weeks I've mostly used Hark and Hermes Agent (Hy4 model), which was the greatest experience ever within Hermes.",
+    "author": "pablothethinker",
+    "author_name": "Pablo",
+    "date": "2026-12-02",
+    "url": "https://x.com/pablothethinker/status/2127968445316649219",
+    "kind": "praise",
+    "tags": [
+      "limits",
+      "coding",
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127857923212853331",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent changed my life.\n\nnow it's your turn:\n\nhttps://t.co/XmUMNjDa1v\n\neverything you need to build your first Hermes agent in one place.\n\none prompt to set it up or follow the guide manually, up to you.\n\nI built it for you, just give it a shot and you'll see why. https://t.co/9c7CLjoKvt",
+    "author": "0xdierich",
+    "author_name": "Imadierich",
+    "date": "2026-12-01",
+    "url": "https://x.com/0xdierich/status/2127857923212853331",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127908133809078526",
+    "agent": "hermes-agent",
+    "quote": "I asked 4 AIs the same 10 buyer questions about personal AI agents.\n\n40 answers in under 2 minutes, for $0.195.\n\nThe surprise: OpenClaw and Hermes Agent are basically tied, and the winner changes depending on which AI you ask.\n\nChatGPT put OpenClaw first (3 times)\nPerplexity put Hermes Agent first (2 times)\nGemini and Google's AI Mode put neither one first\nTotal mentions: OpenClaw 12 of 40, Hermes Agent 11 of 40\n\nCheck ChatGPT alone and you miss 3 of the 4.\n\nDoing this by hand is 40 separate chats. I used the /ai-visibility skill from @Glasserai instead: one prompt, name your category, and it runs ChatGPT, Gemini, Perplexity and Google's AI Mode, then shows who gets named, who comes first and which sites they cite.\n\nOne follow-up question turned the gaps into a list of what Hermes should publish next.\n\nThe full run is in the video. Prompt below",
+    "author": "HermesWatcher",
+    "author_name": "Hermes Release Watch",
+    "date": "2026-12-01",
+    "url": "https://x.com/HermesWatcher/status/2127908133809078526",
+    "kind": "other",
+    "tags": [
+      "voice",
+      "vs-chatgpt-work",
+      "vs-openclaw"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127765001783967894",
+    "agent": "hermes-agent",
+    "quote": "Six weeks ago my @NousResearch Hermes agent rebuilt my new site for AI search. ChatGPT is still its biggest traffic source.\n\nAnd the bit I couldn't prove yet now has an answer:\n\n85% of November's email sign-ups came from ChatGPT visitors!\n\nThey sign up at 28%. Everyone else: https://t.co/xggJp2ZYxw https://t.co/Bes1tKwNS1",
+    "author": "jamesbrooksco",
+    "author_name": "James Brooks",
+    "date": "2026-12-01",
+    "url": "https://x.com/jamesbrooksco/status/2127765001783967894",
+    "kind": "other",
+    "tags": [
+      "email",
+      "vs-chatgpt-work"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127765424905335150",
+    "agent": "hermes-agent",
+    "quote": "Your gateway can crash now without leaving a runaway build behind.\nHERMES AGENT: 5 substantial commits in the last 24h\n\nForeground commands launched from the gateway now run in their own systemd scope. Memory-heavy builds and tests stay isolated from messaging, and a https://t.co/ryQmFRcmpS",
+    "author": "SmelterLabsai",
+    "author_name": "Smelter Labs AI",
+    "date": "2026-12-01",
+    "url": "https://x.com/SmelterLabsai/status/2127765424905335150",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128096347421356510",
+    "agent": "hermes-agent",
+    "quote": "@jeSIs_x Way too much space taken up here. Between OpenClaw and Hermes desktop app, OpenClaw wins. https://t.co/gejyEC7FeX",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-12-02",
+    "url": "https://x.com/Jvitela91/status/2128096347421356510",
+    "kind": "comparison",
+    "tags": [
+      "mobile",
+      "vs-openclaw"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
   }
 ]

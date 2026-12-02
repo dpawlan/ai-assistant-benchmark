@@ -539,3 +539,17 @@ _Updated 2026-12-01 vault scan (+7 rows)._
 - (2026-12-01) @ashishhnq: Comparison—ranking Hermes #1, OpenClaw #2, Muse #3.
 
 **Feedback rows:** 339 (as of 2026-12-01)
+
+_Updated 2026-12-02 vault scan (+13 rows)._
+
+**New this scan:**
+- (2026-12-01) @0xdierich: Praise—"Hermes Agent changed my life"; shares setup guide; 53 likes.
+- (2026-12-02) @yb2698: News—Inkling-2-Mini harness adapter released; SWE-Bench Pro 72%→84% with 40% fewer tokens.
+- (2026-12-01) @urivalev: Plugin—AgentMail now in official Hermes Plugin Marketplace; $1/mo inbox.
+- (2026-12-01) @onchainpulsenet: News—Venice joins Hermes Agent Plugin Catalog; select Venice models by name.
+- (2026-12-02) @pablothethinker: Praise—"Hermes Agent is the best there is"; reorganizing AI stack around it.
+- (2026-12-02) @nelson687: Workflow—voice notes go through Hermes agent to Obsidian vault.
+- (2026-12-02) @webkenbee: Praise—Hermes+Qwen3.8 boundary with Claude+Opus5.5 becoming blurry; local LLM learning.
+- (2026-12-01) @HermesWatcher: Comparison—OpenClaw and Hermes Agent tied in AI visibility test.
+
+**Feedback rows:** 352 (as of 2026-12-02)

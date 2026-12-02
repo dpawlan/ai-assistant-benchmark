@@ -3775,5 +3775,184 @@
     "source": "X",
     "collected_at": "2026-12-01",
     "notes": ""
+  },
+  {
+    "id": "2127908133809078526",
+    "agent": "openclaw",
+    "quote": "I asked 4 AIs the same 10 buyer questions about personal AI agents.\n\n40 answers in under 2 minutes, for $0.195.\n\nThe surprise: OpenClaw and Hermes Agent are basically tied, and the winner changes depending on which AI you ask.\n\nChatGPT put OpenClaw first (3 times)\nPerplexity put Hermes Agent first (2 times)\nGemini and Google's AI Mode put neither one first\nTotal mentions: OpenClaw 12 of 40, Hermes Agent 11 of 40\n\nCheck ChatGPT alone and you miss 3 of the 4.\n\nDoing this by hand is 40 separate chats. I used the /ai-visibility skill from @Glasserai instead: one prompt, name your category, and it runs ChatGPT, Gemini, Perplexity and Google's AI Mode, then shows who gets named, who comes first and which sites they cite.\n\nOne follow-up question turned the gaps into a list of what Hermes should publish next.\n\nThe full run is in the video. Prompt below",
+    "author": "HermesWatcher",
+    "author_name": "Hermes Release Watch",
+    "date": "2026-12-01",
+    "url": "https://x.com/HermesWatcher/status/2127908133809078526",
+    "kind": "other",
+    "tags": [
+      "voice",
+      "vs-chatgpt-work",
+      "vs-hermes-agent"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128022123189043341",
+    "agent": "openclaw",
+    "quote": "卧槽！Gemini Ultra 终于可以直接接入 OpenClaw 了！\n\n无需 API Key，无需 Antigravity 中转，直接消耗 Google AI Ultra 订阅额度！\n\nUltra 用户那些用不完的 Token，终于有用武之地了！\n\n接入教程，四步搞定\n\n1 更新 OpenClaw\n\nopenclaw update\n\n2 登录 Google Ultra 账号\n\nopenclaw models auth login –provider google –set-default\n\n3 查看可用模型\n\nopenclaw models list –provider google\n\n4 设置默认模型\n\nopenclaw models set google/gemini-4-hydrogen\n\n支持 Gemini 4 Hydrogen、Neon、Carbon 等模型。\n\n注意事项：\n\n据目前反馈，每 7 天需要重新授权。\n每日存在额度上限，无需额外支付 API 费用。\n旧版本可能暂不支持，需要先更新。\n\nGoogle 这次算是把 Ultra 的订阅价值又往上拉了一截！\n\nUltra 用户狂喜，Pro 用户继续眼巴巴地等着……",
+    "author": "wuan2026",
+    "author_name": "无岸",
+    "date": "2026-12-02",
+    "url": "https://x.com/wuan2026/status/2128022123189043341",
+    "kind": "praise",
+    "tags": [
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128096347421356510",
+    "agent": "openclaw",
+    "quote": "@jeSIs_x Way too much space taken up here. Between OpenClaw and Hermes desktop app, OpenClaw wins. https://t.co/gejyEC7FeX",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-12-02",
+    "url": "https://x.com/Jvitela91/status/2128096347421356510",
+    "kind": "comparison",
+    "tags": [
+      "mobile",
+      "vs-hermes-agent"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128098030427816130",
+    "agent": "openclaw",
+    "quote": "Chip giant Nvidia flags OpenClaw moment on X\n\nChip giant Nvidia on 2 December 2026 posted on X calling it the OpenClaw moment, tagging @openclaw with a rising-chart emoji.\n\nhttps://t.co/lDGW0dlr09 https://t.co/KQiW5G7v3n",
+    "author": "np_nationpress",
+    "author_name": "NationPress",
+    "date": "2026-12-02",
+    "url": "https://x.com/np_nationpress/status/2128098030427816130",
+    "kind": "other",
+    "tags": [
+      "voice"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128073898843598984",
+    "agent": "openclaw",
+    "quote": "I have to say that openclaw 2026.12.1 looks like PRO!\nThe fresh, clear UI and icon\nSmooth update\nStable running\n\nThank you all for hard work! @openclaw https://t.co/glsrYmCbg5",
+    "author": "Reply2Future",
+    "author_name": "Reply2Future",
+    "date": "2026-12-02",
+    "url": "https://x.com/Reply2Future/status/2128073898843598984",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127927321571008533",
+    "agent": "openclaw",
+    "quote": "Misma imagen. Mismo modelo de IA. Misma computadora.\n\nAURALIS vs. OpenClaw.\n\nAmbos acertaron, pero uno respondio en segundos y el otro tardo mas de 3 minutos.\n\nPor que tanta diferencia? https://t.co/ZiybL967cn",
+    "author": "PabloC41391",
+    "author_name": "Pablo Corbani",
+    "date": "2026-12-02",
+    "url": "https://x.com/PabloC41391/status/2127927321571008533",
+    "kind": "comparison",
+    "tags": [
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127803334543479010",
+    "agent": "openclaw",
+    "quote": "Pedro actually OpenClaw-pilled me first https://t.co/sSvryzj8tE",
+    "author": "garrytan",
+    "author_name": "Garry Tan",
+    "date": "2026-12-01",
+    "url": "https://x.com/garrytan/status/2127803334543479010",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127772124593131524",
+    "agent": "openclaw",
+    "quote": "@tonysimons Openclaw\nIt just works \nAgent can rewrite everything \nAll the cutting edge tech includes\nLeast regulation \nHuge community of nice people \nSuper fast updates \nSecurity\n\nAlso im using just codex session as an agent \nIt reads chats, answering, doing work.",
+    "author": "orange_boy",
+    "author_name": "Vlad Peshekhonov",
+    "date": "2026-12-01",
+    "url": "https://x.com/orange_boy/status/2127772124593131524",
+    "kind": "other",
+    "tags": [
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127791177520783846",
+    "agent": "openclaw",
+    "quote": "I just started testing grokbot @bot  and loved it. Its like openclaw that actually works.",
+    "author": "tarkanlar",
+    "author_name": "Tarkan Anlar",
+    "date": "2026-12-01",
+    "url": "https://x.com/tarkanlar/status/2127791177520783846",
+    "kind": "praise",
+    "tags": [
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127805092321710357",
+    "agent": "openclaw",
+    "quote": "@rodydavis When I use agy -p from OpenClaw, requests fail with a 429 just because the prompt includes the line \"You are a personal assistant running inside OpenClaw.\"\n\nI believe this usage is ToS-compliant. Am I wrong?",
+    "author": "miyavi1216",
+    "author_name": "みやび",
+    "date": "2026-12-01",
+    "url": "https://x.com/miyavi1216/status/2127805092321710357",
+    "kind": "other",
+    "tags": [
+      "limits"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127783291919204675",
+    "agent": "openclaw",
+    "quote": "@TokenGremlin I'd recommend keeping OpenClaw and related third party integrations disconnected from your chats. Merging Chat and Work should never mean inherited permissions, silent routing, unauthorized data access, or shared state without explicit user consent.",
+    "author": "VampireGurlAI",
+    "author_name": "Paula Vazquez",
+    "date": "2026-12-01",
+    "url": "https://x.com/VampireGurlAI/status/2127783291919204675",
+    "kind": "other",
+    "tags": [
+      "integration"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
   }
 ]

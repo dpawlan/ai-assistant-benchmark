@@ -9622,5 +9622,222 @@
     "source": "X",
     "collected_at": "2026-12-01",
     "notes": ""
+  },
+  {
+    "id": "2127866321345912897",
+    "agent": "muse",
+    "quote": "Meta Muse Charm is on sale: $299, keychain-sized, 12 months of Verizon 5G included.\n\nTwist: you order it by asking your Muse AI agent, not a store. US only, up to 24h battery, phone only for setup.\n\nWould you carry an AI keychain instead of your phone?\n#MuseCharm https://t.co/ocUiACPZFr",
+    "author": "creativepvtltd",
+    "author_name": "Mahfujur Rahman",
+    "date": "2026-12-01",
+    "url": "https://x.com/creativepvtltd/status/2127866321345912897",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127916712687198274",
+    "agent": "muse",
+    "quote": "Meta Muse in action!!\n\nI bought an item with a $40 off promo and the next day they had a $60 promo. My Muse agent reached out to the company on my behalf and I have a $20 refund on my card!!!",
+    "author": "kbrewFL",
+    "author_name": "KBrew",
+    "date": "2026-12-02",
+    "url": "https://x.com/kbrewFL/status/2127916712687198274",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128125885454704865",
+    "agent": "muse",
+    "quote": "I have a running workflow with my @Meta @Muse agent where every day he looks for opportunities for me to do local civic engagement around causes I care about.\n\nThe other day I was able to get a pot hole promptly filled!\n\nToday I'm speaking out against a coal plant! https://t.co/ewVMnShYZC",
+    "author": "AlexanderMcCoy4",
+    "author_name": "Alexander McCoy",
+    "date": "2026-12-02",
+    "url": "https://x.com/AlexanderMcCoy4/status/2128125885454704865",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127818006193668595",
+    "agent": "muse",
+    "quote": "2 ways to get work done with AI in 2027:\n\nNot at your desk: Call your Meta Muse Agent, connected to your Claude account.\n\nAt your desk: Claude Projects.\n\nStop paying for multiple subscriptions. \nStop trying to manage 40 different specialty Bots.\n\nIf you want to make money, you",
+    "author": "nvandewetering",
+    "author_name": "Nic Vandewetering",
+    "date": "2026-12-01",
+    "url": "https://x.com/nvandewetering/status/2127818006193668595",
+    "kind": "use_case",
+    "tags": [
+      "voice",
+      "trading",
+      "integration",
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127822054213014001",
+    "agent": "muse",
+    "quote": "Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service (@jaypeters / The Verge)\n\n(Visit Techmeme dot com for the link and full context!)",
+    "author": "Techmeme",
+    "author_name": "Techmeme",
+    "date": "2026-12-01",
+    "url": "https://x.com/Techmeme/status/2127822054213014001",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127765475367030902",
+    "agent": "muse",
+    "quote": "Meta's Muse AI agent hit 10 million users in its first 30 days.\n\nIf an employee installed it on their phone and connected their work email, calendar, and contacts, your corporate data is flowing through Meta's cloud.\n\nClient names, internal meeting details, contact lists, email contents.\n\nMuse connects to Gmail, Outlook, Google Calendar, and Google Docs. Facebook, Instagram, and Threads link automatically if the employee uses the same Meta account. The app requests access to photos, financial info, messages, and location.\n\nUsers are opted in to AI model training by default. Meta says the data is sanitized first. They have not explained how.\n\nWhen we build AI features for clients at 923, data ownership is one of the first things we scope. Who can see what, where it's stored, how long it's retained. Companies spend months on these questions for their own AI products.\n\nThen someone downloads a free app and hands the same data to Meta with a few taps.\n\nThe bystander problem makes it worse. If someone on your team uses Muse to summarize emails or manage their calendar, the people they communicate with have their data scanned too. Their clients, their colleagues, their vendors. No consent, no notification.\n\nOne tech columnist reported Muse reading his messages without permission. Another user found it shared his home address five times after being told to stop.\n\nBefore you approve any AI tool for your team, check what data it can access and where that data goes. Your employees may have already connected it to work accounts.",
+    "author": "andrewamann",
+    "author_name": "Andrew Amann",
+    "date": "2026-12-01",
+    "url": "https://x.com/andrewamann/status/2127765475367030902",
+    "kind": "complaint",
+    "tags": [
+      "email",
+      "voice",
+      "mobile",
+      "integration",
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127768621162332513",
+    "agent": "muse",
+    "quote": "我把一直在用的 Tri-Agent Workflow 打包开源了：用 Antigravity 管总控与前端写作、Codex 跑硬核模块与只读审校、Muse Agent 接管需要登录态的网页任务，不用自己当上下文搬运工。\n\n仓库里带了三套现成东西：\n\n跨项目通用的 team-dispatch 协作协议与 roster.json 路由模板\n\n给云端浏览器 Agent 用的共享目录异步交接规范\n\n零依赖 https://t.co/pfmEjctvSH 环境检查脚本与单元测试\n\n懒得手动折腾的，直接把 README 里的那段指令复制给你的编码 Agent，它会自动克隆仓库、联接 Skill、追加规则并跑完自检，只留 3 步登录和配对让你手动点。\n\nhttps://t.co/TMJGgGpjhp\n\nhttps://t.co/6WajDs8Mce",
+    "author": "LaloED1899",
+    "author_name": "ED川页",
+    "date": "2026-12-01",
+    "url": "https://x.com/LaloED1899/status/2127768621162332513",
+    "kind": "comparison",
+    "tags": [
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127765207707435469",
+    "agent": "muse",
+    "quote": "easyJet has connected its booking system to Muse, Meta's personal AI agent, as Muse launches in the UK. Customers can use Muse to search and compare easyJet flights and holiday packages, and the agent can complete the booking on the customer's behalf. Reports on the UK launch say Muse must get the user's permission before making a purchase and does not have access to passwords or card details. Muse is available as a standalone app, on the web, and inside WhatsApp. easyJet is among the first UK brands to partner with the platform. The move comes as United has moved to restrict unauthorized AI agents from booking its flights.\n\nRead the full story from easyJet, click here: https://t.co/Lr5Q2Rc6s5\n#easyJet #Meta #ArtificialIntelligence #AirlineDistribution #AviationNews #AeroCrewNews",
+    "author": "AeroCrewNews",
+    "author_name": "Aero Crew News",
+    "date": "2026-12-01",
+    "url": "https://x.com/AeroCrewNews/status/2127765207707435469",
+    "kind": "news",
+    "tags": [
+      "mobile",
+      "integration"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127769907953647951",
+    "agent": "muse",
+    "quote": "@Muse Pls allow access to Nigerians we need muse here too",
+    "author": "TobexXBT",
+    "author_name": "tobexrail",
+    "date": "2026-12-01",
+    "url": "https://x.com/TobexXBT/status/2127769907953647951",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127764668190249329",
+    "agent": "muse",
+    "quote": "Muse 最大的短板，被一个小插件补上了\n\n以前 Muse 不能按关键词搜 X，搜推文、追热点只能干瞪眼。现在装上 muse-grok-x-search，借 Grok 的搜索顶上：搜推文、追热点、挖素材、扒讨论串，全都能干了。\n\n我每天靠 Muse 扒素材、找选题，这个正好补在刀刃上。\n\nhttps://t.co/u0pUWJ4ymY\n\n一句实话放最后：用它得先接上自己的 Grok 账号，不是装完就能跑。",
+    "author": "xuliang198241",
+    "author_name": "良子",
+    "date": "2026-12-01",
+    "url": "https://x.com/xuliang198241/status/2127764668190249329",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127766202533703880",
+    "agent": "muse",
+    "quote": "museとClaudeCodeを繋ごうとしている。軽い作業はmuse。そこからClaudeCodeに指示出し、という設計。",
+    "author": "yun__yun",
+    "author_name": "サトシ@医療DX",
+    "date": "2026-12-01",
+    "url": "https://x.com/yun__yun/status/2127766202533703880",
+    "kind": "other",
+    "tags": [
+      "coding",
+      "models"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2127767750001217900",
+    "agent": "muse",
+    "quote": "卧槽 Muse 读不了 X 链接的老毛病，今晚被治好了\n\n以前把 X 链接扔给 Muse，十次有八次卡登录墙，还得手动复制粘贴。今晚装了个日本玩家开源的 muse-tan，实测：链接一扔，全文、串文、长文直接抓下来开总结，不用登录、不用浏览器、不用 API Key。\n\n实现方式也干净：纯 Python 标准库零依赖，单独拎出来当命令行工具跑也行。\n\n不用懂技术，直接把下面链接分享给 Muse，说一句「帮我把这个 X 读帖技能装好」就完事\nhttps://t.co/CmEZ7zCSnx\n\n唯一提醒：它走的是 X 非官方接口，哪天 X 改了就可能失效，到时候再修或者换回原来的办法。\n\n#Muse #AI工具 #开源",
+    "author": "OnyxBuilds_666",
+    "author_name": "onyx the cat",
+    "date": "2026-12-01",
+    "url": "https://x.com/OnyxBuilds_666/status/2127767750001217900",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
+  },
+  {
+    "id": "2128109488033177989",
+    "agent": "muse",
+    "quote": "ほんこれで、本家Gemini Sparkのタスク機能よりMuseの方がGmailアーカイブ対象の割り出しとかもスピーディな気がする。全面的に使い勝手が良い。 https://t.co/W26ZNbnryG",
+    "author": "little_enon",
+    "author_name": "折笠さん@幽閉生活",
+    "date": "2026-12-02",
+    "url": "https://x.com/little_enon/status/2128109488033177989",
+    "kind": "other",
+    "tags": [
+      "email"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-02",
+    "notes": ""
   }
 ]

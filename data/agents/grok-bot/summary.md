@@ -749,3 +749,17 @@ _Updated 2026-12-01 vault scan (+20 rows)._
 - (2026-11-30) @o_dium: Comparison—ranks Grokbot #1 for AI agents, ChatGPT work mode #2.
 
 **Feedback rows:** 1671 (as of 2026-12-01)
+
+_Updated 2026-12-02 vault scan (+18 rows)._
+
+**New this scan:**
+- (2026-12-02) @AgentMsgr: News—model selection coming (Opus 5.5, Fable 5.2, Astra, Grok 4.8); users will choose model per bot.
+- (2026-12-02) @k1rallik: Viral—16yo Chinese student built trading system making $30k/month; 6 agents on night shift.
+- (2026-12-02) @CarolinaDill: Tip—Gmail integration sorts mail, drafts replies, reads sign-in codes without prompting user.
+- (2026-12-01) @AgentMsgr: Tip—don't poll inbox manually; set up instant wake webhooks to save usage.
+- (2026-12-02) @autoinautonomy: Complaint—unified plan reduced Grok Bot capacity vs separate SuperGrok Heavy.
+- (2026-12-02) @telegraphic_dev: Workflow—Grok Bot over webhooks calling Dots over MCP; bidirectional ping-back pattern.
+- (2026-12-01) @tarkanlar: Comparison—loved Grok Bot; "it's like openclaw that actually works."
+- (2026-12-01) @PraetoBorealis: Praise—Grok bot does excellent work for music videos, album covers, subtitle files.
+
+**Feedback rows:** 1689 (as of 2026-12-02)

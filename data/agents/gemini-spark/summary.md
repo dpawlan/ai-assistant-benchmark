@@ -202,3 +202,10 @@ _Updated 2026-12-01 vault scan (+4 rows)._
 - (2026-11-30) @KOTOHAlink: Use case—outsourcing Threads posting and artist activities to Kagari-kun (Gemini Spark origin); external persona forming.
 
 **Feedback rows:** 70 (as of 2026-12-01)
+
+_Updated 2026-12-02 vault scan (+1 row)._
+
+**New this scan:**
+- (2026-12-02) @little_enon: Comparison—native Gemini Spark task feature slower than Muse for Gmail archive targeting.
+
+**Feedback rows:** 71 (as of 2026-12-02)

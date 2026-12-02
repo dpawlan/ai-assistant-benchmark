@@ -199,3 +199,17 @@ _Updated 2026-12-01 vault scan (+3 rows)._
 - (2026-11-30) @o_dium: Comparison—ranks Grokbot #1, ChatGPT work mode #2, Claude #3 for vibecoding.
 
 **Feedback rows:** 84 (as of 2026-12-01)
+
+_Updated 2026-12-02 vault scan (+14 rows)._
+
+**New this scan:**
+- (2026-12-02) @DeItaone: News—OpenAI expands Dots agent to ChatGPT Plus users in US, Europe (52 likes).
+- (2026-12-02) @roemsgaard: News—Dots available in EEA, UK, Switzerland; virtual computer; ChatGPT Wallet for purchases.
+- (2026-12-01) @ST_Automation: Bug—dot looped in ChatGPT Work, burned 40k codex credits; day 26 waiting for support.
+- (2026-12-02) @PeoplewhotipGod: Bug—ChatGPT Work doesn't recognize uploaded documents.
+- (2026-12-02) @JacobRothfield: Question—limits combined means chat is worse version of work?
+- (2026-12-01) @koumechannel115: Complaint—image generation instruction compliance dropped; faces change, refs ignored.
+- (2026-12-02) @telegraphic_dev: Workflow—Dot connected over MCP with Grok Bot over webhooks.
+- (2026-12-01) @AIWorkRecipes: Complaint—Agent Mode spent 26 mins on reviews; couldn't read Google.
+
+**Feedback rows:** 98 (as of 2026-12-02)

@@ -49,3 +49,5 @@ data/sources.local.json
 data/agents/*/contrib/
 data/contrib-pulled.json
 contrib/
+
+.wrapped-data/

@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import { demo, validateRecap } from '../src/lib/wrapped-schema.ts';
+assert.throws(()=>validateRecap({...demo,topics:[{name:'x',count:-1,detail:'x'}]}));
+assert.throws(()=>validateRecap({...demo,basis:'verified'}));
+assert.equal(validateRecap({...demo,secret:'never copy'}).secret,undefined);
+const base=process.env.WRAPPED_TEST_URL||'http://127.0.0.1:3034';
+if(!['localhost','127.0.0.1'].includes(new URL(base).hostname)) throw Error('Tests only run locally.');
+async function post(body,cookie='',token=''){return fetch(base+'/api/wrapped',{method:'POST',headers:{'Content-Type':'application/json',...(cookie?{cookie}:{}),...(token?{authorization:'Bearer '+token}:{})},body:JSON.stringify(body)});}
+const created=await post({action:'create'});assert.equal(created.status,200);const {id}=await created.json();const cookie=created.headers.get('set-cookie').split(';')[0];
+assert.equal((await fetch(`${base}/api/wrapped?id=${id}`)).status,403);
+const owner=await (await fetch(`${base}/api/wrapped?id=${id}`,{headers:{cookie}})).json();const token=owner.submissionUrl.split('/').pop();
+assert.equal((await fetch(`${base}/api/wrapped?id=${id}&public=1`)).status,404);
+assert.equal((await post({action:'submit',recap:demo},'','wrong')).status,401);
+assert.equal((await post({action:'submit',recap:{...demo,topics:[]}},'',token)).status,400);
+assert.equal((await post({action:'submit',recap:demo},'',token)).status,200);
+assert.equal((await post({action:'submit',recap:demo},'',token)).status,409);
+assert.equal((await post({action:'publish',id},'',token)).status,403);
+assert.equal((await post({action:'publish',id},cookie)).status,200);
+let published=await(await fetch(`${base}/api/wrapped?id=${id}&public=1`)).json();assert.equal(published.recap.name,demo.name);assert(!published.token);assert(!published.ownerHash);
+assert.equal((await post({action:'edit',id,recap:{...demo,name:'PRIVATE EDIT'}},cookie)).status,200);
+published=await(await fetch(`${base}/api/wrapped?id=${id}&public=1`)).json();assert.equal(published.recap.name,demo.name);
+assert.equal((await post({action:'unpublish',id},cookie)).status,200);assert.equal((await fetch(`${base}/api/wrapped?id=${id}&public=1`)).status,404);
+console.log('Passed: validation, owner access, write-only agent token, single submission, private drafts, published snapshots, unpublish.');

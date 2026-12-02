@@ -23,7 +23,7 @@ assert.equal((await post({action:'submit',recap:demo},'',token)).status,409);
 assert.equal((await post({action:'publish',id},'',token)).status,403);
 assert.equal((await post({action:'publish',id},cookie)).status,200);
 let published=await(await fetch(`${base}/api/wrapped?id=${id}&public=1`)).json();assert.equal(published.recap.name,demo.name);assert(!published.token);assert(!published.ownerHash);
-assert.equal((await post({action:'edit',id,recap:{...demo,name:'PRIVATE EDIT'}},cookie)).status,200);
+assert.equal((await post({action:'edit',id,recap:{...demo,name:'PRIVATE EDIT'}},cookie)).status,400);
 published=await(await fetch(`${base}/api/wrapped?id=${id}&public=1`)).json();assert.equal(published.recap.name,demo.name);
 assert.equal((await post({action:'unpublish',id},cookie)).status,200);assert.equal((await fetch(`${base}/api/wrapped?id=${id}&public=1`)).status,404);
 console.log('Passed: validation, owner access, write-only agent token, single submission, private drafts, published snapshots, unpublish.');

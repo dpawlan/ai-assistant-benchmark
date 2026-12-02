@@ -1,5 +1,5 @@
 export const metricLabels = {
- messagesSent:'Messages you sent', agentReplies:'Agent replies', distinctTasks:'Tasks requested', taskTypes:'Types of tasks',
+ messagesSent:'Messages you sent', agentReplies:'Agent messages', distinctTasks:'Tasks requested', taskTypes:'Types of tasks',
  waitingMinutes:'Minutes waiting', activeMinutes:'Active minutes', busiestDayMessages:'Messages on your busiest day',
  longestThreadMessages:'Messages in your longest thread', averageWords:'Words per message', longestMessageWords:'Words in your longest message',
  revisionRounds:'Revision rounds on one task', thanks:'Thank-yous', please:'Polite requests', apologies:'Apologies to your agent', complaints:'Explicit complaints', verifications:'Requests to double-check'

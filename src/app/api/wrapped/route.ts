@@ -18,7 +18,7 @@ export async function POST(req:NextRequest){
  const body=JSON.parse(text);
  if(body.action==='submit'){
  const token=(req.headers.get('authorization')||'').replace(/^Bearer /,'');const d=await byToken(token);if(!d)return json({error:'Submission link is invalid or expired.'},401);
- if(d.recap)return json({error:'This link has already received a recap. Ask the owner to edit their draft.'},409);
+ if(d.recap)return json({error:'This link has already received a recap. Create a new recap to submit again.'},409);
  d.recap=validateRecap(body.recap);await save(d);return json({ok:true,message:'Recap received privately. Only the owner can review and publish it.'});
  }
  if(req.headers.get('origin') && req.headers.get('origin')!==requestOrigin(req))return json({error:'Invalid origin.'},403);
@@ -27,7 +27,7 @@ export async function POST(req:NextRequest){
  const res=json({id:d.id});res.cookies.set('wrapped_'+d.id,key,{httpOnly:true,sameSite:'strict',secure:req.nextUrl.protocol==='https:',path:'/',maxAge:7*86400});return res;
  }
  const d=await read(String(body.id||''));if(!d||!authorized(d,req.cookies.get('wrapped_'+d.id)?.value||''))return json({error:'You do not have access to this draft.'},403);
- if(body.action==='edit'){d.recap=validateRecap(body.recap);}
+ if(body.action==='import'){if(d.recap)return json({error:'Recaps cannot be edited. Create a new recap to import again.'},409);d.recap=validateRecap(body.recap);}
  else if(body.action==='publish'){if(!d.recap)return json({error:'Add a recap first.'},400);d.published=structuredClone(d.recap);}
  else if(body.action==='unpublish'){d.published=null;}
  else return json({error:'Unknown action.'},400);

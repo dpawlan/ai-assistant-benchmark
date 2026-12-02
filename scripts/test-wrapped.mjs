@@ -1,8 +1,14 @@
 import assert from 'node:assert/strict';
-import { demo, validateRecap } from '../src/lib/wrapped-schema.ts';
+import { registerHooks } from 'node:module';
+registerHooks({resolve(specifier,context,next){return next(specifier==='./wrapped-stats'?'./wrapped-stats.ts':specifier,context);}});
+const { demo, validateRecap } = await import('../src/lib/wrapped-schema.ts');
 assert.throws(()=>validateRecap({...demo,topics:[{name:'x',count:-1,detail:'x'}]}));
 assert.throws(()=>validateRecap({...demo,basis:'verified'}));
 assert.equal(validateRecap({...demo,secret:'never copy'}).secret,undefined);
+assert.equal(validateRecap(demo).metrics.length,9);
+assert.throws(()=>validateRecap({...demo,metrics:[{key:'messagesSent',value:123,basis:'counted',evidence:'',context:''}]}));
+assert.throws(()=>validateRecap({...demo,metrics:[{key:'activeMinutes',value:30,basis:'counted',evidence:'test',context:''}]}));
+assert.throws(()=>validateRecap({...demo,taskBreakdown:[{name:'x',count:1,detail:'x'}]}));
 const base=process.env.WRAPPED_TEST_URL||'http://127.0.0.1:3034';
 if(!['localhost','127.0.0.1'].includes(new URL(base).hostname)) throw Error('Tests only run locally.');
 async function post(body,cookie='',token=''){return fetch(base+'/api/wrapped',{method:'POST',headers:{'Content-Type':'application/json',...(cookie?{cookie}:{}),...(token?{authorization:'Bearer '+token}:{})},body:JSON.stringify(body)});}

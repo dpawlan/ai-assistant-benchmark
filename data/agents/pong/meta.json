@@ -1,0 +1,39 @@
+{
+  "slug": "pong",
+  "name": "Pong",
+  "site": "https://trypong.app/",
+  "status": "confirmed",
+  "tagline": "The friend in your texts who actually handles it.",
+  "kind": "general",
+  "handles": [],
+  "product_class": null,
+  "notes": "A personal assistant in iMessage and WhatsApp with connected apps, memory, and a cloud computer.",
+  "likely_applicable": [
+    "online_task",
+    "travel",
+    "recommendation_quality",
+    "purchasing",
+    "email_replies",
+    "proactive_behavior",
+    "running_routine",
+    "third_party_integrations",
+    "permissions_privacy",
+    "memory",
+    "multiplayer_groups",
+    "chained_tasks",
+    "proactive_restraint"
+  ],
+  "public_signal": "low",
+  "icon": "/logos/pong.png",
+  "access": {
+    "pricing": "unknown",
+    "price": "Base plan not verified; APIs include 40 awake hours/month, with optional paid hours",
+    "regions": "Not stated",
+    "channels": [
+      "iMessage",
+      "WhatsApp",
+      "Web dashboard"
+    ],
+    "checked": "2026-10-08"
+  }
+}

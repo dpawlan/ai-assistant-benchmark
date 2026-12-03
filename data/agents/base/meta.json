@@ -1,0 +1,35 @@
+{
+  "slug": "base",
+  "name": "Base",
+  "site": "https://withbase.ai/",
+  "status": "stretch",
+  "tagline": "Run your business from one place",
+  "kind": "work",
+  "handles": [],
+  "product_class": null,
+  "notes": "A work assistant that connects company tools, keeps track of context, and prepares work for approval.",
+  "likely_applicable": [
+    "online_task",
+    "recommendation_quality",
+    "email_replies",
+    "proactive_behavior",
+    "running_routine",
+    "third_party_integrations",
+    "permissions_privacy",
+    "memory",
+    "multiplayer_groups",
+    "chained_tasks",
+    "proactive_restraint"
+  ],
+  "public_signal": "low",
+  "icon": "/logos/base.png",
+  "access": {
+    "pricing": "paid",
+    "price": "£24/£65/£159 per month; one-day trial with card required",
+    "regions": "Not stated",
+    "channels": [
+      "Web app"
+    ],
+    "checked": "2026-10-08"
+  }
+}

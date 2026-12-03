@@ -1,0 +1,25 @@
+{
+  "slug": "kiwi",
+  "name": "Kiwi",
+  "site": "https://heykiwi.co/",
+  "status": "confirmed",
+  "tagline": "A proactive personal assistant that texts you first",
+  "kind": "general",
+  "handles": [],
+  "notes": "Kiwi connects to email and calendars and offers reminders, follow-ups, and bookings with approval.",
+  "public_signal": "low",
+  "icon": "/logos/kiwi.png",
+  "access": {
+    "pricing": "freemium",
+    "price": "Free tier; Kiwi Plus available. App stores describe invite-based onboarding.",
+    "regions": "Not stated",
+    "channels": [
+      "iMessage",
+      "WhatsApp",
+      "iOS app",
+      "Android app",
+      "Mac app"
+    ],
+    "checked": "2026-12-03"
+  }
+}

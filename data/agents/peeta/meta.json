@@ -1,0 +1,35 @@
+{
+  "slug": "peeta",
+  "name": "Peeta",
+  "site": "https://www.peeta.ai/",
+  "status": "confirmed",
+  "tagline": "Less to Handle, More Time for You",
+  "kind": "general",
+  "handles": [],
+  "product_class": null,
+  "notes": "A household coordination assistant for group chats, shared tasks, calendars, and reminders.",
+  "likely_applicable": [
+    "online_task",
+    "running_routine",
+    "third_party_integrations",
+    "permissions_privacy",
+    "memory",
+    "phone_calls",
+    "multiplayer_groups",
+    "chained_tasks",
+    "proactive_behavior"
+  ],
+  "public_signal": "low",
+  "icon": "/logos/peeta.png",
+  "access": {
+    "pricing": "unknown",
+    "price": "Not stated",
+    "regions": "Not stated",
+    "channels": [
+      "iOS app",
+      "WhatsApp",
+      "Email"
+    ],
+    "checked": "2026-10-08"
+  }
+}

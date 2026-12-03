@@ -436,3 +436,19 @@ _Updated 2026-12-02 vault scan (+11 rows)._
 - (2026-12-01) @HermesWatcher: Comparison—OpenClaw and Hermes Agent tied in AI visibility test.
 
 **Feedback rows:** 224 (as of 2026-12-02)
+
+_Updated 2026-12-03 vault scan (+10 rows)._
+
+**New this scan:**
+- (2026-12-03) @alexph_dev: Tip—OpenClaw 12.1+ Google ULTRA OAuth is free; 350k ctx didn't touch 5h limit; data trains models.
+- (2026-12-03) @FatFishAIWorld: Question—did Google reallocate quota to OpenClaw and Gemini Tasks?
+- (2026-12-03) @streamisok99999: Security—warning about running OpenClaw with gateway wide open.
+- (2026-12-03) @robertbtk: Comparison—OpenClaw got Google AI Ultra OAuth; Hermes users want native Gemini auth.
+- (2026-12-03) @jonathonvargas: Comparison—same LLM in Hermes vs OpenClaw yields different agents.
+- (2026-12-03) @sliekens: Use case—neon in openclaw and hermes with pro subscription.
+- (2026-12-03) @gginesta: Use case—sorted OpenClaw messages; moved agents to Grok Bot.
+- (2026-12-03) @fredjacquemin: Use case—DeepSeek on OpenClaw; best cost per million tokens.
+- (2026-12-03) @JoeMcCarley: Praise—"That thing I told you was coming; it is here now."
+- (2026-12-03) @jrohWorld: Bug—Google Gemini Ultra disappeared; $200 spent with no explanation.
+
+**Feedback rows:** 234 (as of 2026-12-03)

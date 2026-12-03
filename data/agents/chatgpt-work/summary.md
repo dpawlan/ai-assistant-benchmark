@@ -213,3 +213,21 @@ _Updated 2026-12-02 vault scan (+14 rows)._
 - (2026-12-01) @AIWorkRecipes: Complaint—Agent Mode spent 26 mins on reviews; couldn't read Google.
 
 **Feedback rows:** 98 (as of 2026-12-02)
+
+_Updated 2026-12-03 vault scan (+12 rows)._
+
+**New this scan:**
+- (2026-12-03) @tony00x8: Comparison—Muse feels ahead vs ChatGPT Dots on proactivity.
+- (2026-12-03) @nvandewetering: Pricing—$20–200/mo for ChatGPT Dots; $0 Muse, $300+ Grok Bot.
+- (2026-12-03) @ST_Automation: Bug—dot looped, burned weekly limit plus 40k codex credits; 4 weeks, €1,000+.
+- (2026-12-03) @antrecu: Other—onboarding Dot named Jasper; catching up with current work.
+- (2026-12-03) @aymanemsi: Tip—make dot work independently to avoid draining Codex/ChatGPT Work usage.
+- (2026-12-03) @Bagdex: Complaint—Codex and ChatGPT Work threads still burn plan quota.
+- (2026-12-03) @zordcrypt: News—ChatGPT passed 100M paid users; Dots reached Plus worldwide.
+- (2026-12-03) @NullNekoAI: Complaint—single shared token bucket for Chat/Work/Codex; $20/mo feels smaller.
+- (2026-12-03) @aapakari: News—ChatGPT Dots $20 now; Dec 2 opened worldwide including UK/EEA.
+- (2026-12-03) @rju4nwqd: Bug—ChatGPT Work used all usage, gave broken download link; file never uploaded.
+- (2026-12-03) @navrolab: Comparison—ChatGPT Work vs Muse; contractor vs colleague.
+- (2026-12-03) @Ip3rFra: Praise—dot fun to talk to; proactive search is incredible.
+
+**Feedback rows:** 110 (as of 2026-12-03)

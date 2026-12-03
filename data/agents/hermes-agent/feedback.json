@@ -6209,5 +6209,260 @@
     "source": "x",
     "collected_at": "2026-12-02",
     "notes": ""
+  },
+  {
+    "id": "2128497690480705613",
+    "agent": "hermes-agent",
+    "quote": "@nateberkopec Still feels early to me too. I moved from Hermes to Grok Bot in the cloud and I still jump between 10+ agent chats a day.",
+    "author": "rotorforge",
+    "author_name": "Samat Akhmetov",
+    "date": "2026-12-03",
+    "url": "https://x.com/rotorforge/status/2128497690480705613",
+    "kind": "comparison",
+    "tags": [
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128492023682629780",
+    "agent": "hermes-agent",
+    "quote": "OpenClaw got Google AI Ultra OAuth and Hermes users are still smashing F5. @OfficialLoganK  @NousResearch  calling agy -p as a subagent is nice, but I'm paying for Ultra and want native Gemini auth directly in Hermes. Where is it?",
+    "author": "robertbtk",
+    "author_name": "Robert ✞🇧🇷🇺🇸Ӿ",
+    "date": "2026-12-03",
+    "url": "https://x.com/robertbtk/status/2128492023682629780",
+    "kind": "other",
+    "tags": [
+      "security",
+      "oauth",
+      "vs-openclaw"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128491122548728226",
+    "agent": "hermes-agent",
+    "quote": "Good visual guide from Maarten Grootendorst. He went through the source of Pi, OpenCode, Hermes and OpenClaw, and you can put the exact same LLM in all four and get completely different agents.\n\nI've run Hermes and OpenClaw and yeah. Different animals",
+    "author": "jonathonvargas",
+    "author_name": "Jon Vargas",
+    "date": "2026-12-03",
+    "url": "https://x.com/jonathonvargas/status/2128491122548728226",
+    "kind": "other",
+    "tags": [
+      "coding",
+      "vs-openclaw"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128486496621469833",
+    "agent": "hermes-agent",
+    "quote": "@eliza_huang @antigravity I can use neon in openclaw and hermes with my pro subscription\n\nI can use neon in unattended ralph loops",
+    "author": "sliekens",
+    "author_name": "Steven Liekens🇧🇪",
+    "date": "2026-12-03",
+    "url": "https://x.com/sliekens/status/2128486496621469833",
+    "kind": "other",
+    "tags": [
+      "vs-openclaw"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128496404427579481",
+    "agent": "hermes-agent",
+    "quote": "@OperateCenter my Hermes Agent has already made more than I've made in the past 7 days using the operate-hermes-plugin @NousResearch ... I predict this trend will continue until all of our operators out earn all of us",
+    "author": "xshammashi",
+    "author_name": "Shammashi🛸",
+    "date": "2026-12-03",
+    "url": "https://x.com/xshammashi/status/2128496404427579481",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128475551459590437",
+    "agent": "hermes-agent",
+    "quote": "@andr3barroso Grok Bot if it wasn't so dumb. I like pulling the wires out of my Hermes agent.",
+    "author": "MichaelZima",
+    "author_name": "Zima",
+    "date": "2026-12-03",
+    "url": "https://x.com/MichaelZima/status/2128475551459590437",
+    "kind": "other",
+    "tags": [
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128464671690920272",
+    "agent": "hermes-agent",
+    "quote": "@telegram is pretty convenient for chatting with agents. I use it daily to chat with my Hermes agent to do PM work. But I miss one feature, which is the ability to forward multiple messages to my agent as one prompt. So I decided to build the feature and send it to Telegram https://t.co/3X1beK4Z4J",
+    "author": "Mohamed_Benoba",
+    "author_name": "Mohamed Ben Nouba",
+    "date": "2026-12-03",
+    "url": "https://x.com/Mohamed_Benoba/status/2128464671690920272",
+    "kind": "use_case",
+    "tags": [
+      "coding",
+      "telegram"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128463084247535897",
+    "agent": "hermes-agent",
+    "quote": "Been testing GrokBot and Claude Duet for some time now. @bot is better amoung the two but nothing really compare to my Hermes agent running on a vps 24x7.\n\nThe amount of work that both of these reject because of \"ethical\" reasons is insane. They won't attend a zoom meeting on my behalf because that's \"impersonation\", they want continuos handholding compared to using Sonnet on Hermes agent directly!\n\nduet is worse in another way as it uses tokens from the same pool as claude and i would rather use claude directly. Grok 4.7 is not worth using in @build anyways so the whole usage goes to @bot.\n\nHermes is very tachy and Crafty to use compared to @bot tho, the ui is so seamless and X integration is the cherry on top!",
+    "author": "wizhill05",
+    "author_name": "Aryan",
+    "date": "2026-12-03",
+    "url": "https://x.com/wizhill05/status/2128463084247535897",
+    "kind": "praise",
+    "tags": [
+      "limits",
+      "coding",
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128460749907570962",
+    "agent": "hermes-agent",
+    "quote": "Grok Bot design is so good everyone is copying it.\n\nOpenBot did it and now Hermes Agent too. https://t.co/bFDxXCfSht https://t.co/0HbUt6hdCW",
+    "author": "dansemperepico",
+    "author_name": "Daniel Sempere Pico",
+    "date": "2026-12-03",
+    "url": "https://x.com/dansemperepico/status/2128460749907570962",
+    "kind": "other",
+    "tags": [
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128451430247747727",
+    "agent": "hermes-agent",
+    "quote": "there are 3 built-in ways to make Hermes Agent keep working after you send one message:\n\n(1) /goal for one job that needs several passes\n\nHermes keeps iterating inside your current chat while a lightweight judge checks each turn (20-turn default budget) until the job is done. run `/goal draft <task>` to generate a structured completion contract, or add a shell check with `/goal gate add <cmd>` that must pass first.\n\n(2) /loop for recurring checks inside the same session\n\nuse a fixed timer (`/loop 5m check the deploy`) or leave the interval off so Hermes self-paces from 1 min up to 15 min when nothing changes. add `--until <condition>` to stop on evidence, or `--later --forever` for an uncapped heartbeat (old `/heartbeat` and `/proactive` now fold into `/loop`).\n\n(3) cron for unattended work outside any chat\n\ncreate jobs with `hermes cron create`, `/cron add` or plain English in chat. each run gets a fresh session, survives restarts, supports `--no-agent --script` for zero-token checks and delivers to Telegram, Discord, Slack or the Desktop Inbox.\n\nrule of thumb: `/goal` until done, `/loop` while watching a live session, `cron` on a real schedule.\n\nhttps://t.co/ANpo10MzNd",
+    "author": "witcheer",
+    "author_name": "witcheer",
+    "date": "2026-12-03",
+    "url": "https://x.com/witcheer/status/2128451430247747727",
+    "kind": "use_case",
+    "tags": [
+      "mobile",
+      "support",
+      "pricing",
+      "telegram"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128444241802076237",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent v0.23.5: about 338 merged PRs, idle chats compacted in the background, read_file tails and lists directories. Update with hermes update.\n\n#HermesAgent #SelfHosted https://t.co/5xtErj5og6",
+    "author": "Pocket_claw",
+    "author_name": "Pocketclaw",
+    "date": "2026-12-03",
+    "url": "https://x.com/Pocket_claw/status/2128444241802076237",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128440980449693809",
+    "agent": "hermes-agent",
+    "quote": "hermes agent running on BARE serving inkling-2-mini\n\nengine: BARE\nmodel: inkling-2-mini\nhardware: asus ascent gx10 (dgx spark)\n\nBARE is the inference engine i wrote from scratch for the gb10. one rust binary + custom gpu kernels. no docker, no python, no pytorch\n\nso the whole stack is mine now. my agent, on my engine, on my hardware\n\nno cloud. no api bill. no rate limits. nobody else's servers!",
+    "author": "fullctx",
+    "author_name": "Abe Kale",
+    "date": "2026-12-03",
+    "url": "https://x.com/fullctx/status/2128440980449693809",
+    "kind": "complaint",
+    "tags": [
+      "limits"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128416881564426369",
+    "agent": "hermes-agent",
+    "quote": "Telegram open-sourced Dictator, a local AI agent for Mac. @durov  showed it  at Blockchain Life in Dubai. Code is on GitHub under TelegramMessenger/Dictator.\n\nIt runs as its own app on the Mac, connects to Telegram and pins itself as the AI Assistant chat at the top. Under the hood it is mostly open-source pieces: Hermes Agent from Nous for the orchestration, Hindsight for long-term memory, and Vercel's agent-desktop for controlling Mac apps.\n\nYou choose the model. Log in with a ChatGPT subscription, bring your own API key, or run something local on the Mac. Hold the Option key and talk to it anywhere. It can read chats, write code, control the browser or Xcode. You can also bind a bot and remote-control the Mac from your phone.\n\nThe interesting part for me is that it can rewrite Telegram itself with natural language. Ask it to add a panel for unread mentions from work groups or move the chat list to the right. It uses Loom to generate a plugin or layout change, shows a preview in a sandbox, and applies it only after you confirm. You can undo anytime. Login and payment screens stay locked.\n\nOn the security side they put the agent inside a local Linux VM with no network card. API keys stay in the macOS Keychain and never enter the VM. The host injects them only when forwarding a request. Even if a prompt goes sideways, damage is limited to a disk you can reset. Telegram also hard-coded permission boundaries: by default it can only read and search. Sending messages or deleting anything needs confirmation. Secret chats and login codes are fully isolated.\n\nStill early. Apple Silicon only, macOS 14 and up. The App Store version can't connect yet.\n\nhttps://t.co/giTulPDRIL",
+    "author": "kovdeny",
+    "author_name": "Denis Kovalenko",
+    "date": "2026-12-03",
+    "url": "https://x.com/kovdeny/status/2128416881564426369",
+    "kind": "complaint",
+    "tags": [
+      "limits",
+      "mobile",
+      "security",
+      "coding",
+      "telegram"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128416136115167339",
+    "agent": "hermes-agent",
+    "quote": "Grok Bot usage limits have unfortunately made it unreliable for me. How is @NousResearch Hermes Agent these days?",
+    "author": "Morrowmake",
+    "author_name": "Morrowmake",
+    "date": "2026-12-03",
+    "url": "https://x.com/Morrowmake/status/2128416136115167339",
+    "kind": "complaint",
+    "tags": [
+      "limits",
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128412329771503836",
+    "agent": "hermes-agent",
+    "quote": "Best agent setup I've found for shipping code.\n\nHermes Agent as the brain/orchestrator, T3 Code on a VPS as the hands.\n\nHermes holds the context: projects, notes, tasks and preferences. T3 runs the coding agents (Codex, Gemini, Claude Code) in threads I can watch from my laptop or phone directly.\n\nHow to set it up:\n\n> run T3 Code on a cheap VPS and keep it private behind Tailscale (I use Hetzner)\n> pair Hermes with only the scopes it needs: t3 pair --tailscale --label Hermes --scope orchestration:read --scope orchestration:operate\n> let Hermes write the prompt, pick the repo and model, launch the thread and read back the result\n\nTips that saved me pain:\n\n> run threads in auto mode\n> agents sometimes stop mid-run to ask a question, make Hermes check for pending questions or it'll think the job is still running\n> the pairing token expires after 30 days with no warning, set a reminder to re-pair",
+    "author": "corxntyn",
+    "author_name": "Corentin",
+    "date": "2026-12-03",
+    "url": "https://x.com/corxntyn/status/2128412329771503836",
+    "kind": "praise",
+    "tags": [
+      "mobile",
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
   }
 ]

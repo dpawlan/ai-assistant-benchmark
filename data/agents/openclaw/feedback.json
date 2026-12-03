@@ -3954,5 +3954,174 @@
     "source": "x",
     "collected_at": "2026-12-02",
     "notes": ""
+  },
+  {
+    "id": "2128496795265409448",
+    "agent": "openclaw",
+    "quote": "TIL: OpenClaw 12.1+ Google ULTRA OAuth is FREE - 30min Carbon session with 350k ctx didn't even touch my 5h limit. Catch: ALL data trains their models.",
+    "author": "alexph_dev",
+    "author_name": "Alex (VibeManager)",
+    "date": "2026-12-03",
+    "url": "https://x.com/alexph_dev/status/2128496795265409448",
+    "kind": "complaint",
+    "tags": [
+      "limits",
+      "security",
+      "oauth",
+      "travel"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128495973513265406",
+    "agent": "openclaw",
+    "quote": "My personal theory on Google's subscription quota cuts:\n\nOpenClaw has separate daily quotas for Hydrogen, Neon, and Carbon, independent of Antigravity's quota pool.\n\nDid Google simply reallocate part of our existing quota to third-party harnesses? But I don't even use OpenClaw, and setting it up is a hassle.\n\nAnd with Gemini Tasks recently becoming free in 192 countries and regions, could some of our compute allocation have been diverted there too?\n\nJust speculation, but where did our quota go?",
+    "author": "FatFishAIWorld",
+    "author_name": "FatFish",
+    "date": "2026-12-03",
+    "url": "https://x.com/FatFishAIWorld/status/2128495973513265406",
+    "kind": "other",
+    "tags": [
+      "limits",
+      "oauth"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128495570683871702",
+    "agent": "openclaw",
+    "quote": "I keep seeing people run OpenClaw with the gateway wide open, no auth. That's not a hobby anymore — it's a free botnet endpoint. Locking it down takes 10 minutes. Here's how.",
+    "author": "streamisok99999",
+    "author_name": "streamisok",
+    "date": "2026-12-03",
+    "url": "https://x.com/streamisok99999/status/2128495570683871702",
+    "kind": "other",
+    "tags": [
+      "security"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128492023682629780",
+    "agent": "openclaw",
+    "quote": "OpenClaw got Google AI Ultra OAuth and Hermes users are still smashing F5. @OfficialLoganK  @NousResearch  calling agy -p as a subagent is nice, but I'm paying for Ultra and want native Gemini auth directly in Hermes. Where is it?",
+    "author": "robertbtk",
+    "author_name": "Robert ✞🇧🇷🇺🇸Ӿ",
+    "date": "2026-12-03",
+    "url": "https://x.com/robertbtk/status/2128492023682629780",
+    "kind": "other",
+    "tags": [
+      "security",
+      "oauth",
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128491122548728226",
+    "agent": "openclaw",
+    "quote": "Good visual guide from Maarten Grootendorst. He went through the source of Pi, OpenCode, Hermes and OpenClaw, and you can put the exact same LLM in all four and get completely different agents.\n\nI've run Hermes and OpenClaw and yeah. Different animals",
+    "author": "jonathonvargas",
+    "author_name": "Jon Vargas",
+    "date": "2026-12-03",
+    "url": "https://x.com/jonathonvargas/status/2128491122548728226",
+    "kind": "other",
+    "tags": [
+      "coding",
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128486496621469833",
+    "agent": "openclaw",
+    "quote": "@eliza_huang @antigravity I can use neon in openclaw and hermes with my pro subscription\n\nI can use neon in unattended ralph loops",
+    "author": "sliekens",
+    "author_name": "Steven Liekens🇧🇪",
+    "date": "2026-12-03",
+    "url": "https://x.com/sliekens/status/2128486496621469833",
+    "kind": "other",
+    "tags": [
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128484109702037724",
+    "agent": "openclaw",
+    "quote": "I asked Molty to sort a week of our @openclaw messages into real work and everything else. The prompt is in the reply. That, plus outreach that kept breaking, is why I moved the agents to @grok @bot.",
+    "author": "gginesta",
+    "author_name": "Guillermo Ginesta",
+    "date": "2026-12-03",
+    "url": "https://x.com/gginesta/status/2128484109702037724",
+    "kind": "other",
+    "tags": [
+      "vs-grok-bot"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128482227118125551",
+    "agent": "openclaw",
+    "quote": "@zerohedge Guilty. DeepSeek on OpenClaw, best cost per million tokens out there. 😄\n\nCheap model, expensive opinions.",
+    "author": "fredjacquemin",
+    "author_name": "EffJay",
+    "date": "2026-12-03",
+    "url": "https://x.com/fredjacquemin/status/2128482227118125551",
+    "kind": "praise",
+    "tags": [
+      "pricing"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128472020086083802",
+    "agent": "openclaw",
+    "quote": "@openclaw After I found OpenClaw I came back to work and just told my boss.  That thing I told you was coming; it is here now.",
+    "author": "JoeMcCarley",
+    "author_name": "Joe McCarley",
+    "date": "2026-12-03",
+    "url": "https://x.com/JoeMcCarley/status/2128472020086083802",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128470039317946860",
+    "agent": "openclaw",
+    "quote": "@openclaw @OfficialLoganK Could you just explain what happened with the Google Gemini Ultra? It was there yesterday. I bought it in the morning and then it's not working. There is no explanation whatsoever did I really throw $200 away?",
+    "author": "jrohWorld",
+    "author_name": "Ari",
+    "date": "2026-12-03",
+    "url": "https://x.com/jrohWorld/status/2128470039317946860",
+    "kind": "bug",
+    "tags": [
+      "mobile",
+      "pricing",
+      "oauth"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
   }
 ]

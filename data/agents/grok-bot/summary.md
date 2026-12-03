@@ -763,3 +763,21 @@ _Updated 2026-12-02 vault scan (+18 rows)._
 - (2026-12-01) @PraetoBorealis: Praise—Grok bot does excellent work for music videos, album covers, subtitle files.
 
 **Feedback rows:** 1689 (as of 2026-12-02)
+
+_Updated 2026-12-03 vault scan (+17 rows)._
+
+**New this scan:**
+- (2026-12-03) @alexmichael: Bug—Face ID prompt appearing every time on iPhone with no app update.
+- (2026-12-03) @friedglue: Praise—Grok Bot support is shockingly quick to respond.
+- (2026-12-03) @XREVOemag: Bug—unexpected lock-screen/PIN prompt; possible hack concern.
+- (2026-12-03) @marton_harangi: Complaint—100 prompt overall usage on Premium feels limited; 10% burned on one bot.
+- (2026-12-03) @EdelkopfYossi: Use case—property management fleet: COO coordinator, domain-specific bots for collections, maintenance, leasing, AP, accounting.
+- (2026-12-03) @rotorforge: Comparison—moved from Hermes to Grok Bot; still jumping 10+ agent chats daily.
+- (2026-12-03) @gginesta: Use case—sorted OpenClaw messages; moved agents to Grok Bot due to outreach issues.
+- (2026-12-03) @wizhill05: Comparison—GrokBot better than Claude Duet; nothing compares to 24/7 Hermes on VPS.
+- (2026-12-03) @dansemperepico: Praise—Grok Bot design so good everyone is copying it; OpenBot, Hermes Agent.
+- (2026-12-03) @Morrowmake: Complaint—usage limits made Grok Bot unreliable.
+- (2026-12-03) @nvandewetering: Pricing—$0 Muse, $20–200 ChatGPT Dots, $300+ Grok Bot.
+- (2026-12-03) @BlazeDrinkwine: Use case—Grok Bot COS and Muse agent share Slack channel; decide who handles task.
+
+**Feedback rows:** 1706 (as of 2026-12-03)

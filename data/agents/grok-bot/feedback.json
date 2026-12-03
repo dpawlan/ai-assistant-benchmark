@@ -37694,5 +37694,290 @@
     "source": "x",
     "collected_at": "2026-12-02",
     "notes": ""
+  },
+  {
+    "id": "2128499370802782289",
+    "agent": "grok-bot",
+    "quote": "Grok Bot on iPhone is suddenly asking for Face ID every time you open it, with no app update\n\nIs this a bug @mattyp @ericzakariasson https://t.co/hBx9DLzldF",
+    "author": "alexmichael",
+    "author_name": "Alex",
+    "date": "2026-12-03",
+    "url": "https://x.com/alexmichael/status/2128499370802782289",
+    "kind": "bug",
+    "tags": [
+      "mobile",
+      "security"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128498999531565099",
+    "agent": "grok-bot",
+    "quote": "@musashi_dev I don't get the hype around grok bot tbh\nI run openbot on claude to replace that",
+    "author": "alexandroff_h",
+    "author_name": "Harry ✹ Web3 & Fintech UX 🇺🇦",
+    "date": "2026-12-03",
+    "url": "https://x.com/alexandroff_h/status/2128498999531565099",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128498975955132521",
+    "agent": "grok-bot",
+    "quote": "Grok Bot support is shockingly quick to respond",
+    "author": "friedglue",
+    "author_name": "Joshua Hayes",
+    "date": "2026-12-03",
+    "url": "https://x.com/friedglue/status/2128498975955132521",
+    "kind": "praise",
+    "tags": [
+      "support"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128498922981081343",
+    "agent": "grok-bot",
+    "quote": "Is this a hack on Grok Bot to get your passcode, or is this a legit lock-screen? I cant find anything about it in the recent version update info. This shit just started popping up today. 2nd time its asked me for my pin. Cant find a setting for my organization… https://t.co/fknwCVPCK9",
+    "author": "XREVOemag",
+    "author_name": "gameOVERX",
+    "date": "2026-12-03",
+    "url": "https://x.com/XREVOemag/status/2128498922981081343",
+    "kind": "other",
+    "tags": [
+      "security",
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128498876965629974",
+    "agent": "grok-bot",
+    "quote": "First impression is that Grok Bot really seems to be a game changer, but having like a 100 prompt overall usage on Premium is crazy.\nTook 10% of the usage already to get one bot running.",
+    "author": "marton_harangi",
+    "author_name": "Marton Harangi",
+    "date": "2026-12-03",
+    "url": "https://x.com/marton_harangi/status/2128498876965629974",
+    "kind": "praise",
+    "tags": [
+      "limits"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128498733050708088",
+    "agent": "grok-bot",
+    "quote": "@marclou @bot me while grok bot has ran out of limits",
+    "author": "laki_0x",
+    "author_name": "laki",
+    "date": "2026-12-03",
+    "url": "https://x.com/laki_0x/status/2128498733050708088",
+    "kind": "complaint",
+    "tags": [
+      "limits"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128498190328680698",
+    "agent": "grok-bot",
+    "quote": "@dkmitc For security! My only issue is that if you're not logged in when using the action button, it forces you to use Face ID first to access grok bot https://t.co/qjNNsuPIMy",
+    "author": "techwithjacob",
+    "author_name": "Jacob M",
+    "date": "2026-12-03",
+    "url": "https://x.com/techwithjacob/status/2128498190328680698",
+    "kind": "bug",
+    "tags": [
+      "security"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128497942679982465",
+    "agent": "grok-bot",
+    "quote": "@nateherk I used Claude Pro for about 6 months building agents, then switched to Grok Bot. A Wrapped for that year would be fun to see.",
+    "author": "rotorforge",
+    "author_name": "Samat Akhmetov",
+    "date": "2026-12-03",
+    "url": "https://x.com/rotorforge/status/2128497942679982465",
+    "kind": "comparison",
+    "tags": [
+      "mobile",
+      "coding"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128497690480705613",
+    "agent": "grok-bot",
+    "quote": "@nateberkopec Still feels early to me too. I moved from Hermes to Grok Bot in the cloud and I still jump between 10+ agent chats a day.",
+    "author": "rotorforge",
+    "author_name": "Samat Akhmetov",
+    "date": "2026-12-03",
+    "url": "https://x.com/rotorforge/status/2128497690480705613",
+    "kind": "comparison",
+    "tags": [
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128497571546976538",
+    "agent": "grok-bot",
+    "quote": "Examples of how we use Grok Bot for property management\n\nrun a set of specialized, always-on Grok Bots that handle the operational volume of real estate. They prepare, track, and execute routine work; I still approve anything that goes external or moves money.\n\nStructure\n•One coordinator bot (COO) that acts as the single front door, delegates work, and consolidates updates so I only see decisions and results.\n•Specialized bots for distinct domains (delinquency, resident services, renewals/turns, leasing & pricing, accounts payable, accounting/controller, investor reporting, etc.).\n•Most bots stay within clear rules: draft only unless we have given a standing approval, never message tenants or vendors without explicit OK, and surface exceptions instead of improvising.\n\nWhat they actually do (high-level)\n•Delinquency & collections: Pull aging, prepare notices, track former-tenant balances, and sends rent reminders.\n•Resident services & maintenance: Read tenant messages, log and track work orders to completion, draft crew communications. Track WO feedback\n•Renewals & turns: List expiring leases, propose renewal rents, track move-outs, enforce deposit timelines, and monitor unit turns.\n•Leasing & pricing: Run comparable rent surveys and recommend asking rents/concessions based on days vacant and market.\n•Accounts payable: Intake invoices from email, check for duplicates against the property system, code to the correct property/expense, and present a consolidated pending list.\n•Accounting / Controller: Support bank reconciliations, report packages, and entry reviews; stop and surface anything that doesn't meet standards.\n•Investor reporting: Verify numbers against source systems and prepare report context and email drafts.\n\nApproval model External messages, notices, ledger changes, and payments still get human approval. The bots do the volume of data pulling, drafting, tracking, and follow-through. Payment runs also require a one-time code for approvals. \n\nRecent volume (14-day window) Across the fleet the bots produced roughly 700-900 confirmed completed actions (notices prepared, messages sent or drafted, work orders tracked, invoices processed, pricing recommendations, accounting items, etc.). This equated to an estimated 3,000 hours of manual work annualized — roughly 1–1.5 full-time equivalents — while still leaving final decisions with human touch.\n\nKey principles\n•Narrow scope per bot.\n•Preparation and tracking by default; execution only with approval or standing rules.\n•Consolidated, short updates instead of constant interruptions.\n•Prefer native property-software features over side spreadsheets.",
+    "author": "EdelkopfYossi",
+    "author_name": "Yossi",
+    "date": "2026-12-03",
+    "url": "https://x.com/EdelkopfYossi/status/2128497571546976538",
+    "kind": "use_case",
+    "tags": [
+      "mobile",
+      "support",
+      "coding",
+      "email",
+      "shopping",
+      "real-estate"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128484109702037724",
+    "agent": "grok-bot",
+    "quote": "I asked Molty to sort a week of our @openclaw messages into real work and everything else. The prompt is in the reply. That, plus outreach that kept breaking, is why I moved the agents to @grok @bot.",
+    "author": "gginesta",
+    "author_name": "Guillermo Ginesta",
+    "date": "2026-12-03",
+    "url": "https://x.com/gginesta/status/2128484109702037724",
+    "kind": "other",
+    "tags": [
+      "vs-openclaw"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128495557828063331",
+    "agent": "grok-bot",
+    "quote": "Personal Agents Based on your Budget:\n\n$0 - Meta Muse\n$20/month - ChatGPT Dots\n$100/month - ChatGPT Dots\n$200/month - ChatGPT Dots\n$300/month+ - Grok Bot\n\nMeta Muse is insanely valuable so I would recommend for beginners.\n\nIf you're already a paying customer in the ChatGPT",
+    "author": "nvandewetering",
+    "author_name": "Nic Vandewetering",
+    "date": "2026-12-03",
+    "url": "https://x.com/nvandewetering/status/2128495557828063331",
+    "kind": "praise",
+    "tags": [
+      "pricing",
+      "vs-muse",
+      "vs-chatgpt-work"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128488494033174715",
+    "agent": "grok-bot",
+    "quote": "@seempaq @Muse Both my grok bot COS and muse agent have a slack channel they can chat in and I just send things I need done there and they decide who is best to handle the task.",
+    "author": "BlazeDrinkwine",
+    "author_name": "Blaze Drinkwine",
+    "date": "2026-12-03",
+    "url": "https://x.com/BlazeDrinkwine/status/2128488494033174715",
+    "kind": "praise",
+    "tags": [
+      "vs-muse"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128475551459590437",
+    "agent": "grok-bot",
+    "quote": "@andr3barroso Grok Bot if it wasn't so dumb. I like pulling the wires out of my Hermes agent.",
+    "author": "MichaelZima",
+    "author_name": "Zima",
+    "date": "2026-12-03",
+    "url": "https://x.com/MichaelZima/status/2128475551459590437",
+    "kind": "other",
+    "tags": [
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128463084247535897",
+    "agent": "grok-bot",
+    "quote": "Been testing GrokBot and Claude Duet for some time now. @bot is better amoung the two but nothing really compare to my Hermes agent running on a vps 24x7.\n\nThe amount of work that both of these reject because of \"ethical\" reasons is insane. They won't attend a zoom meeting on my behalf because that's \"impersonation\", they want continuos handholding compared to using Sonnet on Hermes agent directly!\n\nduet is worse in another way as it uses tokens from the same pool as claude and i would rather use claude directly. Grok 4.7 is not worth using in @build anyways so the whole usage goes to @bot.\n\nHermes is very tachy and Crafty to use compared to @bot tho, the ui is so seamless and X integration is the cherry on top!",
+    "author": "wizhill05",
+    "author_name": "Aryan",
+    "date": "2026-12-03",
+    "url": "https://x.com/wizhill05/status/2128463084247535897",
+    "kind": "praise",
+    "tags": [
+      "limits",
+      "coding",
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128460749907570962",
+    "agent": "grok-bot",
+    "quote": "Grok Bot design is so good everyone is copying it.\n\nOpenBot did it and now Hermes Agent too. https://t.co/bFDxXCfSht https://t.co/0HbUt6hdCW",
+    "author": "dansemperepico",
+    "author_name": "Daniel Sempere Pico",
+    "date": "2026-12-03",
+    "url": "https://x.com/dansemperepico/status/2128460749907570962",
+    "kind": "other",
+    "tags": [
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
+  },
+  {
+    "id": "2128416136115167339",
+    "agent": "grok-bot",
+    "quote": "Grok Bot usage limits have unfortunately made it unreliable for me. How is @NousResearch Hermes Agent these days?",
+    "author": "Morrowmake",
+    "author_name": "Morrowmake",
+    "date": "2026-12-03",
+    "url": "https://x.com/Morrowmake/status/2128416136115167339",
+    "kind": "complaint",
+    "tags": [
+      "limits",
+      "vs-hermes"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-03",
+    "notes": ""
   }
 ]

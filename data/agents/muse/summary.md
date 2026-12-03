@@ -655,3 +655,22 @@ _Updated 2026-12-02 vault scan (+13 rows)._
 - (2026-12-01) @nvandewetering: Workflow—Meta Muse Agent + Claude; 2 ways to get work done.
 
 **Feedback rows:** 509 (as of 2026-12-02)
+
+_Updated 2026-12-03 vault scan (+13 rows)._
+
+**New this scan:**
+- (2026-12-03) @tony00x8: Comparison—Muse feels ahead vs ChatGPT Dots; proactive and reliable.
+- (2026-12-03) @rpnickson: Review—Muse Charm full review; seamless pairing, own cellular.
+- (2026-12-03) @hermanndelcampo: Other—Muse Charm ordering through Muse is a trust test for checkout.
+- (2026-12-03) @nvandewetering: Pricing—$0 Meta Muse vs $20–300+ for ChatGPT Dots and Grok Bot.
+- (2026-12-03) @DeaglePc: News—$299 Muse Charm at Meta Lab stores; 12mo Verizon 5G then cellular costs extra.
+- (2026-12-03) @unicorn_82419: Use case—asked Muse for trip budget checklist; got shareable web tool.
+- (2026-12-03) @FirstSquawk: News—META'S MUSE CHARM DEVICE AVAILABLE AT META LAB STORES FOR $299.
+- (2026-12-03) @BigMktsSmlTalk: Other—Muse Charm permissions; Allow doesn't always mean just once.
+- (2026-12-03) @Shahryar: Praise—Muse broke through proactive assistant category; family and friends using it.
+- (2026-12-03) @BromarBuilt: Question—is Charm more handy than Muse on phone?
+- (2026-12-03) @BlazeDrinkwine: Use case—Grok Bot COS and Muse agent share Slack for task routing.
+- (2026-12-03) @azoma_ai: News—Azoma tracks Muse; 53% Black Friday agentic orders; 1 in 4 answers cite Instagram.
+- (2026-12-03) @navrolab: Comparison—ChatGPT Work vs Muse; contractor vs colleague.
+
+**Feedback rows:** 522 (as of 2026-12-03)

@@ -553,3 +553,24 @@ _Updated 2026-12-02 vault scan (+13 rows)._
 - (2026-12-01) @HermesWatcher: Comparison—OpenClaw and Hermes Agent tied in AI visibility test.
 
 **Feedback rows:** 352 (as of 2026-12-02)
+
+_Updated 2026-12-03 vault scan (+15 rows)._
+
+**New this scan:**
+- (2026-12-03) @rotorforge: Comparison—moved from Hermes to Grok Bot; still early days with 10+ agent chats.
+- (2026-12-03) @robertbtk: Feature request—native Gemini auth in Hermes; OpenClaw has Google AI Ultra OAuth.
+- (2026-12-03) @jonathonvargas: Comparison—same LLM in Hermes and OpenClaw yields completely different agents.
+- (2026-12-03) @sliekens: Use case—neon in openclaw and hermes with pro subscription; unattended loops.
+- (2026-12-03) @MichaelZima: Comparison—Grok Bot too dumb; prefers pulling wires from Hermes agent.
+- (2026-12-03) @Mohamed_Benoba: Use case—Hermes agent for PM work via Telegram; built multi-message forwarding feature.
+- (2026-12-03) @wizhill05: Comparison—24/7 Hermes on VPS unmatched; GrokBot/Duet reject ethical concerns.
+- (2026-12-03) @dansemperepico: News—Hermes Agent copying Grok Bot design.
+- (2026-12-03) @witcheer: Tutorial—/goal, /loop, and cron for autonomous Hermes Agent workflows.
+- (2026-12-03) @Pocket_claw: News—Hermes Agent v0.23.5: 338 merged PRs, idle chat compaction, read_file improvements.
+- (2026-12-03) @fullctx: Use case—Hermes on BARE engine serving inkling-2-mini on DGX Spark; no cloud, no API bill.
+- (2026-12-03) @kovdeny: News—Telegram's Dictator open-sourced; uses Hermes Agent for orchestration.
+- (2026-12-03) @corxntyn: Use case—Hermes as brain/orchestrator, T3 Code on VPS as hands; best setup for shipping code.
+- (2026-12-03) @Morrowmake: Comparison—Grok Bot unreliable; asks about Hermes Agent.
+- (2026-12-03) @xshammashi: Praise—Hermes Agent with operate-hermes-plugin making more than user in 7 days.
+
+**Feedback rows:** 367 (as of 2026-12-03)

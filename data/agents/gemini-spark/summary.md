@@ -209,3 +209,10 @@ _Updated 2026-12-02 vault scan (+1 row)._
 - (2026-12-02) @little_enon: Comparison—native Gemini Spark task feature slower than Muse for Gmail archive targeting.
 
 **Feedback rows:** 71 (as of 2026-12-02)
+
+_Updated 2026-12-03 vault scan (+1 row)._
+
+**New this scan:**
+- (2026-12-03) @vikasjkn: Comparison—Gemini Tasks underrated; same capabilities as Grok Bot or Meta Muse. (Note: Spark→Tasks rename is unconfirmed)
+
+**Feedback rows:** 72 (as of 2026-12-03)

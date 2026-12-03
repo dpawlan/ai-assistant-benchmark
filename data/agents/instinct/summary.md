@@ -424,3 +424,10 @@ _Updated 2026-12-02 vault scan (+4 rows)._
 - (2026-12-02) @balovespizza: Tip—memory persistence via SenseLabAI room; write then read.
 
 **Feedback rows:** 367 (as of 2026-12-02)
+
+_Updated 2026-12-03 vault scan (+1 row)._
+
+**New this scan:**
+- (2026-12-03) @AnshulGarg1986: Use case—Instinct AI booked IRCTC train; pure conversational flow including login, search, QR code for payment.
+
+**Feedback rows:** 368 (as of 2026-12-03)

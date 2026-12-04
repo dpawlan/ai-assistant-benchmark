@@ -452,3 +452,19 @@ _Updated 2026-12-03 vault scan (+10 rows)._
 - (2026-12-03) @jrohWorld: Bug—Google Gemini Ultra disappeared; $200 spent with no explanation.
 
 **Feedback rows:** 234 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+10 rows)._
+
+**New this scan:**
+- (2026-12-04) @nozh: Runs Grok Bot, Dots, Hermes, OpenClaw side by side; asks about secure shared space.
+- (2026-12-04) @debamitro: Considering Hermes Agent or the OG OpenClaw.
+- (2026-12-04) @MichaelGannotti: Setting up Grok Bot for Hermes fleet; will template for OpenClaw and Orca.
+- (2026-12-04) @AaronCTI: GPT 6.2 models unhelpful—OpenClaw goes in circles, Hermes walls of text.
+- (2026-12-04) @eloitschris: Could just use OpenClaw right now.
+- (2026-12-04) @MoeMuffi: OpenClaw doesn't cost $200/month.
+- (2026-12-04) @MoeMuffi: OpenClaw did that last year with assistant API; don't understand premium pricing.
+- (2026-12-04) @joelrunyon: OpenClaw and OpenAI operator don't get along that well.
+- (2026-12-04) @jamiepartridge_: Rumor that OpenAI buys OpenClaw—if true, changes whole landscape.
+- (2026-12-04) @MoeMuffi: OpenClaw already does most of that for free.
+
+**Feedback rows:** 244 (as of 2026-12-04)

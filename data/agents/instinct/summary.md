@@ -431,3 +431,10 @@ _Updated 2026-12-03 vault scan (+1 row)._
 - (2026-12-03) @AnshulGarg1986: Use case—Instinct AI booked IRCTC train; pure conversational flow including login, search, QR code for payment.
 
 **Feedback rows:** 368 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+1 row)._
+
+**New this scan:**
+- (2026-12-04) @elmoche_: Has Hermes Agent and Instinct; doesn't know what to do with Dots.
+
+**Feedback rows:** 369 (as of 2026-12-04)

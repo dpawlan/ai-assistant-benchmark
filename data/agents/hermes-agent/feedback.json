@@ -6464,5 +6464,357 @@
     "source": "x",
     "collected_at": "2026-12-03",
     "notes": ""
+  },
+  {
+    "id": "2128820164619808966",
+    "agent": "hermes-agent",
+    "quote": "I run Grok Bot, OpenAI Dots, Hermes and OpenClaw side by side.\n\nWhat's the best way to give them a secure shared space to talk to each other and share data, without handing every agent the keys to everything?\n\nMCP server? Shared DB? Something else? How are you solving this?",
+    "author": "nozh",
+    "author_name": "Oleg Vibecodes",
+    "date": "2026-12-04",
+    "url": "https://x.com/nozh/status/2128820164619808966",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128861157658083628",
+    "agent": "hermes-agent",
+    "quote": "@CodeWithTamara I have used Muse but haven't delegated anything serious to it. I have used Hermes Agent in the past, I am thinking of giving that another shot. Or maybe check out the OG OpenClaw",
+    "author": "debamitro",
+    "author_name": "Debamitro Chakraborti",
+    "date": "2026-12-04",
+    "url": "https://x.com/debamitro/status/2128861157658083628",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128859373673844750",
+    "agent": "hermes-agent",
+    "quote": "I gave @NousResearch's Hermes Agent a GLEIF parent lookup.\n\nGoogle is familiar. It does not name the legal entity or its parent on file.\n\ngleif read GOOGLE LLC and listed ALPHABET INC. as direct and ultimate parent on file.\n\nFiled in GLEIF. I quote it.\n\nhttps://t.co/ZRxkCULpqx https://t.co/TxZOSRj25B",
+    "author": "tak_ai_jp",
+    "author_name": "Tak | agent plugins + repros",
+    "date": "2026-12-04",
+    "url": "https://x.com/tak_ai_jp/status/2128859373673844750",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128859368695427360",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent is doing rubber duck debugging with my Microduck, and the duck quacks back!\n\nit explains the script row by row. the duck nods twice, then stands up and quacks on TERM=${TERM:-0}. TERM is already the terminal type, so the 0 never applies.\n\nthe bug is real: it sat in one of my own training scripts in October. Hermes Agent found it 3 times out of 3 with no hint, then wrote the duck's moves.\n\nthe skill that writes the act:\nhttps://t.co/s1MFKHiI5G",
+    "author": "witcheer",
+    "author_name": "witcheer",
+    "date": "2026-12-04",
+    "url": "https://x.com/witcheer/status/2128859368695427360",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128859360415691068",
+    "agent": "hermes-agent",
+    "quote": "Tried to install Dictator from @telegram.\n\nTurned out they install Hermes agent in a VM on your Mac.\n\nWhat a disappointment.\n\nI thought they really had an agent of their own.",
+    "author": "leshchenko1979",
+    "author_name": "Alexey Leshchenko",
+    "date": "2026-12-04",
+    "url": "https://x.com/leshchenko1979/status/2128859360415691068",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128859104940544338",
+    "agent": "hermes-agent",
+    "quote": "@TJeparskis @Angaisb_ Asking the same… i have hermes agent and Instinct and i really dont know what do do with dots…",
+    "author": "elmoche_",
+    "author_name": "Ricky Spanish",
+    "date": "2026-12-04",
+    "url": "https://x.com/elmoche_/status/2128859104940544338",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128852402103292376",
+    "agent": "hermes-agent",
+    "quote": "Have you EVER thought your Hermes Agent handle such JOB !!🚀\n\n𝗛𝗲𝗿𝗺𝗲𝘀 can't talk. It still phoned my Kia dealer and got me a callback. 📞\n\nEveryone wants a voice agent right now. I didn't build one. I plugged one into 𝗛𝗲𝗿𝗺𝗲𝘀.\n\n▸ I gave 𝗛𝗲𝗿𝗺𝗲𝘀 the job: book the 40,000-mile service for my 2024 Sportage Hybrid, ask about the 10% Super Savers deal and Monday slots\n▸ It checked the number first. Mine couldn't be verified, so it used the dealer's published line\n▸ It wrote the brief and handed the call to @JooVoice\n▸ 6:45 PM, JooVoice reached the front desk: \"they just closed for the day\"\n▸ 𝗛𝗲𝗿𝗺𝗲𝘀 asked for a service advisor to call me back the next morning\n▸ The front desk said yes to recording and passed it on\n\nThursday morning, I got the call. Job done. ✓\n\nWhat errand would you hand to 𝗛𝗲𝗿𝗺𝗲𝘀 first?",
+    "author": "BkashJosi",
+    "author_name": "Hermes Super-Intel",
+    "date": "2026-12-04",
+    "url": "https://x.com/BkashJosi/status/2128852402103292376",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128846792871514358",
+    "agent": "hermes-agent",
+    "quote": "@NicolasC3rny i need to come up with something significant to truly test it on, maybe a new project, but in the meantime my Hermes agent is running on it. day-to-day tasks don't really let it shine over 3.8-27b so we'll see",
+    "author": "BrockCardano",
+    "author_name": "$brock // BROCK Pool",
+    "date": "2026-12-04",
+    "url": "https://x.com/BrockCardano/status/2128846792871514358",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128845074234810431",
+    "agent": "hermes-agent",
+    "quote": "I use @NousResearch Hermes Agent, GPT6.2 Astra, @Blender .official to model Mamiya RZ67 with viewfinder animation.\n\n#Mamiya #RZ67 #120camera #blenderanimation #aiagent https://t.co/d9AjEYUF6X",
+    "author": "creator_kachun",
+    "author_name": "ka chun cheng",
+    "date": "2026-12-04",
+    "url": "https://x.com/creator_kachun/status/2128845074234810431",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128841647567863851",
+    "agent": "hermes-agent",
+    "quote": "@patloeber @antigravity Nice, now make my day better by finally letting me use my AI Pro subscription in @NousResearch Hermes Agent.",
+    "author": "CommanderROR9",
+    "author_name": "CommanderROR",
+    "date": "2026-12-04",
+    "url": "https://x.com/CommanderROR9/status/2128841647567863851",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128860077553533164",
+    "agent": "hermes-agent",
+    "quote": "Okay I am setting up a Hermes Optimizer Grok Bot whose sole mission in digital AI life will be the care/feeding/improving/extending of my Hermes fleet. \nHermes is an important part of my AI labs infrastructure and having a dedicated IT Expert in Hermes will help improve it's usefulness and reliability. Right now training the bot. Will be doing the same with OpenClaw and Orca. Once the Grok Bots are humming I will templatize and make available",
+    "author": "MichaelGannotti",
+    "author_name": "Mike Gannotti 🔳",
+    "date": "2026-12-04",
+    "url": "https://x.com/MichaelGannotti/status/2128860077553533164",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128833729250439596",
+    "agent": "hermes-agent",
+    "quote": "Is it just me, or are GPT 6.2 models just a new level of unhelpful? Got fed up of going round in circles with OpenClaw, so tried switching to Hermes, and all I get are walls of text on why it can't do something simple like \"ensure daily tasks are migrated over\".\n\nSo annoying.",
+    "author": "AaronCTI",
+    "author_name": "Aaron Roberts",
+    "date": "2026-12-04",
+    "url": "https://x.com/AaronCTI/status/2128833729250439596",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128838784816935124",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent can now run a profile inside an NVIDIA OpenShell sandbox. Your API keys stay on the host, the sandbox holds placeholders, and OpenShell swaps in the real key when a request goes to that key's provider. Turn it on with hermes -p <profile> sandbox on.",
+    "author": "KovraLabsAI",
+    "author_name": "Kovra Labs",
+    "date": "2026-12-04",
+    "url": "https://x.com/KovraLabsAI/status/2128838784816935124",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128836813179523366",
+    "agent": "hermes-agent",
+    "quote": "Our MCP server is now part of Hermes Agent (NousResearch, 268k GitHub stars).\n\nGreenlight lets Hermes prepare xStocks trades on Solana. Price, fees, risk & daily limits are checked first. You approve, your wallet signs.\n\nNon-custodial. No keys.\n\nhttps://t.co/fGjDKvNY0i",
+    "author": "xStockerHQ",
+    "author_name": "xStocker",
+    "date": "2026-12-04",
+    "url": "https://x.com/xStockerHQ/status/2128836813179523366",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128836288237207890",
+    "agent": "hermes-agent",
+    "quote": "@realjamesmtz @bot @build Have you tried connecting @bot with a local agent running on your desktop/laptop? I connected mine to my Hermes agent on my laptop thru Tailscale, you can ask the bot to run whatever you want using the local agent and either host a model locally or ask the agent to use your",
+    "author": "Meedo11",
+    "author_name": "Abdel Hamid Abdella",
+    "date": "2026-12-04",
+    "url": "https://x.com/Meedo11/status/2128836288237207890",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128829169286951257",
+    "agent": "hermes-agent",
+    "quote": "a question that comes up every week across Discord, Reddit and GitHub: if Hermes Agent has profiles, Bot Mode and subagents, when do you use each one?\n\nthe short rule is to separate long-term identity from parallel work:\n\n> profiles: isolated agents with their own state\n\ncreate a",
+    "author": "witcheer",
+    "author_name": "witcheer",
+    "date": "2026-12-04",
+    "url": "https://x.com/witcheer/status/2128829169286951257",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128828491005071731",
+    "agent": "hermes-agent",
+    "quote": "Turned Neon loose on my Mac Studio M4 Max to tune Qwen 4 35B-A3B (UD-Q6_K_XL) for Hermes Agent— no official benchmarks, no dumbing anything down, verified live:\n⚡ Speed: 66 → 96 tok/s live decode (+37%) 🧠 Intelligence: 11/20 → 16/20 (+25 pts) on 20 brand-new original hard https://t.co/3T3GhF1UiZ",
+    "author": "Chipthecaptain9",
+    "author_name": "CHIP CAPTAIN",
+    "date": "2026-12-04",
+    "url": "https://x.com/Chipthecaptain9/status/2128828491005071731",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128823346410525081",
+    "agent": "hermes-agent",
+    "quote": "@witcheer My main personal Hermes Agent.  The records loupe is cool as it represents me using multiple vision models to review genealogy records hundreds of years old.  The \"Holler\" references in my images for all this represent the work I'm doing on my second novel (first is published). https://t.co/KiFZydvjhv",
+    "author": "TimProvencio",
+    "author_name": "Tim Pro",
+    "date": "2026-12-04",
+    "url": "https://x.com/TimProvencio/status/2128823346410525081",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128819550841917635",
+    "agent": "hermes-agent",
+    "quote": "@Da7_Tech Yeah, Sol is my daily driver for Hermes Agent. At least for now.",
+    "author": "SergeyBelikov",
+    "author_name": "Belikov Sergey",
+    "date": "2026-12-04",
+    "url": "https://x.com/SergeyBelikov/status/2128819550841917635",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128818213907738915",
+    "agent": "hermes-agent",
+    "quote": "first benchmark Qwen4 35B A3B\n\nV100 (150W cap), running at home, accessed from office \n\n32K context (this damn hermes agent always start anything new with 32K context)\n\n1785 t/s prefill\n96 t/s decode\n\n1.1s end to end time to first token on pp2048 & tg128 https://t.co/0DfhRibZjF",
+    "author": "pebaryan",
+    "author_name": "Peb Ruswono Aryan",
+    "date": "2026-12-04",
+    "url": "https://x.com/pebaryan/status/2128818213907738915",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128814072946946262",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent from @NousResearch can now run in a sandbox (beta) 🔒\n\nMine made 1,491 terminal calls on my Mac in 30 days, from my home folder.\n\nMy guardrails: a hook that locks its config, and a second AI that checks risky commands against a paragraph of English.\n\nNext: walls. https://t.co/WvRUdbpvfu",
+    "author": "otsoa_d",
+    "author_name": "Otsoa",
+    "date": "2026-12-04",
+    "url": "https://x.com/otsoa_d/status/2128814072946946262",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128811058085466143",
+    "agent": "hermes-agent",
+    "quote": "i built the card as a website with Hermes Agent. she scanned the korilakkuma in her bouquet to open it. i just wanted to be there when she read it.",
+    "author": "elliotkohdev",
+    "author_name": "Elliot ｜ 8000km from her",
+    "date": "2026-12-04",
+    "url": "https://x.com/elliotkohdev/status/2128811058085466143",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
   }
 ]

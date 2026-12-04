@@ -781,3 +781,30 @@ _Updated 2026-12-03 vault scan (+17 rows)._
 - (2026-12-03) @BlazeDrinkwine: Use case—Grok Bot COS and Muse agent share Slack channel; decide who handles task.
 
 **Feedback rows:** 1706 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+21 rows)._
+
+**New this scan:**
+- (2026-12-04) @murwin: Would buy Grok Bot pendant if available; making own AI hardware.
+- (2026-12-04) @nozh: Runs Grok Bot, Dots, Hermes, OpenClaw side by side; asks about secure shared space.
+- (2026-12-04) @MichaelGannotti: Setting up Hermes Optimizer Grok Bot for Hermes fleet; will template for OpenClaw and Orca.
+- (2026-12-04) @MoeMuffi: Remembers users review-bombing Grok Bot with 1-star reviews—"that was funny."
+- (2026-12-04) @eloitschris: Grok Bot has had memory for awhile—it's in settings.
+- (2026-12-04) @eloitschris: Testing other agents but Grok Bot currently meets all needs—built into platform.
+- (2026-12-04) @MarcelloTamaki: Grok Bot so good; uses for questions instead of hours googling; wants web search, not DeepDive.
+- (2026-12-04) @ChristianShea_: Download Grok Bot on App Store for free—use AI as tool to actually help you.
+- (2026-12-04) @Mitch42069x: Grok Bot has had memory for a while now.
+- (2026-12-04) @MarcelloTamaki: Already have Grok Bot with memory—it's amazing.
+- (2026-12-04) @fintechfrank: Grok already has persistent memory and bots since January; planned entire Central America vacation.
+- (2026-12-04) @ChrisGreenfiel5: Excited for new feature; quite happy with Grok Bot on iOS app.
+- (2026-12-04) @rogerrrodrigues: Grok Bot doesn't understand printed QR code photo; ChatGPT scanned first try.
+- (2026-12-04) @eloitschris: Uses Grok Bot as SEO checker; building MVP for AI platform traffic tool.
+- (2026-12-04) @Guntrip: Grok Bot has had memory for months—it's pretty good.
+- (2026-12-04) @MichaelGannotti: Used Grok Bot with Muse access to analyze Hermes config; comprehensive analysis with growth ideas.
+- (2026-12-04) @ashwinkhera: Mercadona receipt said "pan semillas"; Grok Bot identified seeded bread in 2 seconds—€1.95.
+- (2026-12-04) @MoeMuffi: Grok Bot wasn't even available when Mario's first comment posted—talk about artificial.
+- (2026-12-04) @AverosBoriqua: Grok Bot better for quick questions—right here, no sign ups, free.
+- (2026-12-04) @MarcelloTamaki: Grok Bot better than Google Search for quick questions; got tax answer in seconds.
+- (2026-12-04) @dhruvStwt: Using Grok Bot to transcribe meeting notes with video for 6+ months; voice transcription with 1hr audio.
+
+**Feedback rows:** 1727 (as of 2026-12-04)

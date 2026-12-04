@@ -674,3 +674,21 @@ _Updated 2026-12-03 vault scan (+13 rows)._
 - (2026-12-03) @navrolab: Comparison—ChatGPT Work vs Muse; contractor vs colleague.
 
 **Feedback rows:** 522 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+12 rows)._
+
+**New this scan:**
+- (2026-12-04) @murwin: Would buy Grok Bot pendant if available; making own AI hardware starting with pendant.
+- (2026-12-04) @PreservedSoul: Love Muse Charm but it eats AI tokens; asks for optimization tips.
+- (2026-12-04) @0x_FedX: Muse negotiating with another chatbot for a better deal—"things are speeding up."
+- (2026-12-04) @Crumbum215: Feature request—3DS StreetPass-like social layer for Muse Charm.
+- (2026-12-04) @RyanAndBodhi: Day 3 asking for Muse Charm in Canada; campaign escalating.
+- (2026-12-04) @rogerrrodrigues: Claude Duet + Muse daily; Muse for email/calendar/WhatsApp; misses Duet voice in Muse.
+- (2026-12-04) @MOPS_PUGS: 8 agents tested on 72 cases; Muse led 302.6/360; phone operations common failure.
+- (2026-12-04) @JuniperDriver: Muse praise but wishes it had Grok's humor.
+- (2026-12-04) @glenngabe: Muse Charm launches—predicts backlash when worn to meetings/gym/dates.
+- (2026-12-04) @EverydayAITutor: Muse $299 pendant in stores; first review says no calls, mostly repeats free app.
+- (2026-12-04) @dai_5ai_ceo: Runs Claude Duet + Muse daily; best setup is combination not winner.
+- (2026-12-04) @debamitro: Used Muse but hasn't delegated serious work; considering Hermes Agent or OpenClaw.
+
+**Feedback rows:** 534 (as of 2026-12-04)

@@ -235,24 +235,15 @@ _Updated 2026-12-03 vault scan (+12 rows)._
 _Updated 2026-12-04 vault scan (+19 rows)._
 
 **New this scan:**
-- (2026-12-04) @eloitschris: Testing other agents but can't compare to Agent mode in ChatGPT Work with enterprise subscription.
-- (2026-12-04) @EthanSutin: Agents coming to ChatGPT Work on January 7th; using Hermes in meantime.
-- (2026-12-04) @syed_saud: Created Custom GPTs for team with shared ChatGPT Work subscription; went back to standard—hard to create non-limiting prompts.
-- (2026-12-04) @MoeMuffi: $200/month is dumb when ChatGPT Work is €22/team member with limits high enough for daily use.
-- (2026-12-04) @joelrunyon: Beta testing Agents in ChatGPT Work—Jira/Slack integrations are fire; flagged dependencies before standup.
-- (2026-12-04) @eloitschris: Excited for Agent Mode for ChatGPT Work—January 7th can't come fast enough.
-- (2026-12-04) @eloitschris: ChatGPT Work has been incredible for business.
-- (2026-12-04) @eloitschris: Get ChatGPT Work for business—latest update is unreal; saves tons of time; great for teams.
-- (2026-12-04) @eloitschris: Agent mode in ChatGPT Work with Enterprise subscription is where it's at.
-- (2026-12-04) @eloitschris: Check out Agent Mode in ChatGPT Work—Enterprise plans have early access.
-- (2026-12-04) @eloitschris: ChatGPT Work could easily compete—Agents with integrations launch January 7th, 2027.
-- (2026-12-04) @eloitschris: Agent Mode in ChatGPT Work > this—sticking to ChatGPT.
-- (2026-12-04) @eloitschris: ChatGPT Work so good, team member asked for Plus subscription for personal use; can't wait for agent integrations.
-- (2026-12-04) @AlexErbach: Company not using ChatGPT Work? Leaving money on table—instant answers across 20+ connected accounts.
-- (2026-12-04) @kaushikthedataguy: ChatGPT Work way cheaper; does most of what people need; agent coming in a month.
-- (2026-12-04) @eloitschris: Excited to see where ChatGPT Work goes—Agent mode with integrations set for January 7th.
-- (2026-12-04) @eloitschris: ChatGPT Work is best investment for a business, hands down.
-- (2026-12-04) @eloitschris: Would just go into ChatGPT Work settings and add it.
-- (2026-12-04) @farbod_ra: ChatGPT Work dumb restriction—API projects for Slack/Drive/Confluence but only one resource per project at a time.
+- (2026-12-04) @DantonDev: "I made a little over $2,800 in two months building simple HTML5 games for overseas clients with ChatGPT Work."
+- (2026-12-04) @ForgeAICEO: Case study—Zapier's marketing team stopped losing leads; one dropped lead took 35–45 min to check by hand; ChatGPT Work checks thousands.
+- (2026-12-04) @pcworld: "People are recording odd car sounds and letting Claude and ChatGPT work it out."
+- (2026-12-04) @techdocpcu: Video editor wanted map zoom to land smoothly on New York; suggested MapLibre + Remotion in ChatGPT Work.
+- (2026-12-04) @telegraphic_dev: Workflow—app works with Grok Bot, Claude and ChatGPT Work/Dot.
+- (2026-12-04) @campzzz_nft: TH—Grok Bot limitations vs ChatGPT Work; can't control computer like ChatGPT Work.
+- (2026-12-04) @autohomestead: "Playing with @dots after almost a year of @openclaw"—missing multiple sessions for each project.
+- (2026-12-04) @Mike40213265: "My Dot can actually work without burning my usage?"—OpenAI cooked.
+- (2026-12-04) @xyzgroking: ZH—clarifying Dots have separate daily work quota; don't consume main usage.
+- (2026-12-04) @Naoki_lab: JP—generating .bas files in ChatGPT Work; version history and handoff docs.
 
 **Feedback rows:** 129 (as of 2026-12-04)

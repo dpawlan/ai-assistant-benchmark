@@ -456,15 +456,15 @@ _Updated 2026-12-03 vault scan (+10 rows)._
 _Updated 2026-12-04 vault scan (+10 rows)._
 
 **New this scan:**
-- (2026-12-04) @nozh: Runs Grok Bot, Dots, Hermes, OpenClaw side by side; asks about secure shared space.
-- (2026-12-04) @debamitro: Considering Hermes Agent or the OG OpenClaw.
+- (2026-12-04) @nozh: "I run Grok Bot, OpenAI Dots, Hermes and OpenClaw side by side"—asks about secure shared space.
+- (2026-12-04) @debamitro: "I'm considering @Hermes_Agent or the OG @openclaw."
 - (2026-12-04) @MichaelGannotti: Setting up Grok Bot for Hermes fleet; will template for OpenClaw and Orca.
-- (2026-12-04) @AaronCTI: GPT 6.2 models unhelpful—OpenClaw goes in circles, Hermes walls of text.
-- (2026-12-04) @eloitschris: Could just use OpenClaw right now.
-- (2026-12-04) @MoeMuffi: OpenClaw doesn't cost $200/month.
-- (2026-12-04) @MoeMuffi: OpenClaw did that last year with assistant API; don't understand premium pricing.
-- (2026-12-04) @joelrunyon: OpenClaw and OpenAI operator don't get along that well.
-- (2026-12-04) @jamiepartridge_: Rumor that OpenAI buys OpenClaw—if true, changes whole landscape.
-- (2026-12-04) @MoeMuffi: OpenClaw already does most of that for free.
+- (2026-12-04) @AaronCTI: "GPT 6.2 models seems as unhelpful as the others. / OpenClaw goes in circles. Hermes sends walls of text."
+- (2026-12-04) @autohomestead: "Playing with @dots after almost a year of @openclaw"—missing multiple sessions for each project.
+- (2026-12-04) @telegraphic_dev: Workflow—app works with Grok Bot, Claude and ChatGPT Work/Dot.
+- (2026-12-04) @campzzz_nft: TH—Grok Bot limitations vs ChatGPT Work computer control.
+- (2026-12-04) @murwin: "If there was one for grok bot I would buy it"—making own AI hardware.
+- (2026-12-04) @myfluffypants: "I hate shopping, even online. This year I'm using Grok Bot to expedite the process."
+- (2026-12-04) @jamiepartridge_: "So OpenAI buys OpenClaw and now OpenClaw puts OpenAI models #1... Seems very reliable and trustworthy" (unverified claim).
 
 **Feedback rows:** 244 (as of 2026-12-04)

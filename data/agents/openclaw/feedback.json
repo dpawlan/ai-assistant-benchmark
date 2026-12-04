@@ -4125,6 +4125,86 @@
     "notes": ""
   },
   {
+    "id": "2128675164036776282",
+    "agent": "openclaw",
+    "quote": "Playing with @dots  after almost a year of @openclaw, missing multiple sessions, one for each project, when I/We realised:\n\n ‘Use your main Dot chat for everyday requests. For a project you’ll return to, ask your Dot to start a separate ChatGPT Work chat. You can reopen that chat",
+    "author": "autohomestead",
+    "author_name": "Allan Palmer",
+    "date": "2026-12-04",
+    "url": "https://x.com/autohomestead/status/2128675164036776282",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128860874945266144",
+    "agent": "openclaw",
+    "quote": "Let's not forget that OpenClaw (Clawdbot at the time) was THE most impressive agent the world had ever seen 11 months ago.\n\nFeels like we didn't get \"real\" agents until 2026. Yet they've gotten SO much better in such a short amount of time.\n\nDo people remember Moltbook? That",
+    "author": "coreyganim",
+    "author_name": "Corey Ganim",
+    "date": "2026-12-04",
+    "url": "https://x.com/coreyganim/status/2128860874945266144",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128852985350382065",
+    "agent": "openclaw",
+    "quote": "发现一个降低 AI 调用成本的开源神器：FreeLLMAPI。\n\n聚合 87 家 AI 服务商、1,313 个免费模型端点，每月理论免费额度高达 101 亿 Token。\n\n统一 API、智能路由、限流自动切换，兼容 Claude Code、Codex 和 OpenClaw。\n\nMIT 开源，支持本地部署。\n\nhttps://t.co/qGNRujDsYh",
+    "author": "4ndee",
+    "author_name": "还在折腾",
+    "date": "2026-12-04",
+    "url": "https://x.com/4ndee/status/2128852985350382065",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128858461366874153",
+    "agent": "openclaw",
+    "quote": "150块挑的3855U小主机，跑的Docker玩\nnew-api把免费便宜的AI接口收集起来用，追求上班不自费ai。\n\nopencode+cc-connect+node手搓镜像，用QQ控制干点事。之前试过openclaw、dsh、picoclaw，都没达到预期，还是自己改得顺手，占用也小。\n\n低功耗小破机也挺有乐趣的，练手得劲",
+    "author": "bobo13486763",
+    "author_name": "bobo",
+    "date": "2026-12-04",
+    "url": "https://x.com/bobo13486763/status/2128858461366874153",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128849326344471036",
+    "agent": "openclaw",
+    "quote": "@yonfrula @NousResearch Smart. If you figure out the configuration thing let me know what happened! Or write a post about it or something! Genuinely never seen those kind of issues before. Well, not since I switched from openclaw.",
+    "author": "mxjxn",
+    "author_name": "𝕸𝖆𝖝 𝕵𝖆𝖈𝖐𝖘𝖔𝖓",
+    "date": "2026-12-04",
+    "url": "https://x.com/mxjxn/status/2128849326344471036",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
     "id": "2128820164619808966",
     "agent": "openclaw",
     "quote": "I run Grok Bot, OpenAI Dots, Hermes and OpenClaw side by side.\n\nWhat's the best way to give them a secure shared space to talk to each other and share data, without handing every agent the keys to everything?\n\nMCP server? Shared DB? Something else? How are you solving this?",
@@ -4189,99 +4269,19 @@
     "notes": ""
   },
   {
-    "id": "2128856247860855013",
+    "id": "2128858190645272763",
     "agent": "openclaw",
-    "quote": "@rowancheung I could just use OpenClaw right now.",
-    "author": "eloitschris",
-    "author_name": "Chris Hernandez",
-    "date": "2026-12-04",
-    "url": "https://x.com/eloitschris/status/2128856247860855013",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128855308349497695",
-    "agent": "openclaw",
-    "quote": "@rowancheung OpenClaw doesn't cost $200/month.",
-    "author": "MoeMuffi",
-    "author_name": "Moe Muffin",
-    "date": "2026-12-04",
-    "url": "https://x.com/MoeMuffi/status/2128855308349497695",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128851961139167296",
-    "agent": "openclaw",
-    "quote": "@rowancheung OpenClaw did that last year with the assistant api and you could save chats. I don't understand why OpenAI wants to charge premium for something their old assistant api could do.",
-    "author": "MoeMuffi",
-    "author_name": "Moe Muffin",
-    "date": "2026-12-04",
-    "url": "https://x.com/MoeMuffi/status/2128851961139167296",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128847411007688901",
-    "agent": "openclaw",
-    "quote": "@rowancheung OpenClaw and OpenAI operator don't get along that well.",
-    "author": "joelrunyon",
-    "author_name": "Joel Runyon",
-    "date": "2026-12-04",
-    "url": "https://x.com/joelrunyon/status/2128847411007688901",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128842660572545084",
-    "agent": "openclaw",
-    "quote": "@rowancheung Just heard a rumor that OpenAI buys OpenClaw. If true, that changes the whole landscape.",
+    "quote": "So OpenAI buys OpenClaw and now OpenClaw puts OpenAI models #1...\n\nSeems very reliable and trustworthy https://t.co/44AZOu2LcE",
     "author": "jamiepartridge_",
     "author_name": "Jamie Partridge",
     "date": "2026-12-04",
-    "url": "https://x.com/jamiepartridge_/status/2128842660572545084",
+    "url": "https://x.com/jamiepartridge_/status/2128858190645272763",
     "kind": "other",
     "tags": [
       "x"
     ],
     "source": "x",
     "collected_at": "2026-12-04",
-    "notes": "OpenAI acquisition claim is unverified"
-  },
-  {
-    "id": "2128840298839794028",
-    "agent": "openclaw",
-    "quote": "@rowancheung OpenClaw already does most of that for free",
-    "author": "MoeMuffi",
-    "author_name": "Moe Muffin",
-    "date": "2026-12-04",
-    "url": "https://x.com/MoeMuffi/status/2128840298839794028",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
+    "notes": "OpenAI-buys-OpenClaw claim is unverified."
   }
 ]

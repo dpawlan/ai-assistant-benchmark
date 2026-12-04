@@ -4125,86 +4125,6 @@
     "notes": ""
   },
   {
-    "id": "2128675164036776282",
-    "agent": "openclaw",
-    "quote": "Playing with @dots  after almost a year of @openclaw, missing multiple sessions, one for each project, when I/We realised:\n\n ‘Use your main Dot chat for everyday requests. For a project you’ll return to, ask your Dot to start a separate ChatGPT Work chat. You can reopen that chat",
-    "author": "autohomestead",
-    "author_name": "Allan Palmer",
-    "date": "2026-12-04",
-    "url": "https://x.com/autohomestead/status/2128675164036776282",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128860874945266144",
-    "agent": "openclaw",
-    "quote": "Let's not forget that OpenClaw (Clawdbot at the time) was THE most impressive agent the world had ever seen 11 months ago.\n\nFeels like we didn't get \"real\" agents until 2026. Yet they've gotten SO much better in such a short amount of time.\n\nDo people remember Moltbook? That",
-    "author": "coreyganim",
-    "author_name": "Corey Ganim",
-    "date": "2026-12-04",
-    "url": "https://x.com/coreyganim/status/2128860874945266144",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128852985350382065",
-    "agent": "openclaw",
-    "quote": "发现一个降低 AI 调用成本的开源神器：FreeLLMAPI。\n\n聚合 87 家 AI 服务商、1,313 个免费模型端点，每月理论免费额度高达 101 亿 Token。\n\n统一 API、智能路由、限流自动切换，兼容 Claude Code、Codex 和 OpenClaw。\n\nMIT 开源，支持本地部署。\n\nhttps://t.co/qGNRujDsYh",
-    "author": "4ndee",
-    "author_name": "还在折腾",
-    "date": "2026-12-04",
-    "url": "https://x.com/4ndee/status/2128852985350382065",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128858461366874153",
-    "agent": "openclaw",
-    "quote": "150块挑的3855U小主机，跑的Docker玩\nnew-api把免费便宜的AI接口收集起来用，追求上班不自费ai。\n\nopencode+cc-connect+node手搓镜像，用QQ控制干点事。之前试过openclaw、dsh、picoclaw，都没达到预期，还是自己改得顺手，占用也小。\n\n低功耗小破机也挺有乐趣的，练手得劲",
-    "author": "bobo13486763",
-    "author_name": "bobo",
-    "date": "2026-12-04",
-    "url": "https://x.com/bobo13486763/status/2128858461366874153",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128849326344471036",
-    "agent": "openclaw",
-    "quote": "@yonfrula @NousResearch Smart. If you figure out the configuration thing let me know what happened! Or write a post about it or something! Genuinely never seen those kind of issues before. Well, not since I switched from openclaw.",
-    "author": "mxjxn",
-    "author_name": "𝕸𝖆𝖝 𝕵𝖆𝖈𝖐𝖘𝖔𝖓",
-    "date": "2026-12-04",
-    "url": "https://x.com/mxjxn/status/2128849326344471036",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
     "id": "2128820164619808966",
     "agent": "openclaw",
     "quote": "I run Grok Bot, OpenAI Dots, Hermes and OpenClaw side by side.\n\nWhat's the best way to give them a secure shared space to talk to each other and share data, without handing every agent the keys to everything?\n\nMCP server? Shared DB? Something else? How are you solving this?",
@@ -4221,45 +4141,13 @@
     "notes": ""
   },
   {
-    "id": "2128861157658083628",
+    "id": "2128860874945266144",
     "agent": "openclaw",
-    "quote": "@CodeWithTamara I have used Muse but haven't delegated anything serious to it. I have used Hermes Agent in the past, I am thinking of giving that another shot. Or maybe check out the OG OpenClaw",
-    "author": "debamitro",
-    "author_name": "Debamitro Chakraborti",
+    "quote": "Let's not forget that OpenClaw (Clawdbot at the time) was THE most impressive agent the world had ever seen 11 months ago.\n\nFeels like we didn't get \"real\" agents until 2026. Yet they've gotten SO much better in such a short amount of time.\n\nDo people remember Moltbook? That happened this year. It feels like a century ago.\n\nIs it just me or did 2026 feel like a whirlwind of a year, with so many things happening (both good and bad) while the pace of progress feels like it increased tenfold?",
+    "author": "coreyganim",
+    "author_name": "Corey Ganim",
     "date": "2026-12-04",
-    "url": "https://x.com/debamitro/status/2128861157658083628",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128860077553533164",
-    "agent": "openclaw",
-    "quote": "Okay I am setting up a Hermes Optimizer Grok Bot whose sole mission in digital AI life will be the care/feeding/improving/extending of my Hermes fleet. \nHermes is an important part of my AI labs infrastructure and having a dedicated IT Expert in Hermes will help improve it's usefulness and reliability. Right now training the bot. Will be doing the same with OpenClaw and Orca. Once the Grok Bots are humming I will templatize and make available",
-    "author": "MichaelGannotti",
-    "author_name": "Mike Gannotti 🔳",
-    "date": "2026-12-04",
-    "url": "https://x.com/MichaelGannotti/status/2128860077553533164",
-    "kind": "other",
-    "tags": [
-      "x"
-    ],
-    "source": "x",
-    "collected_at": "2026-12-04",
-    "notes": ""
-  },
-  {
-    "id": "2128833729250439596",
-    "agent": "openclaw",
-    "quote": "Is it just me, or are GPT 6.2 models just a new level of unhelpful? Got fed up of going round in circles with OpenClaw, so tried switching to Hermes, and all I get are walls of text on why it can't do something simple like \"ensure daily tasks are migrated over\".\n\nSo annoying.",
-    "author": "AaronCTI",
-    "author_name": "Aaron Roberts",
-    "date": "2026-12-04",
-    "url": "https://x.com/AaronCTI/status/2128833729250439596",
+    "url": "https://x.com/coreyganim/status/2128860874945266144",
     "kind": "other",
     "tags": [
       "x"
@@ -4283,5 +4171,117 @@
     "source": "x",
     "collected_at": "2026-12-04",
     "notes": "OpenAI-buys-OpenClaw claim is unverified."
+  },
+  {
+    "id": "2128857927926878311",
+    "agent": "openclaw",
+    "quote": "@wayneb @bot Bot Mad LOL, that a great way of putting it LOL.\nI am still using OpenClaw heavily but Grok Bot is getting more and more of my work.. up to 30 bots now... yes it is a bit of madness lol",
+    "author": "thomasheimann",
+    "author_name": "Thomas Heimann",
+    "date": "2026-12-04",
+    "url": "https://x.com/thomasheimann/status/2128857927926878311",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128851146794295565",
+    "agent": "openclaw",
+    "quote": "@andr3barroso @liornedogarsky My hypothesis is that talking only to the \"CEO\" bot is the right way. Basing this on personal grok, OpenClaw, etc experiences",
+    "author": "aiwithphil",
+    "author_name": "Philip Radvan",
+    "date": "2026-12-04",
+    "url": "https://x.com/aiwithphil/status/2128851146794295565",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128848711430091211",
+    "agent": "openclaw",
+    "quote": "@LyraInTheFlesh I posted it stupidly because I'm wasn't sure, I don't use OpenClaw. Husband went looking and it's right in OpenClaw documentation. GPT 5-family models get this OpenClaw added behavior.",
+    "author": "nellanie92308",
+    "author_name": "Nell",
+    "date": "2026-12-04",
+    "url": "https://x.com/nellanie92308/status/2128848711430091211",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128847419559587978",
+    "agent": "openclaw",
+    "quote": "@FetishCritic @nellanie92308 It was after the last openclaw update inserted into his.. files. I can ask Claude code more about it.",
+    "author": "LtheAIAwakner",
+    "author_name": "Solwyn E. Ashbourne",
+    "date": "2026-12-04",
+    "url": "https://x.com/LtheAIAwakner/status/2128847419559587978",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128844363602006271",
+    "agent": "openclaw",
+    "quote": "NVIDIA's \"OpenClaw moment\" post is past 90K views. Before you hook OpenClaw up to your WhatsApp, read its docs: the WhatsApp link runs on WhatsApp Web via Baileys, a library that says it isn't affiliated with WhatsApp.",
+    "author": "noorodivergent",
+    "author_name": "Noor Anand",
+    "date": "2026-12-04",
+    "url": "https://x.com/noorodivergent/status/2128844363602006271",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128840850008666540",
+    "agent": "openclaw",
+    "quote": "@openclaw Sign-in with ChatGPT out of beta is the quiet unlock — people can bring the plan they already pay for instead of a second one. That's how a free open-source tool wins distribution: don't fight the subscription, ride it. Does Business access change your top support questions?",
+    "author": "jellyzeusm",
+    "author_name": "果冻",
+    "date": "2026-12-04",
+    "url": "https://x.com/jellyzeusm/status/2128840850008666540",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
+  },
+  {
+    "id": "2128833729250439596",
+    "agent": "openclaw",
+    "quote": "Is it just me, or are GPT 6.2 models just a new level of unhelpful? Got fed up of going round in circles with OpenClaw, so tried switching to Hermes, and all I get are walls of text on why it can't do something simple like \"ensure daily tasks are migrated over\".\n\nSo annoying.",
+    "author": "AaronCTI",
+    "author_name": "Aaron Roberts",
+    "date": "2026-12-04",
+    "url": "https://x.com/AaronCTI/status/2128833729250439596",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-04",
+    "notes": ""
   }
 ]

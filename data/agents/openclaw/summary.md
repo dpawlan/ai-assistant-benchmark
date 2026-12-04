@@ -452,3 +452,19 @@ _Updated 2026-12-03 vault scan (+10 rows)._
 - (2026-12-03) @jrohWorld: Bug—Google Gemini Ultra disappeared; $200 spent with no explanation.
 
 **Feedback rows:** 234 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+10 rows)._
+
+**New this scan:**
+- (2026-12-04) @nozh: "I run Grok Bot, OpenAI Dots, Hermes and OpenClaw side by side."
+- (2026-12-04) @coreyganim: "Let's not forget that OpenClaw (Clawdbot at the time) was THE most impressive agent the world had ever seen 11 months ago."
+- (2026-12-04) @jamiepartridge_: "So OpenAI buys OpenClaw and now OpenClaw puts OpenAI models #1..." (unverified claim)
+- (2026-12-04) @thomasheimann: "Bot Mad LOL, that a great way of putting it LOL."
+- (2026-12-04) @aiwithphil: "My hypothesis is that talking only to the "CEO" bot is the right way. Basing this on personal grok, OpenClaw, etc experiences"
+- (2026-12-04) @nellanie92308: "I posted it stupidly because I'm wasn't sure, I don't use OpenClaw. Husband went looking and it's right in OpenClaw documentation. GPT 5-family models get this …"
+- (2026-12-04) @LtheAIAwakner: "It was after the last openclaw update inserted into his.. files. I can ask Claude code more about it."
+- (2026-12-04) @noorodivergent: "NVIDIA's "OpenClaw moment" post is past 90K views. Before you hook OpenClaw up to your WhatsApp, read its docs: the WhatsApp link runs on WhatsApp Web via …"
+- (2026-12-04) @jellyzeusm: "Sign-in with ChatGPT out of beta is the quiet unlock — people can bring the plan they already pay for instead of a second one. That's how a free open-source …"
+- (2026-12-04) @AaronCTI: "Is it just me, or are GPT 6.2 models just a new level of unhelpful? Got fed up of going round in circles with OpenClaw, so tried switching to Hermes, and all I …"
+
+**Feedback rows:** 244 (as of 2026-12-04)

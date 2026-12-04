@@ -574,3 +574,31 @@ _Updated 2026-12-03 vault scan (+15 rows)._
 - (2026-12-03) @xshammashi: Praise—Hermes Agent with operate-hermes-plugin making more than user in 7 days.
 
 **Feedback rows:** 367 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+22 rows)._
+
+**New this scan:**
+- (2026-12-04) @nozh: Runs Grok Bot, Dots, Hermes, OpenClaw side by side; asks about secure shared space for agents.
+- (2026-12-04) @debamitro: Considering Hermes Agent for another shot; mentions OpenClaw as OG alternative.
+- (2026-12-04) @tak_ai_jp: Gave Hermes Agent GLEIF parent lookup; found ALPHABET INC. as GOOGLE LLC parent on file.
+- (2026-12-04) @witcheer: Hermes rubber duck debugging with Microduck; duck quacks back; found real bug in training script.
+- (2026-12-04) @leshchenko1979: Disappointment—Telegram Dictator installs Hermes in VM; thought they had own agent.
+- (2026-12-04) @elmoche_: Has Hermes Agent + Instinct; doesn't know what to do with Dots.
+- (2026-12-04) @BkashJosi: Hermes phoned Kia dealer via JooVoice; got callback—dealership service booked.
+- (2026-12-04) @BrockCardano: Testing Hermes on significant project; day-to-day doesn't let it shine over 3.8-27b.
+- (2026-12-04) @creator_kachun: Uses Hermes Agent + GPT6.2 Astra + Blender to model Mamiya RZ67 viewfinder animation.
+- (2026-12-04) @CommanderROR9: Feature request—use AI Pro subscription in Hermes Agent.
+- (2026-12-04) @MichaelGannotti: Setting up Hermes Optimizer Grok Bot for Hermes fleet care; will template for OpenClaw and Orca.
+- (2026-12-04) @AaronCTI: GPT 6.2 models unhelpful—OpenClaw circles, Hermes walls of text on simple task.
+- (2026-12-04) @KovraLabsAI: Hermes Agent runs profile inside NVIDIA OpenShell sandbox; API keys stay on host.
+- (2026-12-04) @xStockerHQ: MCP server now part of Hermes Agent; Greenlight lets Hermes prepare trades on Solana.
+- (2026-12-04) @Meedo11: Connected @bot to local Hermes agent via Tailscale; can run whatever via local agent.
+- (2026-12-04) @witcheer: FAQ—when to use profiles vs Bot Mode vs subagents; separate long-term identity from parallel work.
+- (2026-12-04) @Chipthecaptain9: Neon tuned Qwen 4 35B for Hermes Agent—66→96 tok/s; 11→16/20 intelligence.
+- (2026-12-04) @TimProvencio: Main personal Hermes Agent; records loupe with multiple vision models for genealogy.
+- (2026-12-04) @SergeyBelikov: Sol is daily driver for Hermes Agent.
+- (2026-12-04) @pebaryan: Benchmark Qwen4 35B on V100; 1785 t/s prefill, 96 t/s decode; Hermes starts with 32K context.
+- (2026-12-04) @otsoa_d: Hermes Agent sandbox beta—1,491 terminal calls in 30 days; hook locks config + AI checks risky commands.
+- (2026-12-04) @elliotkohdev: Built card as website with Hermes Agent; girlfriend scanned korilakkuma to open it.
+
+**Feedback rows:** 389 (as of 2026-12-04)

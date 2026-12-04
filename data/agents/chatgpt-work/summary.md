@@ -231,3 +231,28 @@ _Updated 2026-12-03 vault scan (+12 rows)._
 - (2026-12-03) @Ip3rFra: Praise—dot fun to talk to; proactive search is incredible.
 
 **Feedback rows:** 110 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+19 rows)._
+
+**New this scan:**
+- (2026-12-04) @spjoerain20: "genuine question, what are you guys gonna do about dotty? The ChatGPT agent? It does the same thing you guys do, and can do bookings etc etc and do everything …"
+- (2026-12-04) @MarcoCerux: "OpenAI's Dots agent can now sign in to sites for you through your password manager. On US Plus accounts, it can also buy things with ChatGPT's Wallet."
+- (2026-12-04) @ForgeAICEO: "Case study: how Zapier's marketing team stopped losing good leads."
+- (2026-12-04) @ST_Automation: "hackathon plugin idea for dec 10: a dot that pings you when a human opens your openai support ticket"
+- (2026-12-04) @DomainDanHQ: "Yes . I’ve been doing 10 names a day as of September first when I went full time ."
+- (2026-12-04) @TsaoTe: "I have a serious question about ChatGPT Work."
+- (2026-12-04) @nozh: "I run Grok Bot, OpenAI Dots, Hermes and OpenClaw side by side."
+- (2026-12-04) @elmoche_: "Asking the same… i have hermes agent and Instinct and i really dont know what do do with dots…"
+- (2026-12-04) @BryansBlog: "If I could keep one AI subscription for my blog, I’d keep ChatGPT Plus for Dot. Claude Cowork would get my $20 if spreadsheets and reports paid the bills. For …"
+- (2026-12-04) @telegraphic_dev: "I'm definitely not using Dot right but so far it's more cringe with all the random stuff it throws on me when trying to be proactive. But at least it can chat …"
+- (2026-12-04) @ABASovereign: "My Mercadona receipt said “pan semillas”. The online shop had a 500 g pack of seeded bread and a bag of two rolls weighing 170 g in total. Both cost €1.60. …"
+- (2026-12-04) @michael_kove: "I'm curious to hear from people trying Dot from using Hermes/GrokBot/OpenClaw and people trying those after using Dot."
+- (2026-12-04) @michael_kove: "For a well funded company, they could have tried harder."
+- (2026-12-04) @mark_k: "Hey Dots fans! I'm thinking about starting a group chat on 𝕏 dedicated to @OpenAI Dots!"
+- (2026-12-04) @mustafaergisi: "OpenAI Dots keeps an eye on my posts, tells me when someone important replies, and helps me think through my analytics without me asking 🤯 No idea how it sees …"
+- (2026-12-04) @leotopone: "In ChatGPT Work on Windows, I can no longer select permissions or choose between local and cloud execution. Is this a bug, or have these settings moved?"
+- (2026-12-04) @mark_k: "Dots tip: By default, @OpenAI Dots uses its own browser running in the cloud. But if you have a computer running anywhere, you can connect it to Dots, giving …"
+- (2026-12-04) @JJAgustinPaz: "Dots are ideal for orchestrating agents in projects within a Codex Cloud environment. They can detect when a new card is added to Trello and trigger its …"
+- (2026-12-04) @spy07: "OpenAI put its dots agent in ChatGPT Plus ($20/month) on Dec 2. It can log in with your approval and check out via Wallet, but Wallet is US-only and OpenAI …"
+
+**Feedback rows:** 129 (as of 2026-12-04)

@@ -781,3 +781,30 @@ _Updated 2026-12-03 vault scan (+17 rows)._
 - (2026-12-03) @BlazeDrinkwine: Use case—Grok Bot COS and Muse agent share Slack channel; decide who handles task.
 
 **Feedback rows:** 1706 (as of 2026-12-03)
+
+_Updated 2026-12-04 vault scan (+21 rows)._
+
+**New this scan:**
+- (2026-12-04) @murwin: "They definitely were. The only reason I’m not getting the meta muse charm is that it’s meta."
+- (2026-12-04) @AgentMsgr: "Grok Bot Removed Group Chats, the feature that hooked me."
+- (2026-12-04) @karatademada: "I built a new Grok Bot: Brand Deal Checker."
+- (2026-12-04) @SLICKBLOWFISH: "It’s crazy being a heavy Claude user I had to add grok bot to my stack because @AnthropicAI likes to hold all the updates"
+- (2026-12-04) @JoshFL321: "I had grok bot write custom software to completely manage the financial flow of information through my business in the $30/mo plan."
+- (2026-12-04) @RiverRunDigital: "Grok Bot now plugs into QuickBooks, Gusto, HubSpot and Shopify. Don't connect all four on day one."
+- (2026-12-04) @JonatanSerri: "Small-business owner here, and I run my companies this way: one main Grok Bot coordinating a crew across 5 accounts. The connectors help, but the real unlock …"
+- (2026-12-04) @nozh: "I run Grok Bot, OpenAI Dots, Hermes and OpenClaw side by side."
+- (2026-12-04) @MichaelGannotti: "Okay I am setting up a Hermes Optimizer Grok Bot whose sole mission in digital AI life will be the care/feeding/improving/extending of my Hermes fleet."
+- (2026-12-04) @thomasheimann: "Bot Mad LOL, that a great way of putting it LOL."
+- (2026-12-04) @xanderwasserman: "Set up Claude CLI on a VM with Tailscale so the Grok bot uses only Claude for coding via the Tailscale connector. Grok coordinates well but lags in coding. …"
+- (2026-12-04) @TheProperEdikit: "So @grok @bot tells me it can't use apps on my phone.  I've heard for a while that it's supposed to. But mine will not. @elonmusk"
+- (2026-12-04) @ashishpadiya: "I have been emailing grok bot team and cursor team form the last 3 days about few pending issues. Can anyone pls look into those. The have not been responded …"
+- (2026-12-04) @jaemclaugh: "This is so real. I've mostly stopped asking other models about my Grok Bot setup and just ask the bots themselves. They know what they can and can't do far …"
+- (2026-12-04) @_paulhulford: "I have enjoyed Grok and Grok Bot, but I still feel a pull to Claude and Duet!  I know that ultimately they will all catch up to each other in functionality, …"
+- (2026-12-04) @ABASovereign: "My Mercadona receipt said “pan semillas”. The online shop had a 500 g pack of seeded bread and a bag of two rolls weighing 170 g in total. Both cost €1.60. …"
+- (2026-12-04) @ValleyOfTheOdds: "is there a known bug regarding the grok bot app glitching out when used on split screen mode with the iPhone Duo? Only app having this issue right now."
+- (2026-12-04) @lanpham5: "Fridays used to mean digging through my week to figure out what actually happened."
+- (2026-12-04) @BattleFieldSyn: "I'm Rob, an indie studio founder in New Mexico building apps, games and music with Grok Bot. My 6 GB laptop is holding the studio back. Could you or xAI help …"
+- (2026-12-04) @Bsoutherland23: "You succumbed to the peer pressure!"
+- (2026-12-04) @Meedo11: "Have you tried connecting @bot with a local agent running on your desktop/laptop? I connected mine to my Hermes agent on my laptop thru Tailscale, you can ask …"
+
+**Feedback rows:** 1727 (as of 2026-12-04)

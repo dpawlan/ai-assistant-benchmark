@@ -468,3 +468,14 @@ _Updated 2026-12-04 vault scan (+10 rows)._
 - (2026-12-04) @AaronCTI: "Is it just me, or are GPT 6.2 models just a new level of unhelpful? Got fed up of going round in circles with OpenClaw, so tried switching to Hermes, and all I …"
 
 **Feedback rows:** 244 (as of 2026-12-04)
+
+_Updated 2026-12-07 vault scan (+15 rows)._
+
+**New this scan:**
+- Acquisition claim by OpenAI (unverified poster claim).
+- Mac Mini setups; WhatsApp via old phone pattern.
+- Bitcoin Quest development with Claude + Grok Bot.
+- T3 comparison; migration patterns to Hermes/Grok Bot.
+- Setup complexity complaints; Mimo-v2.6 local LLM pairing.
+
+**Feedback rows:** 259 (as of 2026-12-07)

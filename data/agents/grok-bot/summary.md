@@ -808,3 +808,14 @@ _Updated 2026-12-04 vault scan (+21 rows)._
 - (2026-12-04) @Meedo11: "Have you tried connecting @bot with a local agent running on your desktop/laptop? I connected mine to my Hermes agent on my laptop thru Tailscale, you can ask …"
 
 **Feedback rows:** 1727 (as of 2026-12-04)
+
+_Updated 2026-12-07 vault scan (+36 rows)._
+
+**New this scan:**
+- Multi-bot fleet setups, bot-to-bot delegation and research lists.
+- iPhone Home Screen widget (1.29.0); Apple Health integration.
+- Phone call/SMS via Google Voice number; Routines 1.7.0 saved logins.
+- Ditto plugin for captcha bypass; FPL fantasy football management.
+- Hermes/OpenClaw bridge patterns; usage poll results (65% vs Muse 18%).
+
+**Feedback rows:** 1763 (as of 2026-12-07)

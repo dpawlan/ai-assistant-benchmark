@@ -438,3 +438,10 @@ _Updated 2026-12-04 vault scan (+1 row)._
 - (2026-12-04) @elmoche_: Has Hermes Agent and Instinct; doesn't know what to do with Dots.
 
 **Feedback rows:** 369 (as of 2026-12-04)
+
+_Updated 2026-12-07 vault scan (+1 row)._
+
+**New this scan:**
+- Free tier mention as alternative to paid subscriptions.
+
+**Feedback rows:** 370 (as of 2026-12-07)

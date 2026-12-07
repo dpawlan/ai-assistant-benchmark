@@ -256,3 +256,13 @@ _Updated 2026-12-04 vault scan (+19 rows)._
 - (2026-12-04) @spy07: "OpenAI put its dots agent in ChatGPT Plus ($20/month) on Dec 2. It can log in with your approval and check out via Wallet, but Wallet is US-only and OpenAI …"
 
 **Feedback rows:** 129 (as of 2026-12-04)
+
+_Updated 2026-12-07 vault scan (+14 rows)._
+
+**New this scan:**
+- Dots EU launch celebration; availability expansion.
+- Dots vs Grok Bot comparisons; trading test updates.
+- Codex Cloud + Dots workflow praise.
+- MCP/Plugin integrations; Task toggle confusion with Gemini Spark.
+
+**Feedback rows:** 143 (as of 2026-12-07)

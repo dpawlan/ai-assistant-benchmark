@@ -216,3 +216,12 @@ _Updated 2026-12-03 vault scan (+1 row)._
 - (2026-12-03) @vikasjkn: Comparison—Gemini Tasks underrated; same capabilities as Grok Bot or Meta Muse. (Note: Spark→Tasks rename is unconfirmed)
 
 **Feedback rows:** 72 (as of 2026-12-03)
+
+_Updated 2026-12-07 vault scan (+4 rows)._
+
+**New this scan:**
+- Task toggle vs Agent label confusion with ChatGPT Dots launch.
+- EU availability gaps; Claude Duet comparison.
+- Personal agent rollout tracking across regions.
+
+**Feedback rows:** 76 (as of 2026-12-07)

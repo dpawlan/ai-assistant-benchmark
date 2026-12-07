@@ -602,3 +602,14 @@ _Updated 2026-12-04 vault scan (+22 rows)._
 - (2026-12-04) @elliotkohdev: Built card as website with Hermes Agent; girlfriend scanned korilakkuma to open it.
 
 **Feedback rows:** 389 (as of 2026-12-04)
+
+_Updated 2026-12-07 vault scan (+23 rows)._
+
+**New this scan:**
+- Mobile app anticipation; Android user early access requests.
+- Mac Mini desktop streaming / remote control PR contribution.
+- Blender + Fable 5.2 creative workflows; Sol as daily driver.
+- Easier setup requests; Google AI Pro in Hermes feature request.
+- Grok Bot + Hermes bridges; VPS+local orchestration patterns.
+
+**Feedback rows:** 412 (as of 2026-12-07)

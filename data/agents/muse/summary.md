@@ -692,3 +692,13 @@ _Updated 2026-12-04 vault scan (+12 rows)._
 - (2026-12-04) @debamitro: Used Muse but hasn't delegated serious work; considering Hermes Agent or OpenClaw.
 
 **Feedback rows:** 534 (as of 2026-12-04)
+
+_Updated 2026-12-07 vault scan (+16 rows)._
+
+**New this scan:**
+- Muse Charm launch opinions: cell service surprise, $299 value debate.
+- EU/Canada availability gaps; ordering friction via app.
+- Charm vs Apple Watch comparison; SolidCraft CLI on Muse VM.
+- Facebook Marketplace use case; Grok Bot/Dots comparison threads.
+
+**Feedback rows:** 550 (as of 2026-12-07)

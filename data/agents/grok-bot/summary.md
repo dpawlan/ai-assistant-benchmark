@@ -819,3 +819,15 @@ _Updated 2026-12-07 vault scan (+36 rows)._
 - Hermes/OpenClaw bridge patterns; usage poll results (65% vs Muse 18%).
 
 **Feedback rows:** 1763 (as of 2026-12-07)
+
+_Updated 2026-12-08 vault scan (+38 rows)._
+
+**New this scan:**
+- Grok Bot crew use cases: game mods, art, PC health, VA paperwork.
+- Usage limits complaints; quota burning fast; 50% reset frustration.
+- Flight booking cards in v1.30.0; morning digest routines.
+- Hermes + Grok Bot orchestration patterns; bot-to-bot delegation.
+- Family pricing requests; X connector difficulties.
+- Tech stack mentions alongside Claude Code and Notion.
+
+**Feedback rows:** 1801 (as of 2026-12-08)

@@ -479,3 +479,15 @@ _Updated 2026-12-07 vault scan (+15 rows)._
 - Setup complexity complaints; Mimo-v2.6 local LLM pairing.
 
 **Feedback rows:** 259 (as of 2026-12-07)
+
+_Updated 2026-12-08 vault scan (+12 rows)._
+
+**New this scan:**
+- OpenClaw → Hermes → Grok Bot migration journeys.
+- Google AI Ultra in OpenClaw feature request.
+- $100K/year OpenClaw cost; skills could become cheaper model.
+- Manufacturing Execution System built with OpenClaw + Slack.
+- OpenClaw/Grok Bot/Muse/Dots multi-agent chat orchestration.
+- Grok Bot users "can't imagine going back" to OpenClaw.
+
+**Feedback rows:** 271 (as of 2026-12-08)

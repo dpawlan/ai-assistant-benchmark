@@ -266,3 +266,15 @@ _Updated 2026-12-07 vault scan (+14 rows)._
 - MCP/Plugin integrations; Task toggle confusion with Gemini Spark.
 
 **Feedback rows:** 143 (as of 2026-12-07)
+
+_Updated 2026-12-08 vault scan (+12 rows)._
+
+**New this scan:**
+- Dots EU availability alongside Muse; Siri AI still missing.
+- Dot looped and burned €1,000+ in codex credits; 32-day no support reply.
+- Dots "goated for work" and tracking information praise.
+- Multi-agent chat orchestration with OpenClaw, Grok Bot, Muse.
+- Dots sigh/huff like exhausted coworker observation.
+- Gemini Spark crowned "king" over Dots and Muse.
+
+**Feedback rows:** 155 (as of 2026-12-08)

@@ -225,3 +225,12 @@ _Updated 2026-12-07 vault scan (+4 rows)._
 - Personal agent rollout tracking across regions.
 
 **Feedback rows:** 76 (as of 2026-12-07)
+
+_Updated 2026-12-08 vault scan (+3 rows)._
+
+**New this scan:**
+- Gemini Spark crowned "king" over Muse and ChatGPT Dots.
+- EU availability lagging; Google last to bring Spark to EU.
+- Big Tech personal agents EU comparison; Spark listed as "No".
+
+**Feedback rows:** 79 (as of 2026-12-08)

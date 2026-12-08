@@ -702,3 +702,14 @@ _Updated 2026-12-07 vault scan (+16 rows)._
 - Facebook Marketplace use case; Grok Bot/Dots comparison threads.
 
 **Feedback rows:** 550 (as of 2026-12-07)
+
+_Updated 2026-12-08 vault scan (+16 rows)._
+
+**New this scan:**
+- Muse Charm hardware: AI wearables thesis, LTE untethered, Qualcomm chip.
+- Charm ordering Christmas list; fidget games built by voice.
+- Texas notes restriction; Dubai unavailability prompting DIY builds.
+- Privacy concerns about Meta with data; Charm vs phone/watch question.
+- EU availability alongside ChatGPT Dots; Gemini Spark comparison.
+
+**Feedback rows:** 566 (as of 2026-12-08)

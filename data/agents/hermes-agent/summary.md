@@ -613,3 +613,16 @@ _Updated 2026-12-07 vault scan (+23 rows)._
 - Grok Bot + Hermes bridges; VPS+local orchestration patterns.
 
 **Feedback rows:** 412 (as of 2026-12-07)
+
+_Updated 2026-12-08 vault scan (+31 rows)._
+
+**New this scan:**
+- Hermes vs Grok Bot harness comparisons; model selection flexibility.
+- Google verification blocking; iOS mobile app anticipation.
+- UI complaints; installer praise; compression/compaction pain points.
+- Qwen4 35B benchmarks; walking cartoon horse harness test.
+- Grok Bot + Hermes bridge patterns; local AI coordination.
+- 8 GitHub repos making Grok Bot + Hermes pair work (167 likes).
+- MuJoCo robotics planner running on local M5 Hermes agent.
+
+**Feedback rows:** 443 (as of 2026-12-08)

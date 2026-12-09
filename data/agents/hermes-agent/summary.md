@@ -626,3 +626,14 @@ _Updated 2026-12-08 vault scan (+31 rows)._
 - MuJoCo robotics planner running on local M5 Hermes agent.
 
 **Feedback rows:** 443 (as of 2026-12-08)
+
+_Updated 2026-12-09 vault scan (+16 rows)._
+
+**New this scan:**
+- Hermes Agent 1.0.0 Desktop/web redesign; ~50× faster updates claim.
+- Praise for vision/design and “goat” status; mobile app anticipation.
+- Redesign skepticism with opt-out appreciated; UI designer requests.
+- Homelab Telegram→Hermes→Proxmox; fast multi-stage refactor wins.
+- Migrations from Grok Bot; multi-instance vs single shared computer.
+
+**Feedback rows:** 459 (as of 2026-12-09)

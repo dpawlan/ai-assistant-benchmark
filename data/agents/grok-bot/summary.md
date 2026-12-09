@@ -831,3 +831,14 @@ _Updated 2026-12-08 vault scan (+38 rows)._
 - Tech stack mentions alongside Claude Code and Notion.
 
 **Feedback rows:** 1801 (as of 2026-12-08)
+
+_Updated 2026-12-09 vault scan (+38 rows)._
+
+**New this scan:**
+- Usage lasting longer after reset; productivity / multi-agent orchestration praise.
+- Outages and flaky task completion; token burn / chat tax complaints.
+- In-chat shopping cart (1.9.0); tax return review finding ~$3,200.
+- Local AI delegation (Qwen) to stretch usage; agency fleet of 40 bot ideas.
+- Comparisons vs ChatGPT Dots, Muse, Hermes; business outbound use.
+
+**Feedback rows:** 1839 (as of 2026-12-09)

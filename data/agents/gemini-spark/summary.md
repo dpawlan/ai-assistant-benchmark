@@ -234,3 +234,11 @@ _Updated 2026-12-08 vault scan (+3 rows)._
 - Big Tech personal agents EU comparison; Spark listed as "No".
 
 **Feedback rows:** 79 (as of 2026-12-08)
+
+_Updated 2026-12-09 vault scan (+2 rows)._
+
+**New this scan:**
+- EU availability lag vs Muse and ChatGPT Dots.
+- Pricing/chooser roundup with Grok Bot and ChatGPT Dots.
+
+**Feedback rows:** 81 (as of 2026-12-09)

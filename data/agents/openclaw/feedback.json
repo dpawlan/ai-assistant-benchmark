@@ -4875,5 +4875,117 @@
     "source": "x",
     "collected_at": "2026-12-09",
     "notes": ""
+  },
+  {
+    "id": "2130714354513478008",
+    "agent": "openclaw",
+    "quote": "Hermes绝对是最给我省钱的agent\n\n我也用openclaw\n但是openclaw的上下文读取实在太费token了\nHermes花100元干的活\nOpenclaw得花300\n亲测",
+    "author": "Kevinbdfy",
+    "author_name": "Kevin",
+    "date": "2026-12-09",
+    "url": "https://x.com/Kevinbdfy/status/2130714354513478008",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130677720816537719",
+    "agent": "openclaw",
+    "quote": "@jkubicki This is a great point. It feels like using OpenClaw vs. ChatGPT. Sure, you can do more with OpenClaw and it’s fully customizable, but ChatGPT just works and you don’t have to babysit it constantly. \n\nI’m trialing both Harvey and Legora right now and people love them.",
+    "author": "lucasjohnolson",
+    "author_name": "Luke Olson",
+    "date": "2026-12-09",
+    "url": "https://x.com/lucasjohnolson/status/2130677720816537719",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130802710823747837",
+    "agent": "openclaw",
+    "quote": "@ammaar @NousResearch @openclaw @opencode @AmpCode @vercel Feedback for the pilot: a flat plan inside openclaw fixes what scares people off agents, the surprise API bill. Model quality comes second for most folks.",
+    "author": "xCwynW",
+    "author_name": "Cwyn",
+    "date": "2026-12-09",
+    "url": "https://x.com/xCwynW/status/2130802710823747837",
+    "kind": "feature_request",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130771584277176374",
+    "agent": "openclaw",
+    "quote": "@danbostic I noticed that in my OpenClaw settings but I've seen this with OpenAI models in my OpenClaw agent and never had to re-auth. I'd expect the agent to be able to do this, perhaps? @grok can you confirm any of this?",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-12-09",
+    "url": "https://x.com/Jvitela91/status/2130771584277176374",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130758769433010676",
+    "agent": "openclaw",
+    "quote": "@CopperLumen Sure does. I've done connected my OpenClaw, 2 Hermes VPS's and Hermes Desktop app.",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-12-09",
+    "url": "https://x.com/Jvitela91/status/2130758769433010676",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130766033384325604",
+    "agent": "openclaw",
+    "quote": "@aka_lacie Definitely! I'm having OpenClaw finish a long run on Opus 5.5 then I plan on switching it over to Neon.",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-12-09",
+    "url": "https://x.com/Jvitela91/status/2130766033384325604",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130663764416733356",
+    "agent": "openclaw",
+    "quote": "npm has published 3,634 security advisories this year. All of last year had 606.\n\nOne AI agent project called openclaw has 592 of them. Take it out and the total is still 5 times higher than last year.\n\nI'd guess people are now pointing AI at agent tools and finding bugs much faster than before.",
+    "author": "bigrkg",
+    "author_name": "Rajat | QuillAudits",
+    "date": "2026-12-09",
+    "url": "https://x.com/bigrkg/status/2130663764416733356",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
   }
 ]

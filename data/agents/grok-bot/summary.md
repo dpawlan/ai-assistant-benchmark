@@ -842,3 +842,14 @@ _Updated 2026-12-09 vault scan (+38 rows)._
 - Comparisons vs ChatGPT Dots, Muse, Hermes; business outbound use.
 
 **Feedback rows:** 1839 (as of 2026-12-09)
+
+_Updated 2026-12-10 vault scan (+27 rows)._
+
+**New this scan:**
+- Hermes + Grok Bot + Tailscale / A2A multi-agent orchestration setups.
+- Quota burn and Super Grok / Grok Build usage-pool complaints.
+- Use cases: HeyGen twin, zero-day watch, Google Drive rule, gaming stream setup.
+- Internet bill cut $80→$20; Sequoia praise for recent Grok Bot quality.
+- Comparisons vs Gemini Minis, Hermes cost, Muse personal vs productivity.
+
+**Feedback rows:** 1866 (as of 2026-12-10)

@@ -7936,5 +7936,133 @@
     "source": "x",
     "collected_at": "2026-12-09",
     "notes": ""
+  },
+  {
+    "id": "2130965792749695341",
+    "agent": "hermes-agent",
+    "quote": "Grok Bot + Hermes = the ULTIMATE setup.\n\nGrok Bot hands off tasks to Hermes on a private VPS. Hermes does the work and returns the result, reducing Grok Bot usage.\n\n01 / install Tailscale on the machine running Hermes. add the Tailscale plugin to Grok Bot and link the tailnet.",
+    "author": "botskills101",
+    "author_name": "Mr. Bot",
+    "date": "2026-12-10",
+    "url": "https://x.com/botskills101/status/2130965792749695341",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2131025981003677823",
+    "agent": "hermes-agent",
+    "quote": "grok bot + hermes + a2a = one agent team.\n\ngrok bot leads. hermes runs the team. claude code and codex do the work.\n\nthe roles:\ngrok bot → lead. plans the work, sends the command, brings results back to you\nhermes → orchestrator on your vps. connects the team over a2a\nclaude",
+    "author": "0x_harness",
+    "author_name": "Harness",
+    "date": "2026-12-10",
+    "url": "https://x.com/0x_harness/status/2131025981003677823",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130676652774686842",
+    "agent": "hermes-agent",
+    "quote": "@sattyyouneed I want to try the Hermes agent, since the Grok bot can get expensive for heavy agentic work\n\nBut I love how accessible the Grok bot is",
+    "author": "Parthu_Jethva",
+    "author_name": "Parth",
+    "date": "2026-12-09",
+    "url": "https://x.com/Parthu_Jethva/status/2130676652774686842",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130714354513478008",
+    "agent": "hermes-agent",
+    "quote": "Hermes绝对是最给我省钱的agent\n\n我也用openclaw\n但是openclaw的上下文读取实在太费token了\nHermes花100元干的活\nOpenclaw得花300\n亲测",
+    "author": "Kevinbdfy",
+    "author_name": "Kevin",
+    "date": "2026-12-09",
+    "url": "https://x.com/Kevinbdfy/status/2130714354513478008",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130758769433010676",
+    "agent": "hermes-agent",
+    "quote": "@CopperLumen Sure does. I've done connected my OpenClaw, 2 Hermes VPS's and Hermes Desktop app.",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-12-09",
+    "url": "https://x.com/Jvitela91/status/2130758769433010676",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130729827091218762",
+    "agent": "hermes-agent",
+    "quote": "As best I see it - two major unlocks are waiting for Hermes agent currently - the iOS App being in the AppStore and Google authorizing subscription usage. \n\nIf those two things can happen relatively quickly, it's likely Hermes Agent will go parabolic. I think @Teknium will be",
+    "author": "danbostic",
+    "author_name": "Dan Bostic",
+    "date": "2026-12-09",
+    "url": "https://x.com/danbostic/status/2130729827091218762",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130923346233885027",
+    "agent": "hermes-agent",
+    "quote": "hermes-agent is all you need.\n\ni've burned hundreds of billions of tokens with hermes agent\n\n- grokbot wants you wiring up cursor and doing all kinds of complicated coding setups\n- muse is always like \"just delegate whatever to claude code or codex.\n\nisn't all that complexity the",
+    "author": "rlaope",
+    "author_name": "HOPE.",
+    "date": "2026-12-10",
+    "url": "https://x.com/rlaope/status/2130923346233885027",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
+  },
+  {
+    "id": "2130665884096307496",
+    "agent": "hermes-agent",
+    "quote": "@BearHuddleston Hermes Agent 1.0.0 这个自由度对 homelab 玩家很实在：能在自己机器上跑的 Agent 才敢接家里的活，比如定时巡检 Proxmox、整理 NAS 里的文件，我的底线是 Agent 只能拿受限账号、改配置前先快照，工具调用越强，权限隔离越要先做，免费和开源只是起点，跑得稳才是关键。",
+    "author": "yinmaolyy",
+    "author_name": "yinmao｜homelab实录",
+    "date": "2026-12-09",
+    "url": "https://x.com/yinmaolyy/status/2130665884096307496",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-10",
+    "notes": ""
   }
 ]

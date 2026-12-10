@@ -502,3 +502,12 @@ _Updated 2026-12-09 vault scan (+10 rows)._
 - Still-in-use setups with GPT/Grok; LLM Wiki across Hermes/Grok Bot.
 
 **Feedback rows:** 281 (as of 2026-12-09)
+
+_Updated 2026-12-10 vault scan (+7 rows)._
+
+**New this scan:**
+- Token-cost comparison vs Hermes; ChatGPT “just works” babysit contrast.
+- Flat-plan pricing feedback; Opus long-run then Neon switch plans.
+- Connected OpenClaw + Hermes VPS/Desktop setups; npm advisory concentration note.
+
+**Feedback rows:** 288 (as of 2026-12-10)

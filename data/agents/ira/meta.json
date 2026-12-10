@@ -1,0 +1,30 @@
+{
+  "slug": "ira",
+  "name": "Ira",
+  "site": "https://ira.so/",
+  "status": "confirmed",
+  "tagline": "Your go-to for everything",
+  "kind": "general",
+  "handles": [],
+  "product_class": null,
+  "notes": "A personal assistant from Rumik for research, calls, messages, and everyday tasks.",
+  "likely_applicable": [
+    "online_task",
+    "recommendation_quality",
+    "phone_calls",
+    "chained_tasks",
+    "permissions_privacy"
+  ],
+  "public_signal": "low",
+  "icon": "/logos/ira.png",
+  "access": {
+    "pricing": "waitlist",
+    "price": "Not stated; email waitlist",
+    "regions": "Not stated",
+    "channels": [
+      "Voice",
+      "Video calls"
+    ],
+    "checked": "2026-10-08"
+  }
+}

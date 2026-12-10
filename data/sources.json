@@ -3554,6 +3554,281 @@
       ],
       "imessage_handles": [],
       "_note": "Added 2026-09-09 from a request-form submission. App Store id verified (BrainLogic AI, sellerUrl zapia.com). Generic product name: queries and match are domain/handle only (bare-name search pulled in unrelated posts on 2026-09-10)."
+    },
+    "archie": {
+      "name": "Archie",
+      "handles": [],
+      "domain": "otianai.com",
+      "x_queries": [
+        "\"otianai.com\""
+      ],
+      "reddit_queries": [
+        "\"otianai.com\""
+      ],
+      "hn_queries": [
+        "\"otianai.com\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "otianai.com"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #470. Search by verified product identifiers."
+    },
+    "ask-proxy": {
+      "name": "Ask Proxy",
+      "handles": [],
+      "domain": "askproxy.com",
+      "x_queries": [
+        "\"askproxy.com\""
+      ],
+      "reddit_queries": [
+        "\"askproxy.com\""
+      ],
+      "hn_queries": [
+        "\"askproxy.com\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "askproxy.com"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #485. Search by verified product identifiers."
+    },
+    "base": {
+      "name": "Base",
+      "handles": [],
+      "domain": "withbase.ai",
+      "x_queries": [
+        "\"withbase.ai\""
+      ],
+      "reddit_queries": [
+        "\"withbase.ai\""
+      ],
+      "hn_queries": [
+        "\"withbase.ai\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "withbase.ai"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #445. Search by verified product identifiers."
+    },
+    "bris": {
+      "name": "Bris",
+      "handles": [],
+      "domain": "usebris.com",
+      "x_queries": [
+        "\"usebris.com\""
+      ],
+      "reddit_queries": [
+        "\"usebris.com\""
+      ],
+      "hn_queries": [
+        "\"usebris.com\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "usebris.com"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #414. Search by verified product identifiers."
+    },
+    "buddy": {
+      "name": "Buddy",
+      "handles": [],
+      "domain": "thebuddyassistant.com",
+      "x_queries": [
+        "\"thebuddyassistant.com\""
+      ],
+      "reddit_queries": [
+        "\"thebuddyassistant.com\""
+      ],
+      "hn_queries": [
+        "\"thebuddyassistant.com\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "thebuddyassistant.com"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #450. Search by verified product identifiers."
+    },
+    "color": {
+      "name": "Color",
+      "handles": [],
+      "domain": "withcolor.com",
+      "x_queries": [
+        "\"withcolor.com\""
+      ],
+      "reddit_queries": [
+        "\"withcolor.com\""
+      ],
+      "hn_queries": [
+        "\"withcolor.com\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "withcolor.com"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #481. Search by verified product identifiers."
+    },
+    "denzl": {
+      "name": "Denzl",
+      "handles": [],
+      "domain": "denzl.co",
+      "x_queries": [
+        "\"denzl.co\""
+      ],
+      "reddit_queries": [
+        "\"denzl.co\""
+      ],
+      "hn_queries": [
+        "\"denzl.co\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "denzl.co"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #447. Search by verified product identifiers."
+    },
+    "ira": {
+      "name": "Ira",
+      "handles": [],
+      "domain": "ira.so",
+      "x_queries": [
+        "\"ira.so\""
+      ],
+      "reddit_queries": [
+        "\"ira.so\""
+      ],
+      "hn_queries": [
+        "\"ira.so\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "ira.so"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #489. Search by verified product identifiers."
+    },
+    "peeta": {
+      "name": "Peeta",
+      "handles": [],
+      "domain": "peeta.ai",
+      "x_queries": [
+        "\"peeta.ai\""
+      ],
+      "reddit_queries": [
+        "\"peeta.ai\""
+      ],
+      "hn_queries": [
+        "\"peeta.ai\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "peeta.ai"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #477. Search by verified product identifiers."
+    },
+    "pong": {
+      "name": "Pong",
+      "handles": [],
+      "domain": "trypong.app",
+      "x_queries": [
+        "\"trypong.app\""
+      ],
+      "reddit_queries": [
+        "\"trypong.app\""
+      ],
+      "hn_queries": [
+        "\"trypong.app\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "trypong.app"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #474. Search by verified product identifiers."
+    },
+    "saint": {
+      "name": "Saint",
+      "handles": [],
+      "domain": "saint.work",
+      "x_queries": [
+        "\"saint.work\""
+      ],
+      "reddit_queries": [
+        "\"saint.work\""
+      ],
+      "hn_queries": [
+        "\"saint.work\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "saint.work"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #488. Search by verified product identifiers."
+    },
+    "zettlab-memo": {
+      "name": "Zettlab Memo",
+      "handles": [],
+      "domain": "zettlab.com",
+      "x_queries": [
+        "\"zettlab.com\""
+      ],
+      "reddit_queries": [
+        "\"zettlab.com\""
+      ],
+      "hn_queries": [
+        "\"zettlab.com\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "zettlab.com"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #471. Search by verified product identifiers."
+    },
+    "kiwi": {
+      "name": "Kiwi",
+      "handles": [],
+      "domain": "heykiwi.co",
+      "x_queries": [
+        "\"heykiwi.co\""
+      ],
+      "reddit_queries": [
+        "\"heykiwi.co\""
+      ],
+      "hn_queries": [
+        "\"heykiwi.co\""
+      ],
+      "appstore_ids": [
+        6819393687
+      ],
+      "ph_slug": null,
+      "match": [
+        "heykiwi.co"
+      ],
+      "imessage_handles": [],
+      "_note": "Benchmark test request #499. Website and iOS App Store listing verified."
     }
   },
   "_redact_terms": [

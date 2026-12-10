@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { type Recap } from '@/lib/wrapped-schema';
 
 import { agentLogo } from '@/lib/wrapped-agent-logo';
@@ -22,10 +23,10 @@ export default function WrappedApp({publicId}:{publicId?:string}){
  const prompt=draft?`Create my Agents Wrapped 2026 from the conversations you can actually access. Review these instructions: ${draft.submissionUrl}\nShow me the summary before sending it. Exclude sensitive details. If you cannot access the link, return a JSON recap matching the template I provide.`:'';
  const local=origin.includes('127.0.0.1')||origin.includes('localhost');
  return <div className="aw">
- <div className="aw-top"><Link href="/wrapped" onClick={()=>{setId('');setDraft(null);}}>↖ AGENTS WRAPPED</Link><span>2026 <b>✳</b> BY ASSISTANT BENCHMARK</span></div>
+
  {error&&<p role="alert" className="aw-alert">{error}</p>}{notice&&<p role="status" className="aw-notice">{notice}<button onClick={()=>setNotice('')} aria-label="Dismiss notice">×</button></p>}
  {!id?<>
- <div className="aw-landing"><div><p className="aw-kicker">AGENTS WRAPPED 2026</p><h1>Your year<br/>with your agent.</h1><p className="aw-intro">The stats, habits, and conversations that defined it.</p><div className="aw-actions"><button className="aw-primary" disabled={busy} onClick={()=>create()}>Make my Wrapped</button><button className="aw-secondary" disabled={busy} onClick={()=>create(true)}>See an example</button></div><p className="aw-fine">Copy a prompt. Paste your agent’s JSON. Get your recap.</p></div><div className="aw-teaser"><p className="aw-kicker">EXAMPLE · MUSE</p><p className="aw-teaser-title">1,248</p><p>messages. One very patient agent.</p><div className="aw-teaser-foot">186 tasks · 5 categories · 38 thank-yous</div></div></div>
+ <div className="aw-landing"><div><h1>Your year<br/>with your agent.</h1><p className="aw-intro">The stats, habits, and conversations that defined it.</p><div className="aw-actions"><button className="aw-primary" disabled={busy} onClick={()=>create()}>Make my Wrapped</button></div></div><div className="aw-example-stack" aria-label="Illustrative recap cards"><div className="aw-teaser"><div className="aw-example-agent"><Image src="/logos/muse.png" alt="Muse logo" width={56} height={56} unoptimized/><span>Muse</span></div><h2>Your year.<br/>With your agent.</h2></div><div className="aw-example-quote"><span className="aw-kicker">PATIENCE LEFT THE CHAT</span><blockquote>“I said no bullet points. Twice.”</blockquote></div><div className="aw-example-stat"><span className="aw-kicker">TOTAL MESSAGES</span><strong>3,120</strong></div></div></div>
  </>:
  !draft?<p className="aw-loading">{error?'':'Opening your recap…'}</p>:<>
  {!publicId&&<div className="aw-toolbar"><span><i/> {draft.sample?'DEMO · SAMPLE DATA':draft.published?'SHARED · DRAFT CHANGES STAY PRIVATE':'PRIVATE DRAFT'}</span><div>{draft.recap&&<><button disabled={busy} className="aw-primary" onClick={()=>void run(async()=>{await api({action:'publish',id});await refresh();setNotice('Your recap now has a share link.');})}>{draft.published?'Update shared page':'Create share link'} ↗</button></>}</div></div>}
@@ -33,7 +34,7 @@ export default function WrappedApp({publicId}:{publicId?:string}){
  {draft.recap&&<StatsRecap key={JSON.stringify(draft.recap)} recap={draft.recap} sample={draft.sample}/>}
  {draft.recap&&<div className="aw-share"><div><p className="aw-kicker">THAT’S YOUR YEAR.</p><h2>Your year, ready to share.</h2></div><div className="aw-share-actions"><button className="aw-primary" onClick={()=>downloadCard(draft.recap!,draft.sample)}>Download card ↓</button>{(publicId||draft.published)&&<><button onClick={()=>void copy(shareUrl)}>Copy share link</button><a className="aw-secondary" target="_blank" rel="noreferrer" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(`My Agents Wrapped 2026: ${draft.recap.archetype}.`)}&url=${encodeURIComponent(shareUrl)}`}>Share on X ↗</a><a href={shareUrl} target="_blank" rel="noreferrer">View shared page</a>{local&&<p className="aw-fine">This link works on your computer only until a preview is hosted.</p>}{!publicId&&<button onClick={()=>void run(async()=>{await api({action:'unpublish',id});await refresh();setNotice('Shared page removed. Your private draft is saved.');})}>Make private again</button>}</>}{publicId&&<Link href="/wrapped">Make your own Wrapped ↗</Link>}</div></div>}
  </>}
- <div className="aw-bottom">AGENTS WRAPPED 2026 <span>By Assistant Benchmark · Your agent’s perspective, not a benchmark score.</span></div>
+
  </div>;
 }
 async function downloadCard(r:Recap,sample:boolean){

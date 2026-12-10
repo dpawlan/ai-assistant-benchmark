@@ -1,21 +1,19 @@
-# Agents Wrapped local MVP
+# Agents Wrapped
 
-Branch: codex/agents-wrapped-mvp. No production changes or deployment.
+Six cards maximum: identity/message totals/active days, task mix, obsession, catchphrase, sharpest quote, and overall behavior with nicest quote. Unsupported cards and counts are omitted. JSON import accepts surrounding prose and code fences. Recaps are immutable.
 
-Run `npm install`, then `npm run dev -- --port 3034 --hostname 127.0.0.1` and open `/wrapped`.
+## Storage and access
 
-## Test
+Hosted deployments use the existing Upstash Redis connection (UPSTASH_REDIS_REST_URL/TOKEN or KV_REST_API_URL/TOKEN) in the isolated `wrapped:v1:` namespace. Hosted writes fail closed when storage is unconfigured. Local development without Redis uses ignored `.wrapped-data` files.
 
-- Explore a demo creates a clearly labeled fictional recap.
-- Make my Wrapped creates a private draft and one-use, seven-day submission link.
-- Send the instructions to an agent with history access and HTTP tools, or paste/upload its JSON using the import form.
-- Review/edit the draft, create a shared snapshot, download a 1200×630 card, or revoke sharing.
-- Run `node --experimental-strip-types scripts/test-wrapped.mjs` while the local server runs. Set WRAPPED_TEST_URL to another localhost port if needed.
+Private owner access uses an HttpOnly, SameSite Strict cookie. Agent tokens expire after seven days, are indexed by hash, and permit one submission. Atomic revision checks prevent competing imports overwriting a recap. New drafts are limited to 20 per IP per hour on hosted storage. Recaps are stored until removed administratively; publishing creates a snapshot, and unpublishing immediately removes public access. Losing the owner cookie loses owner access. Public snapshots include evidence; prompts instruct agents to exclude sensitive details. Never import production user data for tests.
 
-The agent cannot publish or read the owner's draft through its write token. Owner access uses an HttpOnly browser cookie. Published copies are snapshots; edits do not change them until Update shared page is clicked. Losing the cookie loses owner access. Do not use this prototype for sensitive data.
+No site navigation link is added for the initial production test; open `/wrapped` directly. X sharing shares the URL; attach the downloaded image manually. This is agent-supplied analysis, not independently verified counts.
 
-## Local limitations and next steps
+## Checks
 
-Data is stored in ignored `.wrapped-data/` files, not a hosted database. A remote agent cannot reach localhost; use JSON import for now. Hosted testing requires durable storage and a reachable preview or explicitly approved tunnel. No public hosting is configured.
+- `node --experimental-strip-types scripts/test-wrapped-import.mjs`
+- `node --experimental-strip-types scripts/test-wrapped.mjs` with localhost running.
+- `npm run build -- --webpack`
 
-Before public release: durable database, rate limits and abuse protection, transactional single-use tokens, recovery/deletion controls, retention policy, and generated social-preview metadata. The X sharing button shares the page URL; attach the downloaded image manually. No agent capability or history coverage is assumed. Counts, estimates, and memory-only themes are labeled separately.
+Before promoting the staged build, verify hosted create/import/private access, duplicate submission, publish/unpublish and rendering using synthetic data only.

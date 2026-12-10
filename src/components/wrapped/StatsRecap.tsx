@@ -1,20 +1,22 @@
 import Image from 'next/image';
 import { type Recap } from '@/lib/wrapped-schema';
 import { agentLogo } from '@/lib/wrapped-agent-logo';
-import { metricLabels, type WrappedMoment } from '@/lib/wrapped-stats';
-const momentLabels:Record<WrappedMoment['kind'],string>={obsession:'BIGGEST OBSESSION',sideQuest:'SIDE QUEST',sharpest:'PATIENCE LEFT THE CHAT',nicest:'DIPLOMATIC RELATIONS RESTORED',range:'YOUR RANGE',contradiction:'EXPLAIN THIS ONE',repeated:'ON REPEAT'};
-const short=(text:string,max=100)=>text.length>max?text.slice(0,max).replace(/\s+\S*$/,'')+'…':text;
+import { type WrappedMoment } from '@/lib/wrapped-stats';
+function Frequency({moment}:{moment:WrappedMoment}){const f=moment.frequency;return f?<span className="aw-frequency">{f.basis==='estimated'?'~':''}{f.count.toLocaleString()} {f.unit}</span>:null;}
 export default function StatsRecap({recap:r,sample}:{recap:Recap;sample:boolean}){
- const metrics=r.metrics??[];const tasks=[...(r.taskBreakdown??[])].sort((a,b)=>b.count-a.count);const total=tasks.reduce((n,t)=>n+t.count,0);const logo=agentLogo(r.agent);const moments=r.moments??[];
- return <div className="aw-recap aw-visual-recap">
- <section className="aw-visual-cover"><div className="aw-visual-meta"><span>AGENTS WRAPPED</span><span>2026</span></div><div className="aw-person">{logo?<Image src={logo} alt={`${r.agent} logo`} width={64} height={64} unoptimized/>:<span className="aw-agent-initial">{r.agent.slice(0,1)}</span>}<span>{r.name} × {r.agent}</span></div><h1>{r.archetype}</h1><span className="aw-visual-tag">{sample?'FICTIONAL DEMO':short(r.headline,100)}</span></section>
+ const metrics=r.metrics??[];const sent=metrics.find(m=>m.key==='messagesSent');const replies=metrics.find(m=>m.key==='agentReplies');const days=metrics.find(m=>m.key==='activeDays');
+ const count=sent&&replies?sent.value+replies.value:sent?.value??replies?.value;const estimated=sent?.basis==='estimated'||replies?.basis==='estimated';
+ const tasks=[...(r.taskBreakdown??[])].sort((a,b)=>b.count-a.count);const total=tasks.reduce((n,t)=>n+t.count,0);
+ const moment=(kind:WrappedMoment['kind'])=>r.moments?.find(m=>m.kind===kind);
+ const obsession=moment('obsession'),repeated=moment('repeated'),angry=moment('sharpest'),nice=moment('nicest');
+ const behavior=metrics.filter(m=>['thanks','apologies','complaints'].includes(m.key));const logo=agentLogo(r.agent);
+ return <div className="aw-recap aw-visual-recap aw-six-recap">
+ <section className="aw-visual-cover"><div className="aw-visual-meta"><span>YOUR YEAR WITH YOUR AGENT</span><span>{sample?'2026 · DEMO':'2026'}</span></div><div className="aw-person">{logo?<Image src={logo} alt={`${r.agent} logo`} width={64} height={64} unoptimized/>:<span className="aw-agent-initial">{r.agent.slice(0,1)}</span>}<h1>{r.name} × {r.agent}</h1></div><div className="aw-opening-stats">{count!==undefined&&<div><strong>{estimated?'~':''}{count.toLocaleString()}</strong><span>{sent&&replies?'Total messages':sent?'Messages you sent':'Agent messages'}</span></div>}{days&&<div><strong>{days.basis==='estimated'?'~':''}{days.value.toLocaleString()}</strong><span>Days active</span></div>}</div></section>
  <div className="aw-visual-grid">
- {metrics.map((m,i)=><section className={`aw-vcard aw-vcolor-${i%4}`} key={m.key}><span className="aw-kicker">{metricLabels[m.key]}</span><strong className="aw-vnumber">{m.basis==='estimated'?'~':''}{m.value.toLocaleString(undefined,{maximumFractionDigits:1})}</strong><span className="aw-vcaption">{m.key==='messagesSent'?'You had a lot to say.':m.key==='agentReplies'?'Always something to add.':m.key==='thanks'?'Manners matter.':m.key==='apologies'?'You apologized to software.':m.key==='longestThreadMessages'?'“One quick question.”':m.key==='waitingMinutes'?'On hold with the future.':m.key==='activeMinutes'?'Estimated conversation time':short(m.context,65)}</span>{m.basis==='estimated'&&<span className="aw-vbadge">ESTIMATE</span>}</section>)}
- {tasks.length>0?<section className="aw-vcard aw-vwide aw-vtasks"><span className="aw-kicker">WHAT YOU ACTUALLY USED AI FOR</span><h2>{tasks[0].name}</h2><span className="aw-vcaption">{tasks[0].count} tasks · {Math.round(tasks[0].count/total*100)}%{r.taskBasis==='estimated'?' · estimated':''}</span><div className="aw-vbars">{tasks.map((t,i)=><div key={i}><span>{t.name}</span><strong>{t.count}</strong><div><i style={{width:`${t.count/total*100}%`}}/></div></div>)}</div></section>:<section className="aw-vcard aw-vwide aw-vthemes"><span className="aw-kicker">YOUR RECURRING THEMES</span><h2>A lot on your mind.</h2><div>{r.topics.map((t,i)=><span key={i}>{t.name}</span>)}</div><span className="aw-vbadge">{r.basis==='memory'?'FROM MEMORY':'FROM AVAILABLE HISTORY'}</span></section>}
- {moments.map((m,i)=><section className={`aw-vcard aw-vmoment aw-vcolor-${(i+1)%4}`} key={m.kind}><span className="aw-kicker">{momentLabels[m.kind]}</span>{m.quotes.length?<blockquote>“{short(m.quotes[0],180)}”</blockquote>:<h2>{short(m.headline,120)}</h2>}{m.quotes.length>1&&<blockquote>“{short(m.quotes[1],120)}”</blockquote>}</section>)}
- {r.signature&&!moments.some(m=>m.kind==='repeated')&&<section className="aw-vcard aw-vcolor-2"><span className="aw-kicker">ON REPEAT</span><blockquote>“{short(r.signature,160)}”</blockquote></section>}
- {r.rabbitHole&&!moments.some(m=>m.kind==='sideQuest')&&<section className="aw-vcard aw-vcolor-3"><span className="aw-kicker">THE SIDE QUEST</span><h2>{short(r.rabbitHole,110)}</h2></section>}
- {r.wins.length>0&&<section className="aw-vcard aw-vwide aw-vwins"><span className="aw-kicker">CREDIT WHERE IT’S DUE</span><h2>You got things done.</h2><ul>{r.wins.map((w,i)=><li key={i}><span>↗</span>{short(w,100)}</li>)}</ul></section>}
- </div><span className="aw-visual-scope">{sample?'SAMPLE DATA · ':''}{short(r.coverage,200)} · Agent-supplied</span>
- </div>;
+ {tasks.length>0&&<section className="aw-vcard aw-vtasks"><span className="aw-kicker">YOUR UNOFFICIAL EMPLOYEE</span><div className="aw-vbars">{tasks.slice(0,3).map(t=><div key={t.name}><span>{t.name}</span><strong>{r.taskBasis==='estimated'?'~':''}{Math.round(t.count/total*100)}%</strong><div><i style={{width:`${t.count/total*100}%`}}/></div></div>)}</div></section>}
+ {obsession&&<section className="aw-vcard aw-moment-obsession"><span className="aw-kicker">YOUR BIGGEST OBSESSION</span><h2>{obsession.headline}</h2><Frequency moment={obsession}/></section>}
+ {repeated?.quotes[0]&&<section className="aw-vcard aw-moment-repeated"><span className="aw-kicker">YOUR CATCHPHRASE</span><blockquote>“{repeated.quotes[0]}”</blockquote><Frequency moment={repeated}/></section>}
+ {angry?.quotes[0]&&<section className="aw-vcard aw-moment-sharpest"><span className="aw-kicker">PATIENCE LEFT THE CHAT</span><blockquote>“{angry.quotes[0]}”</blockquote></section>}
+ {(behavior.length>0||nice?.quotes[0])&&<section className="aw-vcard aw-vwide aw-behavior"><span className="aw-kicker">HOW YOU TREATED YOUR AGENT</span>{behavior.length>0&&<div className="aw-behavior-stats">{behavior.map(m=><div key={m.key}><strong>{m.basis==='estimated'?'~':''}{m.value.toLocaleString()}</strong><span>{m.key==='thanks'?'Thank-yous':m.key==='apologies'?'Apologies':'Complaints'}</span></div>)}</div>}{nice?.quotes[0]&&<blockquote>“{nice.quotes[0]}”</blockquote>}</section>}
+ </div></div>;
 }

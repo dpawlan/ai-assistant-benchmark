@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { authorized, byToken, create, read, save } from '@/lib/wrapped-store';
+import { allowCreate, authorized, byToken, create, read, save } from '@/lib/wrapped-store';
 import { demo, validateRecap } from '@/lib/wrapped-schema';
 export const runtime = 'nodejs';
 const headers = { 'Cache-Control':'private, no-store', 'Referrer-Policy':'no-referrer' };
@@ -23,6 +23,7 @@ export async function POST(req:NextRequest){
  }
  if(req.headers.get('origin') && req.headers.get('origin')!==requestOrigin(req))return json({error:'Invalid origin.'},403);
  if(body.action==='create'){
+ if(!await allowCreate(req.headers.get('x-vercel-forwarded-for')||req.headers.get('x-forwarded-for')?.split(',')[0]||'local'))return json({error:'Too many new recaps. Try again in an hour.'},429);
  const {d,key}=await create(body.sample===true);if(d.sample){d.recap=demo;await save(d);}
  const res=json({id:d.id});res.cookies.set('wrapped_'+d.id,key,{httpOnly:true,sameSite:'strict',secure:req.nextUrl.protocol==='https:',path:'/',maxAge:7*86400});return res;
  }

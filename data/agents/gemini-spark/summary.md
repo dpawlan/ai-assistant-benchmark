@@ -242,3 +242,10 @@ _Updated 2026-12-09 vault scan (+2 rows)._
 - Pricing/chooser roundup with Grok Bot and ChatGPT Dots.
 
 **Feedback rows:** 81 (as of 2026-12-09)
+
+_Updated 2026-12-11 vault scan (+1 row)._
+
+**New this scan:**
+- Roundup with ChatGPT Dots / Grok Bot on granting email/photos/Drive access.
+
+**Feedback rows:** 82 (as of 2026-12-11)

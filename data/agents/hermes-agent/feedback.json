@@ -8064,5 +8064,261 @@
     "source": "x",
     "collected_at": "2026-12-10",
     "notes": ""
+  },
+  {
+    "id": "2131313281599967278",
+    "agent": "hermes-agent",
+    "quote": "Я сейчас полностью вернулся на grok bot. Пытался в Hermes codex и Gemini использовать, но как-то оно не так все, нет такого эффекта как в grok bot. Они сидят, ленивые какие-то, пока не пнешь, не двигаются. В grok bot они инициативные. \nЯ тоже раньше целую обвязку использовал, промпты, скиллы, субагенты, feedback loops.\nСейчас все выкинул это и полностью ушел на grok bot.",
+    "author": "RobertRasko",
+    "author_name": "Robert Raskolnikov",
+    "date": "2026-12-11",
+    "url": "https://x.com/RobertRasko/status/2131313281599967278",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131384764544532659",
+    "agent": "hermes-agent",
+    "quote": "hermes-agent on your mobile home screen\n\ntap the widget and the tui opens\n\nit's your own machine, just in your pocket\n\nbuilt on @nousresearch hermes agent",
+    "author": "rlaope",
+    "author_name": "HOPE.",
+    "date": "2026-12-11",
+    "url": "https://x.com/rlaope/status/2131384764544532659",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131044017005547999",
+    "agent": "hermes-agent",
+    "quote": "Can two AI agents work while you walk away? Hermes Agent 1.0 adds group chats. I put a planner and a reviewer in one room, sent a job, quit the app. Both replies were waiting. Catch: it never tagged me for the final call. NousResearch/hermes-agent #AIagents",
+    "author": "DukeonAI",
+    "author_name": "DUKE MORGAN",
+    "date": "2026-12-10",
+    "url": "https://x.com/DukeonAI/status/2131044017005547999",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131150807076638825",
+    "agent": "hermes-agent",
+    "quote": "I use Hermes extensively, probably 2 to 5 million tokens a day, and I've been using the neom API to run Hermes sometimes, and it's actually quite good but that comes at a significant cost.  My Hermes is very personal, and I need something pretty close to ZDR as a back end. While the Google Ultra Plan now allows you to use neon as a provider to your Hermes agent, they explicitly say that they can read your prompts, the outputs, etc. So I just don't feel comfortable using the Google Ultra Plan for anything that I would use my personal Hermes agent for. Especially since it's a mix of personal and professional for me. My setup is a multi-topic Telegram group in a custom telegram fork split by projects that then drives all coding into omp sessions within Herdr on my Spark where the hermes agent resides. All devices are on my tailnet. I am starting to push my hermes agent to start up agy spaces with neon in herdr for tougher jobs but most still run on omp->opus/mythos.  I find omp to be the superior coding harness for my needs.",
+    "author": "leov",
+    "author_name": "leovoloshin",
+    "date": "2026-12-10",
+    "url": "https://x.com/leov/status/2131150807076638825",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131145470626209925",
+    "agent": "hermes-agent",
+    "quote": "Advanced mathematical research with Hermes Agent is as easy as installing a plugin\n\n10 Open Math Problems solved with our CTO @theemozilla's new prover plugin for Hermes Agent.\n\nCheck it out below or check out the Proof Finder plugin here:",
+    "author": "Teknium",
+    "author_name": "Teknium 🪽",
+    "date": "2026-12-10",
+    "url": "https://x.com/Teknium/status/2131145470626209925",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131309091851231528",
+    "agent": "hermes-agent",
+    "quote": "Spent some time setting up my Grok Bot tonight and I’m super impressed. It really “just works.”\n\nAlso spent some time fiddling with Hermes Agent 1.0.0 in the hopes I can get similar functionality without the cloud dependence. I can tell already it’s going to take more setup time, but I’m willing to do it if I can get a good result.\n\nHas anyone here gotten their Hermes Agent working at that level of polish (ideally powered with a locally running LLM)?",
+    "author": "imost",
+    "author_name": "Iman Mostafavi",
+    "date": "2026-12-11",
+    "url": "https://x.com/imost/status/2131309091851231528",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131235670915948849",
+    "agent": "hermes-agent",
+    "quote": "Hermes agent took my personal gmail from 300k+ emails to 1 open @openai support email because they miss-categorzied usage to the tune of thousands of dollars (I’ve been waiting 5 days for a response). I tried to use Dots for this but it didn’t work. It was the most painful 72 hour+ experience. One prompt with @NousResearch Hermes Agent created new labels and then archived hundreds of thousands of emails. The obvious answer is the customer-centric one that built a user oriented experience. The other is the one that left me on read for 5 days.",
+    "author": "erick_lindberg_",
+    "author_name": "Erick Lindberg",
+    "date": "2026-12-11",
+    "url": "https://x.com/erick_lindberg_/status/2131235670915948849",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131383296848191720",
+    "agent": "hermes-agent",
+    "quote": "HERMES AGENT IS THE SECOMD MOST-USED AI APP ON OPENROUTER THIS MONTH, ~1% BEHIND CLAUDE CODE AND IT'S OPEN-SOURCE. 🔥\n\nthe global app ranking, this month:\n\n▸ Claude Code: 56.4T tokens\n▸ Hermes Agent: 55.8T\n▸ Kilo Code: 33.1T\n▸ pi: 28.3T\n▸ Codex: 13.6T\n\na self-hosted agent neck-and-neck with Anthropic's own tool, and the #1  in personal agents and in productivity  by a mile. \nOpenRouter traffic only, not direct API keys or subscriptions.\n\nrun Hermes  yourself: get first month for $5 instead of $20 with my link in the comments👇",
+    "author": "Yan_xbt",
+    "author_name": "YanXbt",
+    "date": "2026-12-11",
+    "url": "https://x.com/Yan_xbt/status/2131383296848191720",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131268213950513382",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agentから接続してGemini 4 carbon Maxでぶん回してるけどまだ使えてる\n上限低いらしいけど案外持つからAntigravityのクオートなくなってきてる人は使ってみるといいかも！\n\nあとHermes AgentにサブスクClaudeも入れられるからどっちでも作業できてよき",
+    "author": "kasousekai2",
+    "author_name": "せっか",
+    "date": "2026-12-11",
+    "url": "https://x.com/kasousekai2/status/2131268213950513382",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131037017697866023",
+    "agent": "hermes-agent",
+    "quote": "Estas integraciones son una podonga. Me quedo con mi Hermes Agent self hosted.",
+    "author": "emanuelmatiaspe",
+    "author_name": "emanuelmatias",
+    "date": "2026-12-10",
+    "url": "https://x.com/emanuelmatiaspe/status/2131037017697866023",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131034249327251866",
+    "agent": "hermes-agent",
+    "quote": "Je suis en train de tester Hermes Agent de @NousResearch, avec Qwen4 35b a3b.\nJe test avec le 6k_xl de @UnslothAI et après avec le 8k_xl.\n\nC'est vraiment bien, impressionnant.\n\nSurtout qu'en ce moment j'ai les tokens de @grok qui partent très vite, trop vite.",
+    "author": "alexander_templ",
+    "author_name": "Alexander 🇫🇷✝️",
+    "date": "2026-12-10",
+    "url": "https://x.com/alexander_templ/status/2131034249327251866",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131032654183342515",
+    "agent": "hermes-agent",
+    "quote": "@luksamuk eu ja boicoto. só uso IA chinesa. Deepseek tá muito baratinho no hermes agent eu consigo fazer tudo o que eu preciso e pago 60 reais de tokens e dura uns bons meses. Tem gente pagando 600 por mês de claude pra fazer petição inicial e organizar documentos por data kkk",
+    "author": "Alucard2k26",
+    "author_name": "Alucard Belmont",
+    "date": "2026-12-10",
+    "url": "https://x.com/Alucard2k26/status/2131032654183342515",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131026824293749161",
+    "agent": "hermes-agent",
+    "quote": "@LuciferCrypt its funny.. im experiencing the opposite right now.. I think i have just built my hermes agent in such a way that it has become so human like in its repsonses and now that I've switched to neon it seems to be slightly less human but that being said im only a few hours in",
+    "author": "tMAIS0N",
+    "author_name": "𝐌𝐀𝐈𝐒𝐎𝐍💀🤙",
+    "date": "2026-12-10",
+    "url": "https://x.com/tMAIS0N/status/2131026824293749161",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131231258654949571",
+    "agent": "hermes-agent",
+    "quote": "On a plane getting unreal wifi on Starlink and excited to be productive. Slacked my Hermes agent but he didn't answer. He lives on the same mini as my OpenClaw, but on a different mac account. OpenClaw was responding, but I needed a specific skill I had built for Hermes. My",
+    "author": "sarah_s_higgins",
+    "author_name": "Sarah Skalaski Higgins",
+    "date": "2026-12-11",
+    "url": "https://x.com/sarah_s_higgins/status/2131231258654949571",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131068196061114710",
+    "agent": "hermes-agent",
+    "quote": "As a builder I like this: Google AI Ultra now runs Gemini 4 (incl. Neon) in Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi. Separate monthly quota, pilot to Jan 9.\nhttps://t.co/w35HwrJNK9\n#Gemini4 #GoogleAIUltra #CodingAgents #AICoding #OpenCode #OpenClaw #DevTools #AI",
+    "author": "xineiter",
+    "author_name": "Marcin",
+    "date": "2026-12-10",
+    "url": "https://x.com/xineiter/status/2131068196061114710",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131170215505645763",
+    "agent": "hermes-agent",
+    "quote": "@botskills101 OpenClaw with grok LLM works as you describe, as well. Also note OpenClaw threatened to lock me out if I attempted to install Hermes.",
+    "author": "GunsofLiberty75",
+    "author_name": "GunsOfLiberty",
+    "date": "2026-12-10",
+    "url": "https://x.com/GunsofLiberty75/status/2131170215505645763",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
   }
 ]

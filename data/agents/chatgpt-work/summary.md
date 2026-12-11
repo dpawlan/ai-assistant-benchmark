@@ -299,3 +299,13 @@ _Updated 2026-12-10 vault scan (+14 rows)._
 - Comparisons vs Grok Bot; Muse preferred over Dots by some.
 
 **Feedback rows:** 181 (as of 2026-12-10)
+
+_Updated 2026-12-11 vault scan (+9 rows)._
+
+**New this scan:**
+- Dots on Plus with 12 job ideas; Dot email addresses; phone-call testing.
+- Holdings monitor with Grok Bot; Muse voice keeps context better than Dots.
+- Outage on ChatGPT Work/Dots; shared Work+Codex usage-limit complaint.
+- Jarvis praise; cancelled Dots for free Muse stack.
+
+**Feedback rows:** 190 (as of 2026-12-11)

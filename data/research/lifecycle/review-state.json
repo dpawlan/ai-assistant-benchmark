@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-13",
   "scope": {
-    "current_map": 317,
-    "historical_additions": 7,
-    "total": 324
+    "current_map": 324,
+    "historical_additions": 9,
+    "total": 333
   },
   "complete": false,
   "rules": [
@@ -26,19 +26,22 @@
     "TypeScript and whitespace checks passed.",
     "Current logos were matched against the supplied map artwork.",
     "Browser verified six month boundaries, Ollie closure, current and historical tile counts, all 299 logo files loading, and mobile width.",
-    "V3 browser check confirmed 318 current products, 325 including historical entries, 25 additions, and all 14 section images. Current logos decoded and existing timeline dates matched the prior audit."
+    "V3 browser check confirmed 318 current products, 325 including historical entries, 25 additions, and all 14 section images. Current logos decoded and existing timeline dates matched the prior audit.",
+    "December 3 check confirmed 325 current products across 14 categories, eight new original brand assets, and Thine’s first appearance in March 2026.",
+    "December 10 browser check confirmed 324 current products, 14 artwork panels, Skydive’s August appearance, Ollie’s November removal, playback, and mobile layout.",
+    "December 10 source recheck moved Buoy and Ollie to April 2026 using dated product posts. The launch and shutdown review remains open for the broader inventory.",
+    "December 13 Big lab & big tech recheck confirmed all nine other first-appearance months, verified Siri AI’s App Store artwork and moved its first appearance to the June 2026 developer preview."
   ],
-  "publication": "V3 release prepared on codex/market-map-v3.",
+  "publication": "December 11 preview places all products in the map’s 14 categories and archives Vellum’s hosted assistant alongside Skydive and other former directory entries.",
   "source_collection": {
     "urls_fetched": 636,
     "readable": 583,
     "note": "Collection is not manual verification; unresolved products remain open."
   },
-  "sourced_event_or_bound_records": 436,
-  "products_with_at_least_one_event_or_bound": 322,
+  "sourced_event_or_bound_records": 458,
+  "products_with_at_least_one_event_or_bound": 332,
   "products_without_dated_event_or_bound": [
-    "sunny",
-    "picnic"
+    "sunny"
   ],
   "full_individual_lifecycle_reviews_complete": 0,
   "date_coverage_caveat": "Placement uses the earliest supported month found, including limited availability, rather than a uniform public launch milestone. Source audits retain evidence quality and event type. The original launch and complete lifecycle remain open for some products.",
@@ -49,21 +52,21 @@
     "note": "Checked saved claims and searched earlier leads across the inventory. Some sources are unavailable and some earliest or closure dates remain open."
   },
   "timeline": {
-    "products_with_dated_placement": 320,
+    "products_with_dated_placement": 330,
     "products_without_dated_placement": [
       "ka",
       "sunny",
-      "wiive",
-      "picnic"
+      "wiive"
     ],
-    "first_placements_changed": 37,
-    "full_shutdowns_marked": 5
+    "first_placements_changed": 40,
+    "full_shutdowns_marked": 6
   },
   "logo_recheck": {
     "original_map_crops_compared": 293,
     "official_icons_explicitly_rechecked": [
       "instinct",
-      "grokbot"
+      "grokbot",
+      "siri"
     ],
     "historical_original_assets": 6,
     "missing_official_asset": [

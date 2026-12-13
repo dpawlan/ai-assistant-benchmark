@@ -16,7 +16,7 @@
 
 .controls {
   display: grid;
-  grid-template-columns: minmax(240px, 320px) minmax(0, 1fr);
+  grid-template-columns: minmax(240px, 320px) minmax(0, 1fr) auto;
   align-items: center;
   gap: 24px;
   padding: 14px 18px;
@@ -75,7 +75,7 @@
   margin: 16px 0;
 }
 
-.toolbar input[type='search'], .toolbar select {
+.toolbar input[type='search'], .toolbar select, .timeRange {
   min-width: 0;
   max-width: 100%;
   min-height: 36px;
@@ -124,7 +124,7 @@
   background: #faf8f2;
 }
 
-.group:first-child, .wide {
+.wide {
   grid-column: 1 / -1;
 }
 
@@ -213,6 +213,7 @@
 @media (max-width: 620px) {
   .page { padding: 25px 15px 45px; }
   .controls { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .timeRange { justify-self: start; }
   .toolbar { gap: 9px; }
   .toolbar input[type='search'], .toolbar select { width: calc(50% - 5px); }
   .map { grid-template-columns: 1fr; }

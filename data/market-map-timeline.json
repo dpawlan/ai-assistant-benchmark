@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-13",
   "products": [
     {
       "id": "dots",
@@ -73,12 +73,12 @@
     },
     {
       "id": "siri",
-      "name": "Siri",
+      "name": "Siri AI",
       "category": "Big lab & big tech",
-      "website": "https://www.apple.com/siri/",
+      "website": "https://www.apple.com/apple-intelligence/",
       "logo": "/logos/map/siri.webp",
       "mapped": true,
-      "first": "2010-02",
+      "first": "2026-06",
       "closed": null
     },
     {
@@ -317,9 +317,9 @@
       "category": "Consumer personal assistants",
       "website": "https://www.vellum.ai/",
       "logo": "/logos/map/vellum.webp",
-      "mapped": true,
+      "mapped": false,
       "first": "2026-04",
-      "closed": null
+      "closed": "2026-11"
     },
     {
       "id": "joshu",
@@ -642,6 +642,46 @@
       "closed": null
     },
     {
+      "id": "del",
+      "name": "Del",
+      "category": "Consumer personal assistants",
+      "website": "https://www.withdel.com/",
+      "logo": "/logos/timeline/del.png",
+      "mapped": false,
+      "first": "2025-09",
+      "closed": "2026-11"
+    },
+    {
+      "id": "buoy",
+      "name": "Buoy",
+      "category": "Consumer personal assistants",
+      "website": "https://buoy.chat/",
+      "logo": "/logos/timeline/buoy.png",
+      "mapped": false,
+      "first": "2026-04",
+      "closed": "2026-11"
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "category": "Consumer personal assistants",
+      "website": "https://iris-agent.co/",
+      "logo": "/logos/timeline/iris.png",
+      "mapped": false,
+      "first": "2026-09",
+      "closed": null
+    },
+    {
+      "id": "trybutler",
+      "name": "Butler",
+      "category": "Consumer personal assistants",
+      "website": "https://trybutler.xyz/",
+      "logo": null,
+      "mapped": false,
+      "first": "2026-09",
+      "closed": null
+    },
+    {
       "id": "wiive",
       "name": "wiive",
       "category": "Consumer personal assistants",
@@ -710,6 +750,26 @@
       "logo": "/logos/map/kaval.webp",
       "mapped": true,
       "first": "2026-11",
+      "closed": null
+    },
+    {
+      "id": "hyv",
+      "name": "Hyv",
+      "category": "Consumer personal assistants",
+      "website": "https://hyv.me/",
+      "logo": "/logos/map/hyv.webp",
+      "mapped": true,
+      "first": "2026-10",
+      "closed": null
+    },
+    {
+      "id": "thine",
+      "name": "Thine",
+      "category": "Consumer personal assistants",
+      "website": "https://www.thine.com/",
+      "logo": "/logos/map/thine.webp",
+      "mapped": true,
+      "first": "2026-03",
       "closed": null
     },
     {
@@ -861,6 +921,16 @@
       "mapped": true,
       "first": "2026-09",
       "closed": null
+    },
+    {
+      "id": "odessia",
+      "name": "Odessia",
+      "category": "Travel",
+      "website": "https://odessia.com/",
+      "logo": "/logos/timeline/odessia.png",
+      "mapped": false,
+      "first": "2026-06",
+      "closed": "2026-11"
     },
     {
       "id": "flip",
@@ -1253,6 +1323,16 @@
       "closed": null
     },
     {
+      "id": "ollie",
+      "name": "Ollie",
+      "category": "Home, family & health",
+      "website": "https://ollie.ai/",
+      "logo": "/logos/timeline/ollie.png",
+      "mapped": false,
+      "first": "2026-04",
+      "closed": "2026-11"
+    },
+    {
       "id": "alma",
       "name": "Alma",
       "category": "Home, family & health",
@@ -1260,6 +1340,16 @@
       "logo": "/logos/map/alma.webp",
       "mapped": true,
       "first": "2026-08",
+      "closed": null
+    },
+    {
+      "id": "joy",
+      "name": "Joy",
+      "category": "Home, family & health",
+      "website": "https://joy.co/",
+      "logo": "/logos/map/joy.webp",
+      "mapped": true,
+      "first": "2025-11",
       "closed": null
     },
     {
@@ -1400,6 +1490,16 @@
       "logo": "/logos/map/row-bot.webp",
       "mapped": true,
       "first": "2026-03",
+      "closed": null
+    },
+    {
+      "id": "zetatron",
+      "name": "ZetaTron",
+      "category": "Open source & self-hosted",
+      "website": "https://gitlab.com/zetatron-group/Zetatron-project/-/releases",
+      "logo": "/logos/map/zetatron.webp",
+      "mapped": true,
+      "first": "2026-09",
       "closed": null
     },
     {
@@ -1558,9 +1658,9 @@
       "category": "Work & productivity",
       "website": "https://www.skydive.com/",
       "logo": "/logos/map/skydive.webp",
-      "mapped": true,
-      "first": "2026-10",
-      "closed": null
+      "mapped": false,
+      "first": "2026-08",
+      "closed": "2027-01"
     },
     {
       "id": "superagent",
@@ -1923,6 +2023,16 @@
       "closed": null
     },
     {
+      "id": "mitra",
+      "name": "Mitra",
+      "category": "Work & productivity",
+      "website": "https://mitra.run/",
+      "logo": "/logos/timeline/mitra.png",
+      "mapped": false,
+      "first": "2026-09",
+      "closed": "2026-11"
+    },
+    {
       "id": "dabanti",
       "name": "Dabanti",
       "category": "Work & productivity",
@@ -2043,6 +2153,26 @@
       "closed": null
     },
     {
+      "id": "spiritt",
+      "name": "SPIRITT",
+      "category": "Work & productivity",
+      "website": "https://spiritt.ai/",
+      "logo": "/logos/map/spiritt.webp",
+      "mapped": true,
+      "first": "2026-09",
+      "closed": null
+    },
+    {
+      "id": "teamshift",
+      "name": "TeamShift",
+      "category": "Work & productivity",
+      "website": "https://teamshift.io/",
+      "logo": "/logos/map/teamshift.webp",
+      "mapped": true,
+      "first": "2026-05",
+      "closed": null
+    },
+    {
       "id": "paperclip",
       "name": "Paperclip",
       "category": "Agent orchestration & collaboration",
@@ -2089,7 +2219,7 @@
       "website": "https://agentpicnic.com/",
       "logo": "/logos/map/picnic.webp",
       "mapped": true,
-      "first": null,
+      "first": "2026-11",
       "closed": null
     },
     {
@@ -3175,74 +3305,34 @@
       "closed": null
     },
     {
-      "id": "del",
-      "name": "Del",
-      "category": "Historical assistants",
-      "website": "https://www.withdel.com/",
-      "logo": "/logos/timeline/del.png",
-      "mapped": false,
-      "first": "2025-09",
-      "closed": "2026-11"
+      "id": "agentline",
+      "name": "AgentLine",
+      "category": "Agent infrastructure",
+      "website": "https://agentline.cloud/",
+      "logo": "/logos/map/agentline.webp",
+      "mapped": true,
+      "first": "2026-05",
+      "closed": null
     },
     {
-      "id": "buoy",
-      "name": "Buoy",
-      "category": "Historical assistants",
-      "website": "https://buoy.chat/",
-      "logo": "/logos/timeline/buoy.png",
-      "mapped": false,
+      "id": "blooio",
+      "name": "Blooio",
+      "category": "Agent infrastructure",
+      "website": "https://blooio.com/",
+      "logo": "/logos/map/blooio.webp",
+      "mapped": true,
+      "first": "2024-12",
+      "closed": null
+    },
+    {
+      "id": "paybox",
+      "name": "PayBox",
+      "category": "Agent infrastructure",
+      "website": "https://paybox.sh/",
+      "logo": "/logos/map/paybox.webp",
+      "mapped": true,
       "first": "2026-07",
-      "closed": "2026-11"
-    },
-    {
-      "id": "mitra",
-      "name": "Mitra",
-      "category": "Historical assistants",
-      "website": "https://mitra.run/",
-      "logo": "/logos/timeline/mitra.png",
-      "mapped": false,
-      "first": "2026-09",
-      "closed": "2026-11"
-    },
-    {
-      "id": "odessia",
-      "name": "Odessia",
-      "category": "Historical assistants",
-      "website": "https://odessia.com/",
-      "logo": "/logos/timeline/odessia.png",
-      "mapped": false,
-      "first": "2026-06",
-      "closed": "2026-11"
-    },
-    {
-      "id": "iris",
-      "name": "Iris",
-      "category": "Historical assistants",
-      "website": "https://iris-agent.co/",
-      "logo": "/logos/timeline/iris.png",
-      "mapped": false,
-      "first": "2026-09",
       "closed": null
-    },
-    {
-      "id": "trybutler",
-      "name": "Butler",
-      "category": "Historical assistants",
-      "website": "https://trybutler.xyz/",
-      "logo": null,
-      "mapped": false,
-      "first": "2026-09",
-      "closed": null
-    },
-    {
-      "id": "ollie",
-      "name": "Ollie",
-      "category": "Historical assistants",
-      "website": "https://ollie.ai/",
-      "logo": "/logos/timeline/ollie.png",
-      "mapped": false,
-      "first": "2026-06",
-      "closed": "2026-11"
     }
   ]
 }

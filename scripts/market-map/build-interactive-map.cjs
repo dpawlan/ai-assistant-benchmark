@@ -64,14 +64,14 @@ async function build() {
   const categories = bands.flatMap(band => band.map(([category]) => category));
   const knownLogos = new Set(currentLogos);
   const historicalLogos = new Set(pastLogos);
-  const products = [...categories, 'Historical assistants'].flatMap(category =>
+  const products = categories.flatMap(category =>
     inventory.filter(product => product.category === category).map(product => {
       const { id, name, website, mapped, events, availability } = product;
-      const logo = mapped && knownLogos.has(`${id}.webp`) ? `/logos/map/${id}.webp` :
+      const logo = knownLogos.has(`${id}.webp`) ? `/logos/map/${id}.webp` :
         historicalLogos.has(`${id}.png`) ? `/logos/timeline/${id}.png` : null;
       const first = events.filter(event => appearanceKinds.has(event.kind) && event.precision !== 'year' &&
         event.timeline_eligible !== false && event.date <= asOf).map(event => event.date.slice(0, 7)).sort()[0] ?? null;
-      const closed = events.filter(event => event.kind === 'shutdown' && event.date <= asOf)
+      const closed = events.filter(event => event.kind === 'shutdown')
         .map(event => event.date.slice(0, 7)).sort()[0] ?? null;
       return { id, name, category, website, logo, mapped, first, closed, ...(availability ? { availability } : {}) };
     })

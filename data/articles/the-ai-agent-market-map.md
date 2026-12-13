@@ -1,14 +1,14 @@
 ---
-title: "The AI Agent Market Map: 317 Products to Know"
+title: "The AI Agent Market Map: 324 Products to Know"
 dek: "A directory of AI assistants, specialized agents, and the infrastructure behind them. Find product descriptions, websites, and X accounts where available."
 date: 2026-11-23
-updated: 2026-11-30
+updated: 2026-12-13
 author: David Pawlan
 kind: Market map
-hero: /images/articles/ai-agent-market-map-29fceb0109.png
+hero: /images/articles/ai-agent-market-map-b388db2d78.png
 ---
 
-We mapped 317 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
+We mapped 324 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
 
 The directory links to each product and its X account where available. [Explore the interactive map](/market-map) to browse by category and see how the market has changed over time.
 
@@ -23,7 +23,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Grok](https://grok.com/)** — An AI assistant with access to information from the web and X. · [@grok](https://x.com/grok)
 - **[Microsoft Copilot](https://copilot.com/)** — An AI assistant across Windows, Microsoft 365, and the web. · [@Microsoft](https://x.com/Microsoft)
 - **[Perplexity Computer](https://www.perplexity.ai/products/computer)** — Perplexity's general-purpose digital worker for research and real-world tasks. · [@perplexity_ai](https://x.com/perplexity_ai)
-- **[Siri](https://www.apple.com/siri/)** — Apple's assistant, rebuilt for Apple Intelligence, across iPhone, iPad and Mac. · [@Apple](https://x.com/Apple)
+- **[Siri AI](https://www.apple.com/apple-intelligence/)** — Apple's assistant, rebuilt for Apple Intelligence, across iPhone, iPad and Mac. · [@Apple](https://x.com/Apple)
 - **[Alexa+](https://alexa.amazon.com/)** — Amazon's Alexa+ assistant: dive deep into topics, draft messages, plan, and take action. · [@amazonalexa](https://x.com/amazonalexa)
 - **[Doubao](https://www.doubao.com/)** — ByteDance's AI assistant for chat, writing, translation and coding.
 
@@ -50,7 +50,6 @@ The directory links to each product and its X account where available. [Explore 
 - **[tinyNature](https://tinypeople.ai/)** — Personal AI assistant you message on WhatsApp.
 - **[Brea](https://brea.ai/)** — A personal AI assistant for delegated tasks.
 - **[HireAlpha](https://hirealpha.chat/)** — Friend, coworker and cofounder as iMessage contacts.
-- **[Vellum](https://www.vellum.ai/)** — A personal assistant built around your context. · [@vellum_ai](https://x.com/vellum_ai)
 - **[Joshu](https://joshu.me/)** — An assistant with a desk: its own computer, phone and email.
 - **[Mana](https://mana.space/)** — A personal AI assistant and workspace — an AI-native operating system.
 - **[The Shadow](https://theshadow.io/)** — Shadow, your personal assistant for real life: bookings, shopping and everyday to-dos. · [@get_shadow_ai](https://x.com/get_shadow_ai)
@@ -90,6 +89,8 @@ The directory links to each product and its X account where available. [Explore 
 - **[Nemo](https://heynemo.ai/)** — Telegram assistant for everyday tasks, reminders, and creating images and video. *Beta.* · [@HeyNemoAI](https://x.com/HeyNemoAI)
 - **[Toqi](https://www.toqi.life/)** — Personal assistant from Prosus for email, reminders, calendars, and family admin. · [@toqi_ai](https://x.com/toqi_ai)
 - **[Kaval](https://kaval.chat/)** — WhatsApp assistant for managing bookings, reminders, and everyday errands. · [@AskKaval](https://x.com/AskKaval)
+- **[Hyv](https://hyv.me/)** — A personal agent in WhatsApp and Telegram that handles reminders, calls, and follow-ups. · [@hyvdotme](https://x.com/hyvdotme)
+- **[Thine](https://www.thine.com/)** — A personal AI memory assistant that captures conversations, surfaces follow-ups, and drafts replies. · [@ThineAI](https://x.com/ThineAI)
 
 ## Shopping & commerce
 
@@ -163,6 +164,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Fambot](https://fambot.com/)** — Turns school emails, newsletters and calendars into a clear daily plan for parents. · [@fambotai](https://x.com/fambotai)
 - **[Offseason](https://offseasonwellness.com/)** — A wellness assistant on iMessage that plans and books routines around your calendar, goals, and wearable data. · [@offseasonai](https://x.com/offseasonai)
 - **[Alma](https://almahelps.com/)** — Text-based assistant for moms that helps with groceries, appointments, school, and reminders. · [@almahelps](https://x.com/almahelps)
+- **[Joy](https://joy.co/)** — A family assistant you can text for parenting questions and everyday tasks, with child-development experts on call. · [@joy_parent_club](https://x.com/joy_parent_club)
 
 ## Voice & phone
 
@@ -188,7 +190,6 @@ The directory links to each product and its X account where available. [Explore 
 - **[Energy](https://getenergy.com/)** — A desktop workspace where AI carries out tasks across apps. · [@GetEnergy_](https://x.com/GetEnergy_)
 - **[Eney](https://eney.ai/)** — A proactive assistant for coordinating work across tools. · [@eneybymacpaw](https://x.com/eneybymacpaw)
 - **[ChatGPT Work](https://chatgpt.com/work/)** — A workspace for turning team requests into completed work. · [@OpenAI](https://x.com/OpenAI)
-- **[Skydive](https://www.skydive.com/)** — Cloud agents you talk to in Slack, email or iMessage. · [@getskydive](https://x.com/getskydive)
 - **[Superagent](https://base44.com/superagents)** — A Base44 platform for building and deploying agents. · [@base44](https://x.com/base44)
 - **[heyclicky](https://www.heyclicky.com/)** — An AI buddy for Mac and Windows that sees your screen and runs agents. · [@heyclicky](https://x.com/heyclicky)
 - **[Lava](https://www.lava.so/)** — An agent that works across the tools you use. · [@trylava](https://x.com/trylava)
@@ -237,6 +238,8 @@ The directory links to each product and its X account where available. [Explore 
 - **[Boardy](https://www.boardy.ai/)** — An AI networking assistant that makes introductions after both people opt in. · [@boardyai](https://x.com/boardyai)
 - **[Supernormal](https://www.supernormal.com/)** — Shared workspace where agents draw on team meetings, files, and decisions to draft and track work. · [@supernormal_ai](https://x.com/supernormal_ai)
 - **[Vybe](https://www.vybe.build/)** — AI coworkers for Slack that can research, write, and act across connected work tools. · [@vybe_build](https://x.com/vybe_build)
+- **[SPIRITT](https://spiritt.ai/)** — An agent that builds software and runs recurring business workflows from a shared workspace. · [@SPIRITT_ai](https://x.com/SPIRITT_ai)
+- **[TeamShift](https://teamshift.io/)** — AI workers for small-business operations, including calls and quote follow-ups, with human approvals. · [@teamshift_io](https://x.com/teamshift_io)
 
 ## Open source & self-hosted
 
@@ -250,6 +253,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[kwant Bot](https://kwant.si/)** — Open-source, self-hosted agents that share chats, hand off work, and run scheduled tasks. · [@kwantBot](https://x.com/kwantBot)
 - **[OpenBot](https://open.bot/)** — A self-hostable AI coworker platform from CopilotKit, with tools, approvals, and shared workspaces. · [@0penBot](https://x.com/0penBot)
 - **[Row-Bot](https://row-bot.ai/)** — Open-source, local-first workspace for research, automation, and running agents on your own machine. · [@row_bot_ai](https://x.com/row_bot_ai)
+- **[ZetaTron](https://gitlab.com/zetatron-group/Zetatron-project/-/releases)** — A proprietary desktop app for running agents with tools, memory, and scheduled tasks on your own computer.
 
 ## Agent orchestration & collaboration
 
@@ -372,3 +376,6 @@ The directory links to each product and its X account where available. [Explore 
 - **[GTMMAXING](https://gtmmaxing.com/)** — Tool router for agents that need lead lists, contact enrichment, and market research. · [@gtmmaxing](https://x.com/gtmmaxing)
 - **[WalletConnect for Agents](https://walletconnect.com/connectivity/ai-agents)** — Wallet connector that lets agents read balances and prepare transactions for user approval. *Beta.* · [@WalletConnect](https://x.com/WalletConnect)
 - **[Bitrefill eCommerce MCP](https://docs.bitrefill.com/docs/ecommerce-mcp)** — Commerce connector for agents to search and buy gift cards, eSIMs, and mobile refills. · [@bitrefill](https://x.com/bitrefill)
+- **[AgentLine](https://agentline.cloud/)** — Gives AI agents phone numbers for voice calls and SMS. · [@AgentLineHQ](https://x.com/AgentLineHQ)
+- **[Blooio](https://blooio.com/)** — Messaging infrastructure for agents across iMessage, SMS, RCS, and WhatsApp. · [@blooio](https://x.com/blooio)
+- **[PayBox](https://paybox.sh/)** — MoonPay’s vault for giving agents permissioned access to wallets, cards, and payments. · [@paybox](https://x.com/paybox)

@@ -15,7 +15,7 @@
         "note": "Rollout began for eligible Pro, Business Premium and Enterprise users.",
         "source": "https://openai.com/index/introducing-dots/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
       }
     ],
     "research_status": "events_verified",
@@ -37,7 +37,17 @@
         "note": "US Pro, Max and Ultra subscribers could join the waitlist; access was not generally available.",
         "source": "https://claude.com/resources/articles/claude-duet",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
+      },
+      {
+        "date": "2026-12-10",
+        "precision": "day",
+        "kind": "release",
+        "label": "Claude Duet exits research preview",
+        "note": "Claude Duet became available without a waitlist on Pro, Max, Ultra and Team plans in supported countries.",
+        "source": "https://claude.com/resources/articles/claude-duet",
+        "source_type": "primary",
+        "verified_on": "2026-12-13"
       }
     ],
     "research_status": "events_verified",
@@ -59,11 +69,11 @@
         "note": "Predecessor name for Tasks. Official announcement schedules trusted testing that week and plans a US Ultra beta the following week; not same-day public access. Rename date remains under review.",
         "source": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
       }
     ],
     "research_status": "partial",
-    "research_note": "Google officially introduced Spark May 19, 2026, with trusted testers that week and planned Ultra beta the following week: https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/ . Verify primary Spark-to-Tasks rename source before attaching predecessor events. June 6, 2025 scheduled actions is a different feature, not the Spark launch."
+    "research_note": "Google confirms Tasks is the renamed Gemini Spark. The May 19, 2026 Spark announcement establishes first appearance."
   },
   {
     "id": "muse",
@@ -81,7 +91,7 @@
         "note": "Meta introduced Muse as a personal AI agent. This is the original publication date, not the later article update.",
         "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
       }
     ],
     "research_status": "events_verified",
@@ -103,7 +113,7 @@
         "note": "The official announcement offered limited US early access through a waitlist. This record covers Grok, not Grok Bot.",
         "source": "https://x.ai/news/grok",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
       },
       {
         "date": "2025-01-08",
@@ -135,7 +145,7 @@
         "note": "Consumer Copilot predecessor; Microsoft announced limited preview and waitlist. This is not Microsoft 365 Copilot.",
         "source": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
       },
       {
         "date": "2023-09-21",
@@ -172,12 +182,13 @@
       {
         "date": "2026-02-25",
         "precision": "day",
-        "kind": "announcement",
-        "label": "Perplexity Computer introduced",
-        "note": "Official announcement; availability scope needs separate confirmation.",
-        "source": "https://x.com/perplexity_ai/status/2026695550771540489",
+        "kind": "launch",
+        "label": "Perplexity Computer launches on web for Max",
+        "note": "The February 25 launch thread and video confirm same-day web availability for Max subscribers. Personal Computer on Mac was a later release.",
+        "source": "https://www.youtube.com/watch?v=qOsEYyQuxbU",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13",
+        "source_archive": "https://threadreaderapp.com/scrolly/2026695550771540489"
       }
     ],
     "research_status": "events_verified",
@@ -185,10 +196,10 @@
   },
   {
     "id": "siri",
-    "name": "Siri",
-    "website": "https://www.apple.com/siri/",
+    "name": "Siri AI",
+    "website": "https://www.apple.com/apple-intelligence/",
     "category": "Big lab & big tech",
-    "description": "Apple's assistant, rebuilt for Apple Intelligence, across iPhone, iPad and Mac.",
+    "description": "Apple’s personal assistant powered by Apple Intelligence, with context and actions across apps.",
     "mapped": true,
     "events": [
       {
@@ -199,7 +210,8 @@
         "note": "Contemporaneous Siri website has two February 4 posts stating first download availability and live that evening. Archived page preserved as USPTO exhibit 2040. Distinct from Apple integration in 2011.",
         "source": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1524561/download-documents?artifactId=1eOpefOYGTorYnSo5y12wFP_Y2DGbEWJ-x-n_dKyAyyN0uCDKOgWSQg",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-11-25",
+        "timeline_eligible": false
       },
       {
         "date": "2011-10-04",
@@ -209,11 +221,33 @@
         "note": "iPhone 4S announcement. Earlier standalone Siri app and later Apple Intelligence releases require separate events; this is not the original Siri app launch.",
         "source": "https://www.apple.com/ie/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-11-25",
+        "timeline_eligible": false
+      },
+      {
+        "date": "2026-06-08",
+        "precision": "day",
+        "kind": "preview",
+        "label": "Apple introduces Siri AI and opens developer testing",
+        "note": "This event marks the first appearance of the Siri AI version shown on the map.",
+        "source": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+        "source_type": "primary",
+        "verified_on": "2026-12-13"
+      },
+      {
+        "date": "2026-09-14",
+        "precision": "day",
+        "kind": "release",
+        "label": "Siri AI begins rolling out in public beta",
+        "note": "Apple began rolling out English-language Siri AI in its new operating system releases. The standalone Siri app has the same release date in Apple’s App Store metadata.",
+        "source": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+        "source_type": "primary",
+        "verified_on": "2026-12-13"
       }
     ],
     "research_status": "partial",
-    "research_note": "Verified event dates; earliest-launch and complete lifecycle research remain open."
+    "research_note": "Siri AI is the 2026 version pictured on the map. The 2010 original Siri app launch and the 2011 iPhone integration are preserved as predecessor milestones.",
+    "logo_source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/1e/eb/ed1eeb6e-f8a2-9d55-2447-948be9ce20f3/siriCalistoga-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
   },
   {
     "id": "alexa",
@@ -231,7 +265,7 @@
         "note": "Original article publication date establishes announcement. Article availability text has since been updated; do not backdate current general availability to this date.",
         "source": "https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
       }
     ],
     "research_status": "events_verified",
@@ -253,7 +287,7 @@
         "note": "Apple China releaseDate for app 6459478672. Earlier August invitation testing is reported but requires primary confirmation. This is original assistant, not later agent/work-mode rollout.",
         "source": "https://apps.apple.com/cn/app/id6459478672",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-13"
       }
     ],
     "research_status": "events_verified"
@@ -815,8 +849,8 @@
     "name": "Vellum",
     "website": "https://www.vellum.ai/",
     "category": "Consumer personal assistants",
-    "description": "A personal assistant built around your context.",
-    "mapped": true,
+    "description": "Vellum’s hosted personal assistant.",
+    "mapped": false,
     "events": [
       {
         "date": "2026-04-02",
@@ -841,16 +875,16 @@
       {
         "date": "2026-11-07",
         "precision": "day",
-        "kind": "partial_shutdown",
-        "label": "Hosted shutdown began",
-        "note": "Cloud assistants began being exported and turned off. Self-hosted assistants can continue; this is not a company-wide shutdown.",
+        "kind": "shutdown",
+        "label": "Hosted Personal Assistant Platform shutdown begins",
+        "note": "Vellum began turning off cloud assistants November 7, 2026. The map tracks this hosted product. Self-hosted instances can continue, and the export window ends December 13.",
         "source": "https://www.vellum.ai/vellum-assistant-platform-shutdown",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-11"
       }
     ],
     "research_status": "events_verified",
-    "research_note": "Verified event dates; earliest-launch and complete lifecycle research remain open."
+    "research_note": "The historical record covers Vellum’s hosted Personal Assistant Platform. Self-hosted assistants can continue."
   },
   {
     "id": "joshu",
@@ -3305,21 +3339,31 @@
     "website": "https://www.skydive.com/",
     "category": "Work & productivity",
     "description": "Cloud agents you talk to in Slack, email or iMessage.",
-    "mapped": true,
+    "mapped": false,
     "events": [
       {
-        "date": "2026-10-30",
+        "date": "2026-08-20",
         "precision": "day",
         "kind": "launch",
-        "label": "Skydive opens to everyone",
-        "note": "Official post establishes public opening; prior private access still unknown.",
-        "source": "https://x.com/getskydive/status/2116222751895855452",
+        "label": "Skydive launches publicly",
+        "note": "The founders opened Skydive to the public after a closed beta. The company released its launch announcement the same day.",
+        "source": "https://www.skydive.com/blog/introducing-skydive/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-10"
+      },
+      {
+        "date": "2027-01-04",
+        "precision": "day",
+        "kind": "shutdown",
+        "label": "Scheduled end of hosted agent execution",
+        "note": "Announced December 4, 2026. Agent exports are scheduled to remain available until March 5, 2027.",
+        "source": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
+        "source_type": "primary",
+        "verified_on": "2026-12-10"
       }
     ],
     "research_status": "events_verified",
-    "research_note": "Verified scoped event(s); first public launch and full lifecycle still being researched."
+    "research_note": "Removed from the current directory during the announced wind-down. The August launch and scheduled January shutdown are documented by Skydive."
   },
   {
     "id": "superagent",
@@ -6630,7 +6674,7 @@
     "id": "del",
     "name": "Del",
     "website": "https://www.withdel.com/",
-    "category": "Historical assistants",
+    "category": "Consumer personal assistants",
     "description": "Your digital handyman",
     "mapped": false,
     "events": [
@@ -6656,16 +6700,27 @@
       }
     ],
     "research_status": "events_verified",
-    "research_note": "Verified event dates; earliest-launch and complete lifecycle research remain open."
+    "research_note": "The November 9 shutdown is corroborated by a prior review of the operator notice. The notice was unavailable on December 10, while the marketing homepage was accessible. Current service availability and exact first public launch remain unverified."
   },
   {
     "id": "buoy",
     "name": "Buoy",
     "website": "https://buoy.chat/",
-    "category": "Historical assistants",
+    "category": "Consumer personal assistants",
     "description": "iOS assistant that runs web apps and scheduled tasks",
     "mapped": false,
     "events": [
+      {
+        "date": "2026-04-17",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Interface Club invites people to try Buoy for iOS",
+        "note": "The company names Buoy, describes its browser actions, and links to buoy.fun. This establishes public availability by April. The original launch day remains unresolved.",
+        "source": "https://x.com/interfaceclub/status/2045206434166772167",
+        "source_archive": "https://nitter.cf/interfaceclub",
+        "source_type": "primary",
+        "verified_on": "2026-12-10"
+      },
       {
         "date": "2026-07",
         "precision": "month",
@@ -6684,17 +6739,18 @@
         "note": "Official Interface Club notice says servers turn off and accounts become inaccessible. Its Iris product is distinct from iris-agent.co.",
         "source": "https://www.interface.club/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-10",
+        "source_archive": "https://nitter.gq/interfaceclub/status/2113011614333222930"
       }
     ],
     "research_status": "events_verified",
-    "research_note": "Verified event dates; earliest-launch and complete lifecycle research remain open."
+    "research_note": "Publicly offered by April 17 on buoy.fun. July invites correspond to Buoy 2.0. Interface Club confirmed a November 15 sunset for buoy.chat."
   },
   {
     "id": "mitra",
     "name": "Mitra",
     "website": "https://mitra.run/",
-    "category": "Historical assistants",
+    "category": "Work & productivity",
     "description": "The AI companion that gets work done",
     "mapped": false,
     "events": [
@@ -6703,7 +6759,7 @@
         "precision": "day",
         "kind": "launch",
         "label": "Mitra launched",
-        "note": "Founder announced iOS, iPad and desktop availability. Shutdown remains unverified.",
+        "note": "Founder announced iOS, iPad and desktop availability. Mitra’s terms carry a July 2 date, which alone does not establish the start of public access.",
         "source": "https://x.com/smandava98/status/2102791349632442568",
         "source_type": "primary",
         "verified_on": "2026-11-25"
@@ -6713,10 +6769,10 @@
         "precision": "day",
         "kind": "shutdown",
         "label": "Mitra service shutdown date",
-        "note": "The product homepage announces a November 20 shutdown at 11:59 p.m. UTC.",
-        "source": "https://mitra.run/",
+        "note": "Mitra’s official terms page displays the shutdown banner for November 20 at 11:59 p.m. UTC.",
+        "source": "https://mitra.run/terms/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-10"
       }
     ],
     "research_status": "events_verified",
@@ -6726,7 +6782,7 @@
     "id": "odessia",
     "name": "Odessia",
     "website": "https://odessia.com/",
-    "category": "Historical assistants",
+    "category": "Travel",
     "description": "An AI travel agent that plans and books the whole trip in one conversation",
     "mapped": false,
     "events": [
@@ -6748,7 +6804,7 @@
         "note": "The official acquisition notice confirms the service is unavailable as part of the November 2026 transition. The exact cutoff is unknown.",
         "source": "https://odessia.com/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-10"
       },
       {
         "date": "2026-11-10",
@@ -6776,7 +6832,7 @@
     "id": "iris",
     "name": "Iris",
     "website": "https://iris-agent.co/",
-    "category": "Historical assistants",
+    "category": "Consumer personal assistants",
     "description": "A personal AI assistant you text, built on Hermes Agent",
     "mapped": false,
     "events": [
@@ -6816,7 +6872,7 @@
     "id": "trybutler",
     "name": "Butler",
     "website": "https://trybutler.xyz/",
-    "category": "Historical assistants",
+    "category": "Consumer personal assistants",
     "description": "Not a to-do app. A to-done app.",
     "mapped": false,
     "events": [
@@ -6838,10 +6894,21 @@
     "id": "ollie",
     "name": "Ollie",
     "website": "https://ollie.ai/",
-    "category": "Historical assistants",
+    "category": "Home, family & health",
     "description": "Personal family assistant",
     "mapped": false,
     "events": [
+      {
+        "date": "2026-04-08",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Ollie invites families to start using its assistant",
+        "note": "Ollie says families already use the assistant and invites people to get started. This establishes availability by April 8 for the family assistant. Earlier Ollie products focused on gifts and meals.",
+        "source": "https://x.com/heyollieai/status/2041920350678864063",
+        "source_archive": "https://www.teapawt.org/heyollieai",
+        "source_type": "primary",
+        "verified_on": "2026-12-10"
+      },
       {
         "date": "2026-06-02",
         "precision": "day",
@@ -6860,11 +6927,12 @@
         "note": "The official farewell specifies this effective shutdown date and refunds for unused subscriptions.",
         "source": "https://ollie.ai/farewell/",
         "source_type": "primary",
-        "verified_on": "2026-11-25"
+        "verified_on": "2026-12-10",
+        "source_archive": "https://www.xitter.cf/blennon_/status/2116224673709257048"
       }
     ],
     "research_status": "events_verified",
-    "research_note": "Verified event dates; earliest-launch and complete lifecycle research remain open."
+    "research_note": "Family assistant publicly offered by April 8 and formally introduced June 2. The founder confirmed the November 6 sunset."
   },
   {
     "id": "dabanti",
@@ -7662,9 +7730,20 @@
     "mapped": true,
     "x_handle": "agentpicnic",
     "logo_source": "https://agentpicnic.com/favicon.svg?v=picnic-blanket-3",
-    "events": [],
-    "research_status": "pending",
-    "research_note": "Product and official account verified. A dated release or announcement remains open."
+    "events": [
+      {
+        "date": "2026-11-14",
+        "precision": "day",
+        "kind": "app_release",
+        "label": "Picnic iOS app released",
+        "note": "The US App Store lookup record reports November 14 as the release date.",
+        "source": "https://itunes.apple.com/lookup?id=6818893610&country=us",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Verified the iOS release date. Earliest public announcement and complete lifecycle remain open."
   },
   {
     "id": "lemongraph",
@@ -7862,6 +7941,64 @@
     "research_note": "Original launch may precede the earliest documented milestone."
   },
   {
+    "id": "hyv",
+    "name": "Hyv",
+    "website": "https://hyv.me/",
+    "category": "Consumer personal assistants",
+    "description": "A personal agent in WhatsApp and Telegram that handles reminders, calls, and follow-ups.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-10-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Telegram availability documented",
+        "note": "The official account described the agent working in Telegram groups and linked its waitlist.",
+        "source": "https://x.com/hyvdotme/status/2107216079156306262",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "x_handle": "hyvdotme",
+    "logo_source": "https://hyv.me/apple-touch-icon.png"
+  },
+  {
+    "id": "thine",
+    "name": "Thine",
+    "website": "https://www.thine.com/",
+    "category": "Consumer personal assistants",
+    "description": "A personal AI memory assistant that captures conversations, surfaces follow-ups, and drafts replies.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-03-19",
+        "precision": "day",
+        "kind": "waitlist",
+        "label": "Thine waitlist announced",
+        "note": "The official product account posted its introduction and invited people to join the waitlist.",
+        "source": "https://x.com/ThineAI/status/2034679853887418469",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      },
+      {
+        "date": "2026-07-05",
+        "precision": "day",
+        "kind": "app_release",
+        "label": "iOS app released",
+        "note": "The US App Store lookup record reports July 5 as the release date.",
+        "source": "https://itunes.apple.com/lookup?id=6757556695&country=us",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "x_handle": "ThineAI",
+    "logo_source": "https://www.thine.com/apple-touch-icon.png"
+  },
+  {
     "id": "alma",
     "name": "Alma",
     "website": "https://almahelps.com/",
@@ -7884,6 +8021,40 @@
     ],
     "research_status": "events_verified",
     "research_note": "Original launch may precede the earliest documented milestone."
+  },
+  {
+    "id": "joy",
+    "name": "Joy",
+    "website": "https://joy.co/",
+    "x": "https://x.com/joy_parent_club",
+    "category": "Home, family & health",
+    "description": "A family assistant you can text for parenting questions and everyday tasks, with child-development experts on call.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2025-11-12",
+        "precision": "day",
+        "kind": "app_release",
+        "label": "Joy Parenting Club launches its AI-powered app",
+        "note": "Joy’s launch announcement identifies in-app AI parenting guidance alongside human experts. It establishes the AI parenting product’s public launch.",
+        "source": "https://finance.yahoo.com/news/joy-secures-14-million-series-140000227.html",
+        "source_type": "primary",
+        "verified_on": "2026-12-11"
+      },
+      {
+        "date": "2026-12-03",
+        "precision": "day",
+        "kind": "announcement",
+        "label": "Joy introduces its text-based family assistant",
+        "note": "Co-founder Emily Greenberg introduces the text-based family assistant. Joy’s current product page describes task help, text access, and expert support.",
+        "source": "https://x.com/emilyfromjoy/status/2128519573397794966",
+        "source_archive": "https://teapaw.org/emilyfromjoy/status/2128519573397794966",
+        "source_type": "primary",
+        "verified_on": "2026-12-11"
+      }
+    ],
+    "research_status": "events_verified",
+    "research_note": "AI parenting app launched in November 2025. The text-based assistant was announced in December 2026."
   },
   {
     "id": "kifly",
@@ -7982,6 +8153,64 @@
     "research_note": "Original launch may precede the earliest documented milestone."
   },
   {
+    "id": "spiritt",
+    "name": "SPIRITT",
+    "website": "https://spiritt.ai/",
+    "category": "Work & productivity",
+    "description": "An agent that builds software and runs recurring business workflows from a shared workspace.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-09-02",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "SPIRITT Workspace agent publicly documented",
+        "note": "SPIRITT announced an available model for its cloud agent. This establishes availability by that date.",
+        "source": "https://x.com/SPIRITT_ai/status/2095244077407044034",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "x_handle": "SPIRITT_ai",
+    "logo_source": "https://spiritt.ai/spiritt-icon.png"
+  },
+  {
+    "id": "teamshift",
+    "name": "TeamShift",
+    "website": "https://teamshift.io/",
+    "category": "Work & productivity",
+    "description": "AI workers for small-business operations, including calls and quote follow-ups, with human approvals.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-05-29",
+        "precision": "day",
+        "kind": "announcement",
+        "label": "TeamShift work teams publicly described",
+        "note": "The official account described its reviewed AI work teams and the approval controls. The post does not establish general availability.",
+        "source": "https://x.com/teamshift_io/status/2060423927231295876",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      },
+      {
+        "date": "2026-10-03",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "TeamShift AI workers publicly documented",
+        "note": "The official account described how TeamShift workers handle unfinished quotes, follow-ups, and replies.",
+        "source": "https://x.com/teamshift_io/status/2106433808056680497",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "x_handle": "teamshift_io",
+    "logo_source": "https://teamshift.io/apple-touch-icon.png"
+  },
+  {
     "id": "row-bot",
     "name": "Row-Bot",
     "website": "https://row-bot.ai/",
@@ -8004,6 +8233,39 @@
     ],
     "research_status": "events_verified",
     "research_note": "Original launch may precede the earliest documented milestone."
+  },
+  {
+    "id": "zetatron",
+    "name": "ZetaTron",
+    "website": "https://gitlab.com/zetatron-group/Zetatron-project/-/releases",
+    "category": "Open source & self-hosted",
+    "description": "A proprietary desktop app for running agents with tools, memory, and scheduled tasks on your own computer.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-09-06",
+        "precision": "day",
+        "kind": "release",
+        "label": "ZetaTron 7.0.0 released",
+        "note": "The publisher’s older GitHub release history dates version 7.0.0 to September 6 and describes the desktop agent features.",
+        "source": "https://github.com/itsmarcelS/ZetaTron/releases",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      },
+      {
+        "date": "2026-11-27",
+        "precision": "day",
+        "kind": "release",
+        "label": "ZetaTron 7.1.0 released on GitLab",
+        "note": "The release publishes installers and a user guide for the desktop agent runtime. Earlier versions exist.",
+        "source": "https://gitlab.com/zetatron-group/Zetatron-project/-/releases/v7.1.0",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "logo_source": "https://gitlab.com/zetatron-group/Zetatron-project/-/blob/main/docs/Welcome-to-ZetaTron-7.1.0.pdf"
   },
   {
     "id": "jinko",
@@ -8125,5 +8387,97 @@
     ],
     "research_status": "events_verified",
     "research_note": "Original launch may precede the earliest documented milestone."
+  },
+  {
+    "id": "agentline",
+    "name": "AgentLine",
+    "website": "https://agentline.cloud/",
+    "category": "Agent infrastructure",
+    "description": "Gives AI agents phone numbers for voice calls and SMS.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-05-29",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "AgentLine launch listed by its founder",
+        "note": "Sameer Srivastav listed the agent telephony service and linked its Product Hunt page.",
+        "source": "https://www.launchpact.io/p/agentline",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      },
+      {
+        "date": "2026-06-30",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "AgentLine telephony service publicly documented",
+        "note": "The official account described phone numbers for calls and SMS.",
+        "source": "https://x.com/AgentLineHQ/status/2072094299358212193",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "x_handle": "AgentLineHQ",
+    "logo_source": "https://agentline.cloud/logo.png"
+  },
+  {
+    "id": "blooio",
+    "name": "Blooio",
+    "website": "https://blooio.com/",
+    "category": "Agent infrastructure",
+    "description": "Messaging infrastructure for agents across iMessage, SMS, RCS, and WhatsApp.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2024-12-01",
+        "precision": "month",
+        "kind": "preview",
+        "label": "Blooio API preview",
+        "note": "Blooio’s changelog dates its first developer API and billing preview to December 2024.",
+        "source": "https://blooio.com/feature-log",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      },
+      {
+        "date": "2025-01-01",
+        "precision": "month",
+        "kind": "launch",
+        "label": "Blooio becomes generally available",
+        "note": "Blooio’s changelog dates general availability of its iMessage service to January 2025.",
+        "source": "https://blooio.com/feature-log",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "x_handle": "blooio",
+    "logo_source": "https://blooio.com/apple-touch-icon.png"
+  },
+  {
+    "id": "paybox",
+    "name": "PayBox",
+    "website": "https://paybox.sh/",
+    "category": "Agent infrastructure",
+    "description": "MoonPay’s vault for giving agents permissioned access to wallets, cards, and payments.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-07-29",
+        "precision": "day",
+        "kind": "launch",
+        "label": "MoonPay announces the PayBox launch",
+        "note": "MoonPay announced the payment vault for AI agents and its tools for wallets and cards.",
+        "source": "https://www.moonpay.com/en-au/newsroom/moonpay-paybox",
+        "source_type": "primary",
+        "verified_on": "2026-12-03"
+      }
+    ],
+    "research_status": "partial",
+    "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
+    "x_handle": "paybox",
+    "logo_source": "https://paybox.sh/apple-touch-icon.png"
   }
 ]

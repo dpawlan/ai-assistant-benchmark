@@ -14,7 +14,8 @@ const MONTH = 30 * 24 * 60 * 60 * 1000;
 
 export function NewsletterPopup() {
   const pathname = usePathname();
-  return <Popup key={pathname} excluded={(pathname.startsWith('/newsletter') || pathname.startsWith('/wrapped'))} />;
+  const excluded = pathname === '/market-map' || pathname.startsWith('/newsletter') || pathname.startsWith('/wrapped');
+  return <Popup key={pathname} excluded={excluded} />;
 }
 
 function Popup({ excluded }: { excluded: boolean }) {

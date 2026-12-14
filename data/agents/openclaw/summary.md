@@ -521,3 +521,13 @@ _Updated 2026-12-11 vault scan (+15 rows)._
 - Cooling interest in CN circle; still-fan praise; Google Ultra quota news.
 
 **Feedback rows:** 303 (as of 2026-12-11)
+
+_Updated 2026-12-14 vault scan (+16 rows)._
+
+**New this scan:**
+- 2026.12.9 reliability/security release; Antigravity ACP setup tip.
+- Use cases: multi-harness iOS reviews; automate twice-done tasks with Dots.
+- Comparisons vs Hermes (works right away), Grok Bot, Muse, Dots; install pain.
+- Praise for proactive Openclaw; nostalgia that setups still run apps.
+
+**Feedback rows:** 319 (as of 2026-12-14)

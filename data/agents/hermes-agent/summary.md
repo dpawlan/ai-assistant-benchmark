@@ -657,3 +657,13 @@ _Updated 2026-12-11 vault scan (+16 rows)._
 - Comparisons vs Grok Bot (cloud “just works” vs self-host fiddling) and OpenClaw.
 
 **Feedback rows:** 483 (as of 2026-12-11)
+
+_Updated 2026-12-14 vault scan (+20 rows)._
+
+**New this scan:**
+- Hermes Agent 1.0 / 1.0.1 / 1.0.3 release notes; Korea talk; Google Ultra pilot.
+- Use cases: Solar Mini free window, cairn OS, Cloud Run 24/7, Pebble webhook.
+- Comparisons vs Duet permissions and OpenClaw setup pain; prefers TUI.
+- Bug: overnight idle with Qwen 4 / default tool; gateway refresh feature request.
+
+**Feedback rows:** 503 (as of 2026-12-14)

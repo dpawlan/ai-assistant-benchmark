@@ -863,3 +863,14 @@ _Updated 2026-12-11 vault scan (+22 rows)._
 - Comparisons vs Hermes (proactive), Duet, Muse/Gemini; praise for life-changing money ops.
 
 **Feedback rows:** 1888 (as of 2026-12-11)
+
+_Updated 2026-12-14 vault scan (+38 rows)._
+
+**New this scan:**
+- Financial dashboard / restaurant booking / Hidden Bots / collaborative projects news.
+- Usage complaints (US-only features, Super usage, unauthorized guardrails).
+- Use cases: Herdr+OpenCode handoff, Shopify Sidekick, chief-of-staff orchestration, Claude CLI.
+- Comparisons vs Duet, Astra trading, Muse/Hermes stacks; CarPlay feature request.
+- Computer-tool outage/bug reports; wearable (VoiceTack) and praise roundups.
+
+**Feedback rows:** 1926 (as of 2026-12-14)

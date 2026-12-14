@@ -744,3 +744,13 @@ _Updated 2026-12-11 vault scan (+20 rows)._
 - Cancelled Dots/Grok for free Muse+Claude; email feature comparison vs Grok Bot.
 
 **Feedback rows:** 621 (as of 2026-12-11)
+
+_Updated 2026-12-14 vault scan (+15 rows)._
+
+**New this scan:**
+- Muse Charm unboxings: daily email/bills/business tasks; overnight “Jim” work.
+- Hardware vibe-engineering (gyroscope app, music player) and Duo×Charm productivity.
+- Pushback: won’t trust Meta with money/data; Charm vs Apple Watch Ultra.
+- Free Muse vs paid ChatGPT Work / Gemini Spark comparison; family vs Grok Bot split.
+
+**Feedback rows:** 636 (as of 2026-12-14)

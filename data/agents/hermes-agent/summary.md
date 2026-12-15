@@ -637,3 +637,13 @@ _Updated 2026-12-09 vault scan (+16 rows)._
 - Migrations from Grok Bot; multi-instance vs single shared computer.
 
 **Feedback rows:** 459 (as of 2026-12-09)
+
+_Updated 2026-12-10 vault scan (+8 rows)._
+
+**New this scan:**
+- Grok Bot ↔ Hermes handoff / A2A team patterns; Tailscale bridge guides.
+- Token-cost comparison vs OpenClaw; “hermes-agent is all you need” takes.
+- Homelab Proxmox/NAS use; iOS App Store + Google subscription unlock hopes.
+- Multi-VPS + Desktop connections alongside OpenClaw.
+
+**Feedback rows:** 467 (as of 2026-12-10)

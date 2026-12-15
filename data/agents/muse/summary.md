@@ -724,3 +724,13 @@ _Updated 2026-12-09 vault scan (+20 rows)._
 - Muse preferred for personal assistant, Grok Bot for work.
 
 **Feedback rows:** 586 (as of 2026-12-09)
+
+_Updated 2026-12-10 vault scan (+15 rows)._
+
+**New this scan:**
+- Muse Charm: DoorDash groceries, vibe-engineering toys, drinking-buddy demos.
+- Hardware/price pushback; “do not buy” review; missing voice transcriptions.
+- Free Muse in AI stack; Muse > Dots as proactive agent; coding via Muse→Claude.
+- Comparisons vs Grok Bot (personal vs productivity) and Hermes complexity.
+
+**Feedback rows:** 601 (as of 2026-12-10)

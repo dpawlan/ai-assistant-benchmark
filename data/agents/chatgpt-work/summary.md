@@ -289,3 +289,13 @@ _Updated 2026-12-09 vault scan (+12 rows)._
 - India/pricing roundups with Grok Bot and Gemini Spark.
 
 **Feedback rows:** 167 (as of 2026-12-09)
+
+_Updated 2026-12-10 vault scan (+14 rows)._
+
+**New this scan:**
+- Dot mail addresses: setup tips, draft caution, speaking-invite forwarding.
+- Outage affecting Web ChatGPT / Work / Dots rooms; credit-burn support complaint.
+- Multi-Dot feature request; context-retention praise; polarized use cases.
+- Comparisons vs Grok Bot; Muse preferred over Dots by some.
+
+**Feedback rows:** 181 (as of 2026-12-10)

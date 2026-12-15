@@ -531,3 +531,14 @@ _Updated 2026-12-14 vault scan (+16 rows)._
 - Praise for proactive Openclaw; nostalgia that setups still run apps.
 
 **Feedback rows:** 319 (as of 2026-12-14)
+
+_Updated 2026-12-15 vault scan (+19 rows)._
+
+**New this scan:**
+- Use cases: Echo Dot→OpenClaw world build; Cloud Run deploy; house/finance/grocery automations.
+- Security notes: CVE gateway-token steal; CrowdStrike malicious-email demo.
+- Praise for still-running setups, QNX collab, Oxylabs web integration.
+- Comparisons casting Muse as an OpenClaw evolution; LTS vs stable release guidance.
+- Complaints on hypocrisy / shared problems with setups.
+
+**Feedback rows:** 338 (as of 2026-12-15)

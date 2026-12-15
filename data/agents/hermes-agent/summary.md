@@ -667,3 +667,13 @@ _Updated 2026-12-14 vault scan (+20 rows)._
 - Bug: overnight idle with Qwen 4 / default tool; gateway refresh feature request.
 
 **Feedback rows:** 503 (as of 2026-12-14)
+
+_Updated 2026-12-15 vault scan (+13 rows)._
+
+**New this scan:**
+- Android app early access; theme-plugin customization vs Claude Code/Codex.
+- Use cases: design-canvas plugin; Hermes+OpenClaw research architecture; self-solve loops.
+- Stacks with Grok Bot / Muse; cheaper local-LLM alternative to OpenAI setups.
+- Praise for $100 Hermes sub; history/tool-output size observations.
+
+**Feedback rows:** 516 (as of 2026-12-15)

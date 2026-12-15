@@ -754,3 +754,13 @@ _Updated 2026-12-14 vault scan (+15 rows)._
 - Free Muse vs paid ChatGPT Work / Gemini Spark comparison; family vs Grok Bot split.
 
 **Feedback rows:** 636 (as of 2026-12-14)
+
+_Updated 2026-12-15 vault scan (+18 rows)._
+
+**New this scan:**
+- Muse Charm unboxings and “tamagotchi” praise; morning briefs as chief of staff.
+- Hardware pushback: don’t buy / Wi-Fi drops / notes broken in TX·IL; gadget skepticism.
+- Comparisons vs Grok Bot (group chats / pricing) and OpenClaw lineage takes.
+- Desire for Charm hardware; Physical AI / in-car context commentary.
+
+**Feedback rows:** 654 (as of 2026-12-15)

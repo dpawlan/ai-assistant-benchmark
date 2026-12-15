@@ -257,3 +257,11 @@ _Updated 2026-12-14 vault scan (+3 rows)._
 - EU users still waiting; asking if Spark beats Meta Muse.
 
 **Feedback rows:** 85 (as of 2026-12-14)
+
+_Updated 2026-12-15 vault scan (+3 rows)._
+
+**New this scan:**
+- Continued EU/Germany availability asks; first-to-ship / last-to-serve frustration.
+- Wait comparisons with ChatGPT Dots rollout lag.
+
+**Feedback rows:** 88 (as of 2026-12-15)

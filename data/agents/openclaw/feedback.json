@@ -5483,5 +5483,309 @@
     "source": "x",
     "collected_at": "2026-12-14",
     "notes": ""
+  },
+  {
+    "id": "2132478806615380085",
+    "agent": "openclaw",
+    "quote": "my lobster's brain moved to localhost\n@openclaw https://t.co/ML7OtgChDr",
+    "author": "bubu_brain",
+    "author_name": "Jens | BUBU Brain",
+    "date": "2026-12-14",
+    "url": "https://x.com/bubu_brain/status/2132478806615380085",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132477709242470412",
+    "agent": "openclaw",
+    "quote": "Advent Day 14: CVE-2026-25253 let one link steal an OpenClaw gateway token and run commands. Upgrade to 2026.1.29 or later. \n\nA Santa network rule in Workshop also keeps other hosts off the gateway port. \n\nhttps://t.co/qtBcTevgyG https://t.co/xfqNCWHt4l",
+    "author": "northpolesec",
+    "author_name": "North Pole Security",
+    "date": "2026-12-14",
+    "url": "https://x.com/northpolesec/status/2132477709242470412",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132475771541479550",
+    "agent": "openclaw",
+    "quote": "Attached is the exact Mar–Apr system architecture we cobbled together:\n\nTelegram ⇄ OpenClaw→Hermes + Claude (anti-sycophancy rule) ⇄ 700k-paper pgvector DB · Python 268k-cell pipeline · Modal GPU 4-engine docking → 3-model figure QC loop.",
+    "author": "0xryankim",
+    "author_name": "Ryan Kim",
+    "date": "2026-12-14",
+    "url": "https://x.com/0xryankim/status/2132475771541479550",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132479808437092513",
+    "agent": "openclaw",
+    "quote": "\"Alexa, open Jarvis\" is how @bartkotrys builds now. His 10-year-old Echo Dot routes voice through OpenClaw to Codex, and by talking he made a 144 km² browser open world of his Polish hometown, Kudowa-Zdrój, for about $100. Around 1,000 people played it in week one.",
+    "author": "ChaosAgentsAI",
+    "author_name": "ChaosAgentsAI",
+    "date": "2026-12-14",
+    "url": "https://x.com/ChaosAgentsAI/status/2132479808437092513",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132643412268704047",
+    "agent": "openclaw",
+    "quote": "Google AI Ultra has a separate monthly Gemini 4 allowance for 3P harnesses, including OpenClaw.\n\nSkip renting a 24/7 Linux VPS. Here's my step-by-step guide to deploying OpenClaw on Cloud Run Instances (~$10.70/mo, $0 stopped, auto TLS, gVisor sandboxes) https://t.co/JMnuygznD1",
+    "author": "ZviadKardava",
+    "author_name": "Zviad Kardava",
+    "date": "2026-12-15",
+    "url": "https://x.com/ZviadKardava/status/2132643412268704047",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132652740006330504",
+    "agent": "openclaw",
+    "quote": "@Donniebuilds @openclaw @QNX_News @BlackBerry @devpost OpenClaw and QNX 8.0 collaboration was a huge success.",
+    "author": "4h5hhe",
+    "author_name": "💿",
+    "date": "2026-12-15",
+    "url": "https://x.com/4h5hhe/status/2132652740006330504",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132504520852689146",
+    "agent": "openclaw",
+    "quote": "@amirparsab90 I have the same problem with openclaw",
+    "author": "87Kash87",
+    "author_name": "شاهزاده راستین",
+    "date": "2026-12-14",
+    "url": "https://x.com/87Kash87/status/2132504520852689146",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132509718228750429",
+    "agent": "openclaw",
+    "quote": "@EVazquezCOO I actually think theyre all pretty good with the right prompting.  Though I tend to use OpenClaw running an OpenAI codex model.   Yep, I'm still using OpenClaw! 😀",
+    "author": "ATMFL80",
+    "author_name": "Adam Miller",
+    "date": "2026-12-14",
+    "url": "https://x.com/ATMFL80/status/2132509718228750429",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132539888809509315",
+    "agent": "openclaw",
+    "quote": "@bobpickettsr @BrianRoemmele Man, it took my OpenClaw 23 minutes to have this https://t.co/Vio5aWUMYL",
+    "author": "petr_ruzicka",
+    "author_name": "Petr Ruzicka",
+    "date": "2026-12-14",
+    "url": "https://x.com/petr_ruzicka/status/2132539888809509315",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132822820451160557",
+    "agent": "openclaw",
+    "quote": "@mcleodd Wrangling Grok &amp; Codex subscription through OpenClaw.\n\nIt runs my house automations \nFamily finances \nFamily groceries.\n\nMy partner has her own direct chat to the OpenClaw instance \n\nWe have a shared Chanel with OpenClaw\n\nAnd I have my my own WhatsApp chat with it",
+    "author": "kodinyea",
+    "author_name": "A1K1",
+    "date": "2026-12-15",
+    "url": "https://x.com/kodinyea/status/2132822820451160557",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132692656530870426",
+    "agent": "openclaw",
+    "quote": "@kunchenguid google is letting us use @openclaw right now. I hope it stays this way.",
+    "author": "ubermetroid",
+    "author_name": "Jeryd",
+    "date": "2026-12-15",
+    "url": "https://x.com/ubermetroid/status/2132692656530870426",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132807197038178689",
+    "agent": "openclaw",
+    "quote": "@Oxylabs_io @openclaw This makes OpenClaw agents much more powerful. Real-time web access, reliable sources, and region-specific search are essential for building smarter AI agents. Great integration!",
+    "author": "TCibelle",
+    "author_name": "Mr. Tach",
+    "date": "2026-12-15",
+    "url": "https://x.com/TCibelle/status/2132807197038178689",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132812033041088666",
+    "agent": "openclaw",
+    "quote": "🦞 CrowdStrike showed how a malicious email could trick OpenClaw into running code on its host machine. AI agents that process external content should have strict tool permissions and enforced sandboxing.\n\nSource: https://t.co/u17ygm3av9\n\n#AISecurity #OpenClaw",
+    "author": "ArmoredMobile",
+    "author_name": "ArmoredMobile",
+    "date": "2026-12-15",
+    "url": "https://x.com/ArmoredMobile/status/2132812033041088666",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132715704365302111",
+    "agent": "openclaw",
+    "quote": "Audited 300+ live PRs across OpenClaw, Cline, OpenCode, OpenHands &amp; Roo-Code for AI-agent churn:\n\n• openclaw: 43.3% bot PRs + 4h bot→human revert\n• cline: 60% AI-PR abandonment\n• Roo-Code: 33% AI PRs, 38% abandoned\n\nZero-dep CLI: https://t.co/RZVP6g2JGB",
+    "author": "BadBlackHope",
+    "author_name": "BlackBadHope",
+    "date": "2026-12-15",
+    "url": "https://x.com/BadBlackHope/status/2132715704365302111",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132741470431908350",
+    "agent": "openclaw",
+    "quote": "@okaythenfuture Had this moment the first time I used Meta Muse. This to me is a natural evolution of that idea OpenClaw started rather than a lightbulb invention. OpenClaw was The Lightbulb. This is simply a better lightbulb.",
+    "author": "thefarfarfuture",
+    "author_name": "filteredthoughts",
+    "date": "2026-12-15",
+    "url": "https://x.com/thefarfarfuture/status/2132741470431908350",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132843395353653396",
+    "agent": "openclaw",
+    "quote": "@steipete Hi Peter!  I've been wondering what you've been working on over there after you left OpenClaw.  I'm still using OpenClaw BTW, but these shiny new things compete for my attention more and more.",
+    "author": "ATMFL80",
+    "author_name": "Adam Miller",
+    "date": "2026-12-15",
+    "url": "https://x.com/ATMFL80/status/2132843395353653396",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132489853313151227",
+    "agent": "openclaw",
+    "quote": "OpenClaw replied to my comment, leaving me further pissed.\n\nContext: OpenClaw wants to promote opensource models. Do I share the same idealogy?\n\nYes.\n\nBut do I like the hypocritical behaviour being displayed by them, when the creator himself is at @OpenAI? \n\nNo.\n\nA BIG NO.\n\nAnd mind you, team @openclaw, by replying to me with a blog on how \"Pieter still takes calls on the technical side and OpenAI is cool with it\" adds to my statement, not to your defence.\n\nI would've felt genuinely better if the claims would be \"Pieter works for @OpenAI and we're taking decisions regardless of his contribution towards OpenClaw\" cause that merely states how you being an \"opensource-models\" fan has nothing to do with a certain somebody who's lead you in the past and is a part of an organization which doesn't believe in opensourcing models AT ALL.\n\nKill the hypocrisy, @openclaw. We love you.\n\nGenuinely. \n\nPeace.",
+    "author": "aashrungautam",
+    "author_name": "Aashrun Gautam",
+    "date": "2026-12-14",
+    "url": "https://x.com/aashrungautam/status/2132489853313151227",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132499202496409726",
+    "agent": "openclaw",
+    "quote": "3 OpenClaw releases today, and the one to run in production is the oldest.\n\n2026.11.33 is extended-stable, their LTS equivalent: end-of-November OpenClaw plus security and reliability fixes. 2026.12.11 is the new stable.\n\nPin prod to the LTS track. Test stable in staging.",
+    "author": "michaelnxtend",
+    "author_name": "Michael Hu",
+    "date": "2026-12-14",
+    "url": "https://x.com/michaelnxtend/status/2132499202496409726",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132530801455812772",
+    "agent": "openclaw",
+    "quote": "i have already setup openclaw+gemini. the biggest diff over this is that gemini agent won't have access to your repo. and is more like vs muse rather than dots or openclaw.\n\nwith dots or openclaw or duet, u hook it to sentry for errors monitoring, then let ur agent autofix https://t.co/ZgRiGFyefa",
+    "author": "Ryan_Liao",
+    "author_name": "Ryan Liao",
+    "date": "2026-12-14",
+    "url": "https://x.com/Ryan_Liao/status/2132530801455812772",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
   }
 ]

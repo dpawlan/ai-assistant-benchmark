@@ -278,3 +278,14 @@ _Updated 2026-12-08 vault scan (+12 rows)._
 - Gemini Spark crowned "king" over Dots and Muse.
 
 **Feedback rows:** 155 (as of 2026-12-08)
+
+_Updated 2026-12-09 vault scan (+12 rows)._
+
+**New this scan:**
+- Dots perceived faster; “best thing ever” / marvel praise.
+- “Most useless” complaint; stopped-working bug reports.
+- Own email addresses for Dots (MacRumors); EU availability notes.
+- Comparisons vs Grok Bot; everyday-task preference for Dots.
+- India/pricing roundups with Grok Bot and Gemini Spark.
+
+**Feedback rows:** 167 (as of 2026-12-09)

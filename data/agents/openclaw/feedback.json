@@ -4715,5 +4715,165 @@
     "source": "x",
     "collected_at": "2026-12-08",
     "notes": ""
+  },
+  {
+    "id": "2130527151183303166",
+    "agent": "openclaw",
+    "quote": "@trevin They hire the openclaw founder and basically have the worst agent. Openclaw at launch was better.",
+    "author": "NCSoft97",
+    "author_name": "Joe Smith",
+    "date": "2026-12-09",
+    "url": "https://x.com/NCSoft97/status/2130527151183303166",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130608092920393820",
+    "agent": "openclaw",
+    "quote": "@vernons Not alone. I run openclaw with GPT and Grok next to Antigravity, and the harness keeps taking over jobs I used to hand to the agent. I mostly use openclaw for sentimental unhealty relationship reasons",
+    "author": "moisttimber",
+    "author_name": "Moist Timber",
+    "date": "2026-12-09",
+    "url": "https://x.com/moisttimber/status/2130608092920393820",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130666590798827809",
+    "agent": "openclaw",
+    "quote": "Is anyone building Openclaw (as in self hostable) but with the taste and polish of a product company? \n\nThe potential of Openclaw is huge but there are papercuts absolutely everywhere, everything is half baked and broken, even 1 year in 🥲",
+    "author": "fuolpit",
+    "author_name": "Stan",
+    "date": "2026-12-09",
+    "url": "https://x.com/fuolpit/status/2130666590798827809",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130342697844212139",
+    "agent": "openclaw",
+    "quote": "Automated SSH brute-force bots are now specifically targeting Linux accounts named 'openclaw' and 'claude' — usernames that show up in common AI agent deployment guides. If you self-host OpenClaw and followed a tutorial that used one of these default account names, you're a predictable target. Use a non-default username and harden SSH access.",
+    "author": "theagenticdaily",
+    "author_name": "The Agentic Daily",
+    "date": "2026-12-08",
+    "url": "https://x.com/theagenticdaily/status/2130342697844212139",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130505008949198912",
+    "agent": "openclaw",
+    "quote": "anyone still using openclaw, or has it gone quiet?",
+    "author": "KleePayAI",
+    "author_name": "Klee Kat",
+    "date": "2026-12-09",
+    "url": "https://x.com/KleePayAI/status/2130505008949198912",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130504960945111385",
+    "agent": "openclaw",
+    "quote": "OpenClaw now has Instant Rewind ⏪\n\nRewind on a 𝟻𝟽,𝟷𝟺𝟺-message chat used to take 𝟾𝟶s. Now it takes 𝟶.𝟸s.\n\n→ ~𝟺𝟶𝟶× faster\n→ Zero copy\n\nGoing after every single slow path in OpenClaw 🔪",
+    "author": "obviyus",
+    "author_name": "Ayaan Zaidi",
+    "date": "2026-12-09",
+    "url": "https://x.com/obviyus/status/2130504960945111385",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130303967578255454",
+    "agent": "openclaw",
+    "quote": "the downfall of openclaw needs to be studied.",
+    "author": "Sayyidalijufri",
+    "author_name": "sayyid ali",
+    "date": "2026-12-08",
+    "url": "https://x.com/Sayyidalijufri/status/2130303967578255454",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130313457052655873",
+    "agent": "openclaw",
+    "quote": "If you put safety rules in AGENTS.md, your coding agent may still break them while the rule sits in its context.\n\nResearchers at Hanyang University tested this in OpenClaw, where tool calls run on real repositories, over 1,138 paired runs with gpt-oss-120b.\n\nA rule in AGENTS.md was broken in 38% of runs. A rule stated earlier in the chat, about 27.4k tokens back, was broken in 33% of runs. The same rule, restated just before the task, was broken in under 2% of runs.\n\nCompaction made it worse. Violations rose to 49% and then 84%, close to the 90% seen with no rule at all. In several runs, the agent restated the rule and then broke it.\n\nThe authors release Chaperone, a 4B model that labels each proposed tool call ALLOW, ASK, or BLOCK outside the agent's conversation. In a paired test, it cut violating runs from 11 to 2 out of 20.\n\nhttps://t.co/KvkURoLF5O\n\nChat with Paper:",
+    "author": "dair_ai",
+    "author_name": "DAIR.AI",
+    "date": "2026-12-08",
+    "url": "https://x.com/dair_ai/status/2130313457052655873",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130310827123130655",
+    "agent": "openclaw",
+    "quote": "@HermesWatcher Works great across Hermes and Grok Bot. OpenClaw now ships with a native LLM Wiki so using that there. Not using it at present with Orca",
+    "author": "MichaelGannotti",
+    "author_name": "Mike Gannotti 🔳",
+    "date": "2026-12-08",
+    "url": "https://x.com/MichaelGannotti/status/2130310827123130655",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
+  },
+  {
+    "id": "2130674692042473826",
+    "agent": "openclaw",
+    "quote": "@karatademada Must admit I haven't tried the other agents out there now. Grok Bot has been great for me, but is there value in Muse or others as well? I really struggled with OpenClaw and Hermes and when Grok Bot came along, I dropped them like a hot potato.",
+    "author": "PaulHPowell13",
+    "author_name": "Paul Powell",
+    "date": "2026-12-09",
+    "url": "https://x.com/PaulHPowell13/status/2130674692042473826",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-09",
+    "notes": ""
   }
 ]

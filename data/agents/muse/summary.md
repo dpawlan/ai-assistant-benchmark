@@ -713,3 +713,14 @@ _Updated 2026-12-08 vault scan (+16 rows)._
 - EU availability alongside ChatGPT Dots; Gemini Spark comparison.
 
 **Feedback rows:** 566 (as of 2026-12-08)
+
+_Updated 2026-12-09 vault scan (+20 rows)._
+
+**New this scan:**
+- Muse Charm DoorDash/Chipotle voice ordering; dry-cleaning marketing use case.
+- Hardware friction: slippery Charm, broken lanyard; setup Wi-Fi/BT failure fix.
+- Free Muse vs paid Grok Bot / Charm value debate; EU free since Dec 7.
+- Sub-agent side chats on Muse power plan; pocket wearable requests for Grok Bot.
+- Muse preferred for personal assistant, Grok Bot for work.
+
+**Feedback rows:** 586 (as of 2026-12-09)

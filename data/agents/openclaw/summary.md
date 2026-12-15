@@ -491,3 +491,14 @@ _Updated 2026-12-08 vault scan (+12 rows)._
 - Grok Bot users "can't imagine going back" to OpenClaw.
 
 **Feedback rows:** 271 (as of 2026-12-08)
+
+_Updated 2026-12-09 vault scan (+10 rows)._
+
+**New this scan:**
+- Instant Rewind ~400× faster on long chats.
+- Papercuts / half-baked complaints; “downfall” commentary.
+- SSH brute-force targeting default `openclaw` usernames.
+- AGENTS.md safety-rule violation research on OpenClaw.
+- Still-in-use setups with GPT/Grok; LLM Wiki across Hermes/Grok Bot.
+
+**Feedback rows:** 281 (as of 2026-12-09)

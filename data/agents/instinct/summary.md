@@ -445,3 +445,10 @@ _Updated 2026-12-07 vault scan (+1 row)._
 - Free tier mention as alternative to paid subscriptions.
 
 **Feedback rows:** 370 (as of 2026-12-07)
+
+_Updated 2026-12-14 vault scan (+1 row)._
+
+**New this scan:**
+- Meta cuts Instinct WhatsApp in India and the US; stays on elsewhere.
+
+**Feedback rows:** 371 (as of 2026-12-14)

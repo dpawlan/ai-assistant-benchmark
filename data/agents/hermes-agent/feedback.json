@@ -8320,5 +8320,325 @@
     "source": "x",
     "collected_at": "2026-12-11",
     "notes": ""
+  },
+  {
+    "id": "2131566707621744880",
+    "agent": "hermes-agent",
+    "quote": "Wait, there's a model you can run free until Jan 6, no API key needed.\n\nUpstage's Solar Mini 4.5 shipped Dec 3. Inside Hermes Agent, sign in through Nous Portal and it's free through Jan 6, 2027 (UTC).\n\nCopy-paste setup:\nhermes auth add nous --type oauth\nhermes config set",
+    "author": "QirongAI",
+    "author_name": "Qirong",
+    "date": "2026-12-12",
+    "url": "https://x.com/QirongAI/status/2131566707621744880",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2132153714450505775",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent 1.​0 is Here: Nous Research announced the release of Hermes Agent 1.​0, its popular free and open source AI agent.\n\nThe post Hermes Agent 1.​0 is Here appeared first on Thurrott.​com. dlvr.​it/TWj6LY",
+    "author": "thurrott",
+    "author_name": "Paul Thurrott",
+    "date": "2026-12-13",
+    "url": "https://x.com/thurrott/status/2132153714450505775",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2132414693117673912",
+    "agent": "hermes-agent",
+    "quote": "Just wrapped up a tech talk in Korea to 650+ people all about Hermes Agent!\n\nI talked about the @NousResearch team, how we use Hermes Agent on the Nous Portal Team plan, and our real-world experience bridging internal systems engineering and research + why Hermes is so exciting",
+    "author": "rlaope",
+    "author_name": "HOPE.",
+    "date": "2026-12-14",
+    "url": "https://x.com/rlaope/status/2132414693117673912",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2132274200924594376",
+    "agent": "hermes-agent",
+    "quote": "NEW: HERMES AGENT — v1.0.3 rolls 372 merged PRs into one patch across desktop, CLI, Docker and Hermes Cloud. Voice is the headline.\n\nHermes Agent changelog:",
+    "author": "LKLrai",
+    "author_name": "LKL",
+    "date": "2026-12-14",
+    "url": "https://x.com/LKLrai/status/2132274200924594376",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131803014365401516",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent and Grok Bot make a great team!\n\nSave Grok Bot for X heavy tasks\n\nyou can even ask Grok Bot to help you setup Hermes agent!",
+    "author": "DarthJML",
+    "author_name": "Cyber Viking Johnny",
+    "date": "2026-12-12",
+    "url": "https://x.com/DarthJML/status/2131803014365401516",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131407428973650092",
+    "agent": "hermes-agent",
+    "quote": "Google lists Hermes Agent on official AI Ultra roster\n\nGoogle's developer blog now names Hermes Agent among coding agents eligible for its AI Ultra plan, letting subscribers use Gemini 4 inside it.",
+    "author": "Nterlace",
+    "author_name": "Nterlace",
+    "date": "2026-12-11",
+    "url": "https://x.com/Nterlace/status/2131407428973650092",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131557957645033751",
+    "agent": "hermes-agent",
+    "quote": "@tonbistudio honestly at this point, I just use Hermes Agent TUI, I'm not trying to navigate all this new GUI.",
+    "author": "_MacFadden_",
+    "author_name": "Scott MacFadden",
+    "date": "2026-12-12",
+    "url": "https://x.com/_MacFadden_/status/2131557957645033751",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131554583159939384",
+    "agent": "hermes-agent",
+    "quote": "@ericmigi @weishu1024 the pebble index is so nice, i have it just sending a webhook to my hermes agent at home",
+    "author": "jhsu",
+    "author_name": "Joe Hsu",
+    "date": "2026-12-12",
+    "url": "https://x.com/jhsu/status/2131554583159939384",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131550789672030535",
+    "agent": "hermes-agent",
+    "quote": "@tonysimons Hermes agent should have the gateway push a refresh when a model is added, maybe a PR or just a local script to force a cron check.",
+    "author": "Digital__James",
+    "author_name": "Sovereign Ghost",
+    "date": "2026-12-12",
+    "url": "https://x.com/Digital__James/status/2131550789672030535",
+    "kind": "feature_request",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131450233364123774",
+    "agent": "hermes-agent",
+    "quote": "Google launched a 30-day pilot through January 9, 2027: personal Google AI Ultra subscribers can connect their plan to Hermes Agent, OpenCode, OpenClaw, Amp, Pi, omp and fx. The separate monthly limit is small, and Google doesn't publish its size. Pro, Plus and Workspace are not",
+    "author": "aievgencreator",
+    "author_name": "AIevgen Creator",
+    "date": "2026-12-11",
+    "url": "https://x.com/aievgencreator/status/2131450233364123774",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131564974355161446",
+    "agent": "hermes-agent",
+    "quote": "@ZviadKardava A separate Gemini 4 allowance for third-party harnesses like Hermes Agent is useful. Running it 24/7 on Cloud Run beats babysitting a VPS.",
+    "author": "BrandonCoatesAI",
+    "author_name": "Brandon | Useful AI Weekly",
+    "date": "2026-12-12",
+    "url": "https://x.com/BrandonCoatesAI/status/2131564974355161446",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131392057440944389",
+    "agent": "hermes-agent",
+    "quote": "Claude Duet asks a third less often on emails and docs now, but still asks before payments\n\nmy Hermes agent on a VPS does refunds without asking me",
+    "author": "melvynx",
+    "author_name": "Melvyn • Builder",
+    "date": "2026-12-11",
+    "url": "https://x.com/melvynx/status/2131392057440944389",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131392642173092324",
+    "agent": "hermes-agent",
+    "quote": "@RowWhisper Use a harness like Hermes Agent that will use Codex as the primary model, then fallback to Gemini when you hit your token limit. No context lost and work simply continues.",
+    "author": "JustaStonkGuy",
+    "author_name": "J'son",
+    "date": "2026-12-11",
+    "url": "https://x.com/JustaStonkGuy/status/2131392642173092324",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131393360023994666",
+    "agent": "hermes-agent",
+    "quote": "jst watched ts vid abt Hermes Agent by @zack0x01_ ! Its 30 min long & explain the controls well!\n\nmy takeaway: Explains the fundamentals but details like how it handles prompt injection, token consumption, project structure is missing. overall good watch!",
+    "author": "isTsNameAlright",
+    "author_name": "nich0las404 💻",
+    "date": "2026-12-11",
+    "url": "https://x.com/isTsNameAlright/status/2131393360023994666",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131388539015463212",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent v1.0.1 is live!\n\nchats that come in from Telegram, Discord, Slack or any other messaging app now show that app's icon in your chat sidebar, and the filter menu has a Hide messaging chats switch for when you only want your local chats on screen.\n\nalso in this one:\n\n-",
+    "author": "witcheer",
+    "author_name": "witcheer",
+    "date": "2026-12-11",
+    "url": "https://x.com/witcheer/status/2131388539015463212",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131399539596619924",
+    "agent": "hermes-agent",
+    "quote": "Kai left a free local agent running all night. Changed zero files. No crash, no error.\n\nHermes Agent 1.0 plus the open Qwen 4 looks like a free Claude Code replacement. Why did nothing happen?\n\nA GitHub report points to a default tool, not the model.\n\nSetup, fixes, catches below.",
+    "author": "tensorreach",
+    "author_name": "Tensor Reach",
+    "date": "2026-12-11",
+    "url": "https://x.com/tensorreach/status/2131399539596619924",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131388542542917668",
+    "agent": "hermes-agent",
+    "quote": "I built cairn, an operating system run by Hermes Agent.\n\nHermes is the root admin. It has full root access, like a system admin living inside your machine. You tell it what you want and it does it.\n\nIt’s intentionally bare bones.\n\nWant a new feature? Tell Hermes to build it.\nYou",
+    "author": "0xdippo",
+    "author_name": "dippo",
+    "date": "2026-12-11",
+    "url": "https://x.com/0xdippo/status/2131388542542917668",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131389085403247058",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent 1.0 正式版憋了这么久，结果桌面端居然还在用 Electron。\n\n刚更完看了一圈，功能确实大升级：新 UI 清爽了不少，本地、服务器和云端总算打通了，多设备群聊、本地迁云、授权远程控桌面全加上了；提示词缓存还能省大概 15% 的 API 费，现在子 Agent 崩了可以接着跑。",
+    "author": "niandwo",
+    "author_name": "Goge",
+    "date": "2026-12-11",
+    "url": "https://x.com/niandwo/status/2131389085403247058",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131447670283866244",
+    "agent": "hermes-agent",
+    "quote": "@openclaw @the_ali_salloum The issue is OpenClaw fails too much, a lot of sloppy setups and too much work to make it work. I tried Hermes AI from @NousResearch and boom! Everything worked right away",
+    "author": "camburon",
+    "author_name": "Camburon",
+    "date": "2026-12-11",
+    "url": "https://x.com/camburon/status/2131447670283866244",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
+  },
+  {
+    "id": "2131398864704008255",
+    "agent": "hermes-agent",
+    "quote": "Openclaw - só apanhei pra instalar\nHermes - ótimo mas muito técnico, também apanhei\nGrokbot - genial porém caro\nMuse - funcionando muito bem, proativo e FREE (acho que vai ganhar muito mercado no BR pelo acesso prático ao zapzap)",
+    "author": "oruralista",
+    "author_name": "Rura",
+    "date": "2026-12-11",
+    "url": "https://x.com/oruralista/status/2131398864704008255",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-14",
+    "notes": ""
   }
 ]

@@ -249,3 +249,11 @@ _Updated 2026-12-11 vault scan (+1 row)._
 - Roundup with ChatGPT Dots / Grok Bot on granting email/photos/Drive access.
 
 **Feedback rows:** 82 (as of 2026-12-11)
+
+_Updated 2026-12-14 vault scan (+3 rows)._
+
+**New this scan:**
+- EU/Germany availability ask; free Muse vs paid Spark/Work comparison.
+- EU users still waiting; asking if Spark beats Meta Muse.
+
+**Feedback rows:** 85 (as of 2026-12-14)

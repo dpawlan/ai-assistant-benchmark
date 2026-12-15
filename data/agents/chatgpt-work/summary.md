@@ -309,3 +309,13 @@ _Updated 2026-12-11 vault scan (+9 rows)._
 - Jarvis praise; cancelled Dots for free Muse stack.
 
 **Feedback rows:** 190 (as of 2026-12-11)
+
+_Updated 2026-12-14 vault scan (+14 rows)._
+
+**New this scan:**
+- Dots on Plus; 1Password sign-in + US wallet checkout notes.
+- Latency / usage-limit / credit-burn complaints; Work vs Codex role split.
+- Use case: Mundlak–Chamberlain spec via ChatGPT Work; Openclaw+Dots stacks.
+- Praise that Dots already changes the game; staying with ChatGPT stack.
+
+**Feedback rows:** 204 (as of 2026-12-14)

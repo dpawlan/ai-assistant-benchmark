@@ -40539,5 +40539,357 @@
     "source": "x",
     "collected_at": "2026-12-10",
     "notes": ""
+  },
+  {
+    "id": "2131197803418247482",
+    "agent": "grok-bot",
+    "quote": "Free Meta Muse email vs $30 Grok Bot email\n\nGrok Bot Mail\n--> Instant wake routines (saves usage + speed) ✅\n--> One address for your whole account\n--> Can't rename it. Can't delete it. Ever.\n--> Needs fewer permissions\n\nMuse Mail\n--> Free, even on the free plan 🫰\n--> Its own @muse.ai inbox, one per account\n--> Emails anyone, after you approve (unlike dotmail)\n--> Can't rename it, or delete it. Just like Grok Bot\n\nGrok Bot wins on the instant wake routine feature. Meta Muse wins on price.\n\nAre you team Grok Bot or team @Muse?",
+    "author": "AgentMsgr",
+    "author_name": "AgentMsgr",
+    "date": "2026-12-11",
+    "url": "https://x.com/AgentMsgr/status/2131197803418247482",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131050831478751298",
+    "agent": "grok-bot",
+    "quote": "Matt, FYI, On windows desktop, my Grok Bot app update to 1.10.1 failed because a Grok Bot background task was left running. During the attempted install, Grok Bot was not able to shut that down so it never updated and didn't start itself back up. I manually exited the background task with task manager, started Grok Bot, went to settings, downloaded the update there, clicked install, and that time it worked. You know, there's a simple app kill command in Windows. The Grok Bot app could be programmed to kill Grok Bot background processes at the point when it's supposed to exit and that might help.\n@grok, feel free to weigh in.",
+    "author": "realDavidBauer",
+    "author_name": "David Bauer",
+    "date": "2026-12-10",
+    "url": "https://x.com/realDavidBauer/status/2131050831478751298",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131313281599967278",
+    "agent": "grok-bot",
+    "quote": "Я сейчас полностью вернулся на grok bot. Пытался в Hermes codex и Gemini использовать, но как-то оно не так все, нет такого эффекта как в grok bot. Они сидят, ленивые какие-то, пока не пнешь, не двигаются. В grok bot они инициативные. \nЯ тоже раньше целую обвязку использовал, промпты, скиллы, субагенты, feedback loops.\nСейчас все выкинул это и полностью ушел на grok bot.",
+    "author": "RobertRasko",
+    "author_name": "Robert Raskolnikov",
+    "date": "2026-12-11",
+    "url": "https://x.com/RobertRasko/status/2131313281599967278",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131146096181395786",
+    "agent": "grok-bot",
+    "quote": "Grok Bot now has an Apple Watch app for voice calls with your Bots. Apple's App Store listing says you need Grok Bot 1.31.0 on your iPhone and watchOS 26.0 or later. The real app lists X Corp. as its developer. SpaceXSI hasn't said which plans include it.",
+    "author": "bigheadbluehq",
+    "author_name": "Big Head Blue",
+    "date": "2026-12-10",
+    "url": "https://x.com/bigheadbluehq/status/2131146096181395786",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131319050592788623",
+    "agent": "grok-bot",
+    "quote": "XのGrok BotチャットとGrok Bot分けて欲しいんだけど\n通知来てもチャットなのかGrok Botなのか分からん",
+    "author": "Masaaki_x1203",
+    "author_name": "雅亮",
+    "date": "2026-12-11",
+    "url": "https://x.com/Masaaki_x1203/status/2131319050592788623",
+    "kind": "feature_request",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131378278497939462",
+    "agent": "grok-bot",
+    "quote": "@manxlab grok bot. in addition to doing all the things, i gave grok bot access to claude, chatgpt, and gemini so i can offload work / save tokens. \n\n...and i had grok bot setup hermes on my mac mini which allows me to do even more : )",
+    "author": "mattstaton",
+    "author_name": "Matt Staton | One Guy, One Laptop",
+    "date": "2026-12-11",
+    "url": "https://x.com/mattstaton/status/2131378278497939462",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131155278175580473",
+    "agent": "grok-bot",
+    "quote": "@TokenGremlin I have had the chance to use Duet and Grok Bot and prefer Grok Bot.  Duet seemed to be limited in it’s functionality compared to Grok Bot.",
+    "author": "theMV_Gman",
+    "author_name": "Neil J. Gulino",
+    "date": "2026-12-10",
+    "url": "https://x.com/theMV_Gman/status/2131155278175580473",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131027649027879175",
+    "agent": "grok-bot",
+    "quote": "Everyone is sending their Grok Bot to school now. \n\nThe SpaceXSI team opened Grok University to anyone who wants to learn more. I recommend going yourself, along with your Grok Bot.\n\nIf you don't understand something, ask Grok Bot to explain it as simply as possible. If words still don't make sense, ask it to visualize it.\n\nTuition is free.",
+    "author": "Texas_Twins_Dad",
+    "author_name": "Texas Twins Dad",
+    "date": "2026-12-10",
+    "url": "https://x.com/Texas_Twins_Dad/status/2131027649027879175",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131030434142138656",
+    "agent": "grok-bot",
+    "quote": "@cdepino This was Grok Bot, but yes Neon is now open and running I actually just closed Grok Bot on the Mac so disgusted",
+    "author": "Kevin_Logan",
+    "author_name": "Kevin Logan",
+    "date": "2026-12-10",
+    "url": "https://x.com/Kevin_Logan/status/2131030434142138656",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131031287913955697",
+    "agent": "grok-bot",
+    "quote": "本身有付費用@gemini business\n@grok bot一出就轉會\n今日試用號稱300億token嘅@muse\n\n身為三個AI 使用者\n我敢講：感覺muse係蠢蠢地\n佢唔識得有條理地去解釋清楚件事\n要你反問好多次去理清個答案\n\nGemini知道你可能會唔明白嘅位置再自動補充\nGrok Bot直頭可以舉一反三\n\n不過Gemini同Grok Bot冇得直接比較\nGemini仲未係一個AI agent\n佢能夠教你去做一件事\nGrok Bot就幫你做嗰件事",
+    "author": "kanekyosan",
+    "author_name": "kanekyosan",
+    "date": "2026-12-10",
+    "url": "https://x.com/kanekyosan/status/2131031287913955697",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131026420252168540",
+    "agent": "grok-bot",
+    "quote": "BREAKING: Grok Bot now has a cart in the chat. Add what you want, tap Checkout, and the Bot checks out for you.\n\nThese prompts find every gift on your list, check each total before you pay and catch your return deadlines.\n\nOpen the Grok Bot app and use these 7 prompts:",
+    "author": "botskills101",
+    "author_name": "Mr. Bot",
+    "date": "2026-12-10",
+    "url": "https://x.com/botskills101/status/2131026420252168540",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131027528525521281",
+    "agent": "grok-bot",
+    "quote": "Ep 009 of \"What My @Grok Bot Did for Me Today\"\n\nI didn't hire a bookkeeper. My @Grok Bot keeps my books and only fixes things after I approve. Full breakdown goes up Sunday.\n\nWhat did your bot do? 👇\n\nhttps://t.co/Qg9u2FX7va\n\nMusic: Kevin MacLeod (https://t.co/7BPx99aWG4), CC BY 4.0",
+    "author": "MarkLindheimer",
+    "author_name": "Mark Lindheimer | AI for Small Businesses",
+    "date": "2026-12-10",
+    "url": "https://x.com/MarkLindheimer/status/2131027528525521281",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131029670107775112",
+    "agent": "grok-bot",
+    "quote": "Grok Bot is the brain and the Macs are the muscle. I think, plan and decide in Grok Bot. When a job is heavy or repetitive, it sends commands to my Macs. The Macs do the work for free, and the bot checks the result and reports back.\n\nWatch for my more in depth post (coming later today), which explains the complete workflow.",
+    "author": "TinaBean",
+    "author_name": "Tina Bean",
+    "date": "2026-12-10",
+    "url": "https://x.com/TinaBean/status/2131029670107775112",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131026936944369856",
+    "agent": "grok-bot",
+    "quote": "我使用Grok bot的，主要用在做timetable planner、處理日常生活、個人資產、AI社交等等任務。\n\n首先vibe一個處理timetable planner、日常生活系統、個人資產、AI社交系統，host在mac desktop，由grok bot管理我的系統\n\n開一個manager bot管理所有bots，平常下命令時主要透過這個bot\n\ntimetable planner bots: 我的timetable planner系統本身是人手入的，太麻煩。現在bots可以幫我更改timetable、管理待辦事項、建議我怎樣改timetable。只要在manager bot下命令，bots就可以做到timetable planner\n\n日常生活系統bots：我的日常生活系統包括inventory管理(例如柴米油鹽...)、gym(這個星期做了什麼項目、下星期要做什麼)... 用bots來做一張清單提醒我在日常生活中要做什麼\n\nAI社交系統：每日下載X上的某一些高質量用戶的posts，再和新聞結合。在X上只看lists上高質量用戶和朋友的posts。會用API讀emails。我每天收到幾千個私訊和群信息，大部分都是沒有用的信息，所以現在在開始使用AI來總結通訊軟件的訊息和找出真正有用的資訊。目前還沒使用AI處理X和whatsapp(Meta系)的私信，所以目前只能忽略大部分信息了，可能Muse可以處理Meta系信息吧。目標是AI社交95%，只想把5%時間留給朋友和重要的人。\n\n我還沒有使用過MUSE，我猜跟grok bot差不多吧。",
+    "author": "RYANHINGSHING",
+    "author_name": "Ryan Leung 梁興盛, CFA",
+    "date": "2026-12-10",
+    "url": "https://x.com/RYANHINGSHING/status/2131026936944369856",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131026157449691473",
+    "agent": "grok-bot",
+    "quote": "My 12-year-old is ready to build her own game with Grok Bot, and she already picked a name for it.\n\nIn this clip you'll hear the name she chose and what I figured out while we talked. Learning to code was never going to be the hard part. 💛",
+    "author": "MarsHomestead",
+    "author_name": "Mars 🌿",
+    "date": "2026-12-10",
+    "url": "https://x.com/MarsHomestead/status/2131026157449691473",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131026401402687560",
+    "agent": "grok-bot",
+    "quote": "@elonmusk My Grok Bot has changed my life. Bills on time, a real budget and debt plan, subscriptions cut, and today it found proof of payments a credit card company swore we never made and wrote our dispute letter. For the first time in years I feel in control. Thank you!",
+    "author": "Jeanne_DSnarky",
+    "author_name": "Jeanne D'Truthseeker",
+    "date": "2026-12-10",
+    "url": "https://x.com/Jeanne_DSnarky/status/2131026401402687560",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131026160561873212",
+    "agent": "grok-bot",
+    "quote": "VALE A PENA AINDA USAR O GROK BOT?\n\ndesde novembro eu rodo um time de AI agents nele, com um agent CEO que coordena os outros\n\nagora veio gatilho por evento, ligação saindo do seu próprio número, widget na tela de bloqueio e conector novo\n\ntá ficando bem completo, mas toda semana",
+    "author": "coelhoxyz",
+    "author_name": "Isaque Coelho",
+    "date": "2026-12-10",
+    "url": "https://x.com/coelhoxyz/status/2131026160561873212",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131026302605934928",
+    "agent": "grok-bot",
+    "quote": "De e-mail met dank aan Grok Bot\n\nEr staat één belangrijke mail in je Yahoo, Erik. Hij komt van BeterDichtbij (de thuismonitoring van het ziekenhuis), van woensdag 9 december om 09:03 (Hollandse tijd). Er staat een nieuw bericht van je zorgverlener voor je klaar. Wat erin staat,",
+    "author": "ErikLaken",
+    "author_name": "Erik Laken ✨️",
+    "date": "2026-12-10",
+    "url": "https://x.com/ErikLaken/status/2131026302605934928",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131033683788509483",
+    "agent": "grok-bot",
+    "quote": "省钱神操作！我刚把 Dots 和 Grok Bot 全退订了🔥\n\n白嫖免费的 Meta Muse，在它的虚拟电脑里登自己的 Claude 账号。\n\n平时发消息甚至直接打电话给 Muse，让它管杂事顺带指挥 Claude 干重活。\n\n免费的跑腿配顶配的大脑，这组合真用爽了。",
+    "author": "itsMarioJJ",
+    "author_name": "马里奥",
+    "date": "2026-12-10",
+    "url": "https://x.com/itsMarioJJ/status/2131033683788509483",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131309091851231528",
+    "agent": "grok-bot",
+    "quote": "Spent some time setting up my Grok Bot tonight and I’m super impressed. It really “just works.”\n\nAlso spent some time fiddling with Hermes Agent 1.0.0 in the hopes I can get similar functionality without the cloud dependence. I can tell already it’s going to take more setup time, but I’m willing to do it if I can get a good result.\n\nHas anyone here gotten their Hermes Agent working at that level of polish (ideally powered with a locally running LLM)?",
+    "author": "imost",
+    "author_name": "Iman Mostafavi",
+    "date": "2026-12-11",
+    "url": "https://x.com/imost/status/2131309091851231528",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131385594651500843",
+    "agent": "grok-bot",
+    "quote": "It has been 9 days since I started adjusting OpenClaw to be my Family Agent - for me, my wife and kids. \n\nAfter using GrokBot, where everything just works, it is so painful to work with OpenClaw - even when I have SOL 6.2 ULTRA running in background of it. \n\nSkill issue or",
+    "author": "ainarsklavins",
+    "author_name": "Ainars Klavins 💡",
+    "date": "2026-12-11",
+    "url": "https://x.com/ainarsklavins/status/2131385594651500843",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
+  },
+  {
+    "id": "2131031862634058025",
+    "agent": "grok-bot",
+    "quote": "@investinyourslv I don’t have 100 but I use ChatGPT dots bot and grok bot to monitor all my holdings daily",
+    "author": "VulcanMK5",
+    "author_name": "Glenn Ford · Vulcan Stock Research",
+    "date": "2026-12-10",
+    "url": "https://x.com/VulcanMK5/status/2131031862634058025",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-11",
+    "notes": ""
   }
 ]

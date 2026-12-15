@@ -853,3 +853,13 @@ _Updated 2026-12-10 vault scan (+27 rows)._
 - Comparisons vs Gemini Minis, Hermes cost, Muse personal vs productivity.
 
 **Feedback rows:** 1866 (as of 2026-12-10)
+
+_Updated 2026-12-11 vault scan (+22 rows)._
+
+**New this scan:**
+- Email/mail comparison vs Muse; Apple Watch voice-call app; Grok University.
+- Windows desktop update bug; X-chat vs Grok Bot notification split request.
+- Use cases: shopping cart checkout, bookkeeping, Mac muscle offload, life systems, kid game build, bills/budget.
+- Comparisons vs Hermes (proactive), Duet, Muse/Gemini; praise for life-changing money ops.
+
+**Feedback rows:** 1888 (as of 2026-12-11)

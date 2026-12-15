@@ -511,3 +511,13 @@ _Updated 2026-12-10 vault scan (+7 rows)._
 - Connected OpenClaw + Hermes VPS/Desktop setups; npm advisory concentration note.
 
 **Feedback rows:** 288 (as of 2026-12-10)
+
+_Updated 2026-12-11 vault scan (+15 rows)._
+
+**New this scan:**
+- Android floater TTS while driving; Windows commercial-dev feature requests.
+- Painful Family Agent setup vs Grok Bot; Qwen4/Ollama stall bug.
+- Comparisons: Muse as hosted OpenClaw; commercial clones (Duet/Grok/Dots/Muse); Hermes install lock threat.
+- Cooling interest in CN circle; still-fan praise; Google Ultra quota news.
+
+**Feedback rows:** 303 (as of 2026-12-11)

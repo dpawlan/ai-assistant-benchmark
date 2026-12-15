@@ -647,3 +647,13 @@ _Updated 2026-12-10 vault scan (+8 rows)._
 - Multi-VPS + Desktop connections alongside OpenClaw.
 
 **Feedback rows:** 467 (as of 2026-12-10)
+
+_Updated 2026-12-11 vault scan (+16 rows)._
+
+**New this scan:**
+- Mobile home-screen widget; group-chat walk-away jobs; math prover plugin.
+- Gmail cleanup to one open ticket; Gemini Carbon / Claude sub via Hermes.
+- Cost praise (Deepseek cheap) and NeoM API cost complaint; OpenRouter #2 ranking.
+- Comparisons vs Grok Bot (cloud “just works” vs self-host fiddling) and OpenClaw.
+
+**Feedback rows:** 483 (as of 2026-12-11)

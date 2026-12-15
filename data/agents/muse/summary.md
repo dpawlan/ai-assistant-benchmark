@@ -734,3 +734,13 @@ _Updated 2026-12-10 vault scan (+15 rows)._
 - Comparisons vs Grok Bot (personal vs productivity) and Hermes complexity.
 
 **Feedback rows:** 601 (as of 2026-12-10)
+
+_Updated 2026-12-11 vault scan (+20 rows)._
+
+**New this scan:**
+- Muse Charm reviews: WIRED/Verge pushback, Gurman praise, privacy/office concerns, Easter-egg demos.
+- EU App Store surge; South Korea + Taiwan launches; free-plan video generation.
+- Use cases: daily appointments/meds, beginner tips, kids’ glove shopping vs ChatGPT/Gemini.
+- Cancelled Dots/Grok for free Muse+Claude; email feature comparison vs Grok Bot.
+
+**Feedback rows:** 621 (as of 2026-12-11)

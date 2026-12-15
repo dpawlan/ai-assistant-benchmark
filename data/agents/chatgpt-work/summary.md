@@ -319,3 +319,13 @@ _Updated 2026-12-14 vault scan (+14 rows)._
 - Praise that Dots already changes the game; staying with ChatGPT stack.
 
 **Feedback rows:** 204 (as of 2026-12-14)
+
+_Updated 2026-12-15 vault scan (+7 rows)._
+
+**New this scan:**
+- Dots vs Grok Bot comparisons (single Dot vs multi-bot teams; Grok as primary).
+- Complaint that Dots nerfs Codex sessions vs standalone Codex.
+- Elevated error rates across ChatGPT Work / Dots / Codex ecosystem (outage note).
+- EU wait commentary alongside Gemini Spark; OpenClaw/Muse/Dots setup comparisons.
+
+**Feedback rows:** 211 (as of 2026-12-15)

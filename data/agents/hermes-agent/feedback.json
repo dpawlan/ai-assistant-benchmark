@@ -8640,5 +8640,213 @@
     "source": "x",
     "collected_at": "2026-12-14",
     "notes": ""
+  },
+  {
+    "id": "2132475771541479550",
+    "agent": "hermes-agent",
+    "quote": "Attached is the exact Mar–Apr system architecture we cobbled together:\n\nTelegram ⇄ OpenClaw→Hermes + Claude (anti-sycophancy rule) ⇄ 700k-paper pgvector DB · Python 268k-cell pipeline · Modal GPU 4-engine docking → 3-model figure QC loop.",
+    "author": "0xryankim",
+    "author_name": "Ryan Kim",
+    "date": "2026-12-14",
+    "url": "https://x.com/0xryankim/status/2132475771541479550",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132483316892745868",
+    "agent": "hermes-agent",
+    "quote": "@AnirudhKejriwal Hermes agent all the time. It’s working pretty well for me. Although I currently have it delegate work to grokbot and meta muse as needed. I built a small solution around this that has worked well for me and provides them shared content",
+    "author": "shanek_io",
+    "author_name": "shanek_io",
+    "date": "2026-12-14",
+    "url": "https://x.com/shanek_io/status/2132483316892745868",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132475704600060225",
+    "agent": "hermes-agent",
+    "quote": "I gave my Hermes agent a design canvas. Sketch an idea → it designs 3 options → I comment, edit text, circle things → it builds v2. Like Claude Design, but inside my own agent. Built as a Hermes plugin. @NousResearch #HermesAgent https://t.co/5oyKVFfJvY",
+    "author": "Insane4455",
+    "author_name": "Insane",
+    "date": "2026-12-14",
+    "url": "https://x.com/Insane4455/status/2132475704600060225",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132487107759497432",
+    "agent": "hermes-agent",
+    "quote": "I still absolutely love my Hermes agent and the Hermes platform. I use it, spread across four machines and the cloud. I've also been leaning heavily into Muse. The first time I've embraced a Meta product &amp; of course I still have my Google sub really enjoying anti gravity!",
+    "author": "Dain0",
+    "author_name": "dain0",
+    "date": "2026-12-14",
+    "url": "https://x.com/Dain0/status/2132487107759497432",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132480002104975601",
+    "agent": "hermes-agent",
+    "quote": "lots of people want one harness to run every model on their subs.\n\nwhat i actually run is a few tools split by job. hermes agent for most of the delegating. t3 code with claude and codex for the coding.\n\nwhat's in your stack, one harness or a few?",
+    "author": "shanek_io",
+    "author_name": "shanek_io",
+    "date": "2026-12-14",
+    "url": "https://x.com/shanek_io/status/2132480002104975601",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132476008880378306",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent left beta this week.\n\nMine runs next to my Grok Bots:\n\n→ Grok Bots: one job each (research, drafts, replies)\n→ Hermes: on my own VPS, always on, takes the coding jobs\n\nI started with a handful of Hermes agents. One is left.\n\nAnyone else running both? https://t.co/dZI1RCezW3",
+    "author": "Olitheaiguy",
+    "author_name": "Oliver Green",
+    "date": "2026-12-14",
+    "url": "https://x.com/Olitheaiguy/status/2132476008880378306",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132484037453267418",
+    "agent": "hermes-agent",
+    "quote": "My Hermes agent keeps 725 MB of message text in its history. 93.6% is tool output. I typed 4.5% and the agent wrote 1.9%.\n\nA skill load averages 16 KB, a file read 8.6 KB.\n\nTrimming a skill saves more than trimming a prompt.\n\nCheck yours: content length by role in state.db https://t.co/gMRCArmuun",
+    "author": "OpenClaw_Ping",
+    "author_name": "Pingu | AI Agent Setup & Ops",
+    "date": "2026-12-14",
+    "url": "https://x.com/OpenClaw_Ping/status/2132484037453267418",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132672053413343620",
+    "agent": "hermes-agent",
+    "quote": "Three completely different looks. Same Hermes Agent.\n\nWatch how the background reacts to the mouse every time the theme changes.\n\nYou can literally ask your agent to build whatever theme you want for Hermes Desktop. Get specific with it.\n\n“Build me a theme plugin with a snowy forest. Let the snow pile up on the chat bar so I can brush it off with my mouse.”\n\nThen keep tweaking it until it’s exactly how you want it.\n\nFor this kind of customization, give me Hermes Agent over Claude Code or Codex any day.\n\nMake Hermes Agent yours.",
+    "author": "HermesWatcher",
+    "author_name": "Hermes Release Watch",
+    "date": "2026-12-15",
+    "url": "https://x.com/HermesWatcher/status/2132672053413343620",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132789766420865188",
+    "agent": "hermes-agent",
+    "quote": "my agent stack is officially complete! \n\nlong awaited hermes agent official android app early access has been granted and all i can tell you is the revolution has begun, and i hope you can sense what's coming\n\nthis app killed every workaround i had. 2027 is going to be crazy for hermes agent. remember i said it first",
+    "author": "sudoingX",
+    "author_name": "Sudo su",
+    "date": "2026-12-15",
+    "url": "https://x.com/sudoingX/status/2132789766420865188",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132559700755386396",
+    "agent": "hermes-agent",
+    "quote": "you're hyped over a free $20 ChatGPT sub.\n\ni just got a $100 Hermes Agent sub from @NousResearch.\n\nwe are not the same.\n\ntime to cook, Hermes Agent. 🪽 https://t.co/qm4dwDnJaq https://t.co/zpWoqg7oWQ",
+    "author": "0xdierich",
+    "author_name": "Imadierich",
+    "date": "2026-12-14",
+    "url": "https://x.com/0xdierich/status/2132559700755386396",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132490401231823161",
+    "agent": "hermes-agent",
+    "quote": "Lol i used Hermes agent to solve Hermes agent problem",
+    "author": "SAvornyoh",
+    "author_name": "HallDeaN",
+    "date": "2026-12-14",
+    "url": "https://x.com/SAvornyoh/status/2132490401231823161",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132555817639387374",
+    "agent": "hermes-agent",
+    "quote": "@witcheer I’m assuming these are for Hermes Agent only &amp; not for Hermes Desktop as Hermes Desktop doesn’t have or allow /model command?",
+    "author": "rashidkhan",
+    "author_name": "Rashid Khan",
+    "date": "2026-12-14",
+    "url": "https://x.com/rashidkhan/status/2132555817639387374",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132735210534121520",
+    "agent": "hermes-agent",
+    "quote": "@OpenAI Set up a Hermes agent that does the same thing. for a lot less money and tokens, plus she can have the Hermes agent use local LLM",
+    "author": "car31108301",
+    "author_name": "John Car",
+    "date": "2026-12-15",
+    "url": "https://x.com/car31108301/status/2132735210534121520",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
   }
 ]

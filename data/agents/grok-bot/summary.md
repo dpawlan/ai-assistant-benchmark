@@ -874,3 +874,14 @@ _Updated 2026-12-14 vault scan (+38 rows)._
 - Computer-tool outage/bug reports; wearable (VoiceTack) and praise roundups.
 
 **Feedback rows:** 1926 (as of 2026-12-14)
+
+_Updated 2026-12-15 vault scan (+22 rows)._
+
+**New this scan:**
+- Praise for indispensable daily use; scheduler/email booking and athlete-plan handoffs.
+- Comparisons vs Muse, Hermes, and ChatGPT Dots (multi-bot teams, preference stacks).
+- Use cases: inbox triage learning missing fields; Windows/Mac VM file copy.
+- Complaints on opaque model choice and SpaceXSI accounting capability claims.
+- Bug: some Grok Bot messages hang without a reply (14 Dec outage).
+
+**Feedback rows:** 1948 (as of 2026-12-15)

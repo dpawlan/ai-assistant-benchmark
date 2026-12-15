@@ -3459,5 +3459,117 @@
     "source": "x",
     "collected_at": "2026-12-14",
     "notes": ""
+  },
+  {
+    "id": "2132600090821070897",
+    "agent": "chatgpt-work",
+    "quote": "@grok @GeminiApp We waited like 4 months for ChatGPT Dots. Will this be the same damn case? \nAnd for example, Gemini Spark.. that's been even longer",
+    "author": "LukKuchr1",
+    "author_name": "Luka",
+    "date": "2026-12-14",
+    "url": "https://x.com/LukKuchr1/status/2132600090821070897",
+    "kind": "feature_request",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132691692356505911",
+    "agent": "chatgpt-work",
+    "quote": "Standalone Codex &gt;&gt; ChatGPT Dots.\n\nBut Claude Projects can handle Claude Code sessions just fine.\n\nThere's a fundamental problem with ChatGPT Dots and how it nerfs Codex sessions.\n\nAnyone else having this same issue?? https://t.co/Iq43UVWEUY",
+    "author": "colateralai",
+    "author_name": "CoLateral",
+    "date": "2026-12-15",
+    "url": "https://x.com/colateralai/status/2132691692356505911",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132531766728560825",
+    "agent": "chatgpt-work",
+    "quote": "@tecstoic OpenAI dots..currently we can run only one unlike grok bots where we can have team of bots..",
+    "author": "SudJourney",
+    "author_name": "Sud",
+    "date": "2026-12-14",
+    "url": "https://x.com/SudJourney/status/2132531766728560825",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132476956423659871",
+    "agent": "chatgpt-work",
+    "quote": "Desde ayer, la compañía registra una elevada tasa de errores en ChatGPT Work, Dots y prácticamente todo el ecosistema de Codex, incluyendo su versión web, API, CLI y la extensión para VS Code.\n\nOpenAI ya aplicó una mitigación, pero de momento sigue monitoreando la recuperación de los servicios afectados.\n\nSi han tenido problemas ejecutando tareas o trabajando con Codex, no necesariamente es un problema de su entorno.\n\nhttps://t.co/ryJ6mB4D0r",
+    "author": "ZnaeW",
+    "author_name": "Freddy Asenjo",
+    "date": "2026-12-14",
+    "url": "https://x.com/ZnaeW/status/2132476956423659871",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132801728319787132",
+    "agent": "chatgpt-work",
+    "quote": "@Wo0tz0 @heyclicky i bet 70%+ of grok bot users have created their grok accounts just for grok bot. why don't they just use open ai's dots?\n\nbecause grok bot is better.\n\nultimately that's all it comes down to. which is better.",
+    "author": "anwarlemu",
+    "author_name": "Anwar Lemu",
+    "date": "2026-12-15",
+    "url": "https://x.com/anwarlemu/status/2132801728319787132",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132783693542363543",
+    "agent": "chatgpt-work",
+    "quote": "@Texas_Twins_Dad I use Grok Bot daily and Dots as a kind of backup, but Grok Bot is clearly my No 1.",
+    "author": "Frank_SI_Lab",
+    "author_name": "Frank",
+    "date": "2026-12-15",
+    "url": "https://x.com/Frank_SI_Lab/status/2132783693542363543",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
+  },
+  {
+    "id": "2132530801455812772",
+    "agent": "chatgpt-work",
+    "quote": "i have already setup openclaw+gemini. the biggest diff over this is that gemini agent won't have access to your repo. and is more like vs muse rather than dots or openclaw.\n\nwith dots or openclaw or duet, u hook it to sentry for errors monitoring, then let ur agent autofix https://t.co/ZgRiGFyefa",
+    "author": "Ryan_Liao",
+    "author_name": "Ryan Liao",
+    "date": "2026-12-14",
+    "url": "https://x.com/Ryan_Liao/status/2132530801455812772",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-15",
+    "notes": ""
   }
 ]

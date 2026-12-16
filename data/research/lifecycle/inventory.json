@@ -8912,5 +8912,25 @@
         "timeline_eligible": false
       }
     ]
+  },
+  {
+    "id": "hey-momo",
+    "name": "Hey Momo",
+    "website": "https://hey-momo.com/",
+    "category": "Multiplayer & group chat",
+    "description": "A personal agent that coordinates with friends’ agents to schedule plans, arrange trips and split bills.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-15",
+        "precision": "day",
+        "kind": "announcement",
+        "label": "Hey Momo introduced on X",
+        "note": "A personal agent that coordinates with friends’ agents to schedule plans, arrange trips and split bills.",
+        "source": "https://x.com/xHeyMomo/status/2133051751104500003",
+        "source_type": "primary",
+        "verified_on": "2026-12-16"
+      }
+    ]
   }
 ]

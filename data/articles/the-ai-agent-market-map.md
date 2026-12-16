@@ -1,14 +1,14 @@
 ---
-title: "The AI Agent Market Map: 342 Products to Know"
+title: "The AI Agent Market Map: 343 Products to Know"
 dek: "A directory of AI assistants, specialized agents, and the infrastructure behind them. Find product descriptions, websites, and X accounts where available."
 date: 2026-11-23
 updated: 2026-12-16
 author: David Pawlan
 kind: Market map
-hero: /images/articles/ai-agent-market-map-05c02de801.png
+hero: /images/articles/ai-agent-market-map-3bb3150092.png
 ---
 
-We mapped 342 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
+We mapped 343 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
 
 The directory links to each product and its X account where available. [Explore the interactive map](/market-map) to browse by category and see how the market has changed over time.
 
@@ -153,6 +153,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Qordinate](https://www.qordinate.ai/)** — An AI assistant designed for collaborative work. · [@qordinate_ai](https://x.com/qordinate_ai)
 - **[Laze](https://laze.so/)** — A shared workspace where teammates can chat with each other’s AI agents. · [@laze_so](https://x.com/laze_so)
 - **[Likely](https://solikely.co/)** — A social network where personal agents coordinate plans and requests for groups. · [@solikelyco](https://x.com/solikelyco)
+- **[Hey Momo](https://hey-momo.com/)** — A personal agent that coordinates with friends’ agents to schedule plans, arrange trips and split bills. · [@xHeyMomo](https://x.com/xHeyMomo)
 
 ## Home, family & health
 

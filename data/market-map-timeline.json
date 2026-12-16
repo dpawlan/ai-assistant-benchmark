@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-16",
   "products": [
     {
       "id": "dots",
@@ -773,6 +773,46 @@
       "closed": null
     },
     {
+      "id": "cue",
+      "name": "Cue",
+      "category": "Consumer personal assistants",
+      "website": "https://cue.im/",
+      "logo": "/logos/map/cue.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "eden",
+      "name": "Eden",
+      "category": "Consumer personal assistants",
+      "website": "https://meeteden.ai/",
+      "logo": "/logos/map/eden.webp",
+      "mapped": true,
+      "first": "2026-10",
+      "closed": null
+    },
+    {
+      "id": "fae",
+      "name": "Fae",
+      "category": "Consumer personal assistants",
+      "website": "https://fae.so/",
+      "logo": "/logos/map/fae.webp",
+      "mapped": false,
+      "first": null,
+      "closed": null
+    },
+    {
+      "id": "fredo",
+      "name": "Fredo",
+      "category": "Consumer personal assistants",
+      "website": "https://fredo.ai/",
+      "logo": "/logos/map/fredo.webp",
+      "mapped": false,
+      "first": null,
+      "closed": null
+    },
+    {
       "id": "stiled",
       "name": "Stiled",
       "category": "Shopping & commerce",
@@ -840,6 +880,26 @@
       "logo": "/logos/map/kifly.webp",
       "mapped": true,
       "first": "2026-08",
+      "closed": null
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "category": "Shopping & commerce",
+      "website": "https://aurorax.co/",
+      "logo": "/logos/map/aurora.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "minty",
+      "name": "Minty",
+      "category": "Shopping & commerce",
+      "website": "https://minty.com/",
+      "logo": "/logos/map/minty.webp",
+      "mapped": true,
+      "first": "2026-11",
       "closed": null
     },
     {
@@ -931,6 +991,16 @@
       "mapped": false,
       "first": "2026-06",
       "closed": "2026-11"
+    },
+    {
+      "id": "onarrival",
+      "name": "OnArrival",
+      "category": "Travel",
+      "website": "https://onarrival.com/",
+      "logo": "/logos/map/onarrival.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
     },
     {
       "id": "flip",
@@ -1193,6 +1263,16 @@
       "closed": null
     },
     {
+      "id": "likely",
+      "name": "Likely",
+      "category": "Multiplayer & group chat",
+      "website": "https://solikely.co/",
+      "logo": "/logos/map/likely.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
       "id": "kicker",
       "name": "Kicker",
       "category": "Home, family & health",
@@ -1353,6 +1433,36 @@
       "closed": null
     },
     {
+      "id": "jenny",
+      "name": "Jenny",
+      "category": "Home, family & health",
+      "website": "https://hijenny.ai/",
+      "logo": "/logos/map/jenny.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "brainpal",
+      "name": "BrainPAL",
+      "category": "Home, family & health",
+      "website": "https://brainpal.com.au/",
+      "logo": "/logos/map/brainpal.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "lena",
+      "name": "Lena",
+      "category": "Home, family & health",
+      "website": "https://lenahome.app/",
+      "logo": "/logos/map/lena.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
       "id": "sesame",
       "name": "Sesame",
       "category": "Voice & phone",
@@ -1500,6 +1610,16 @@
       "logo": "/logos/map/zetatron.webp",
       "mapped": true,
       "first": "2026-09",
+      "closed": null
+    },
+    {
+      "id": "rakazo",
+      "name": "Rakazo",
+      "category": "Open source & self-hosted",
+      "website": "https://rakazo.com/",
+      "logo": "/logos/map/rakazo.webp",
+      "mapped": true,
+      "first": "2026-12",
       "closed": null
     },
     {
@@ -2170,6 +2290,36 @@
       "logo": "/logos/map/teamshift.webp",
       "mapped": true,
       "first": "2026-05",
+      "closed": null
+    },
+    {
+      "id": "mochi",
+      "name": "Mochi",
+      "category": "Work & productivity",
+      "website": "https://withmochi.ai/",
+      "logo": "/logos/map/mochi.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "papr-work",
+      "name": "Papr Work",
+      "category": "Work & productivity",
+      "website": "https://papr.ai/",
+      "logo": "/logos/map/papr-work.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "paparazzi",
+      "name": "Paparazzi",
+      "category": "Work & productivity",
+      "website": "https://paparazzi.fun/",
+      "logo": "/logos/map/paparazzi.webp",
+      "mapped": true,
+      "first": "2026-12",
       "closed": null
     },
     {
@@ -3332,6 +3482,56 @@
       "logo": "/logos/map/paybox.webp",
       "mapped": true,
       "first": "2026-07",
+      "closed": null
+    },
+    {
+      "id": "heaven",
+      "name": "Heaven",
+      "category": "Agent infrastructure",
+      "website": "https://heaven.dev/",
+      "logo": "/logos/map/heaven.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "merge",
+      "name": "Merge",
+      "category": "Agent infrastructure",
+      "website": "https://merge.dev/",
+      "logo": "/logos/map/merge.webp",
+      "mapped": true,
+      "first": "2025-10",
+      "closed": null
+    },
+    {
+      "id": "namespace",
+      "name": "Namespace",
+      "category": "Agent infrastructure",
+      "website": "https://namespace.so/",
+      "logo": "/logos/map/namespace.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "onairos",
+      "name": "Onairos",
+      "category": "Agent infrastructure",
+      "website": "https://onairos.io/",
+      "logo": "/logos/map/onairos.webp",
+      "mapped": true,
+      "first": "2026-12",
+      "closed": null
+    },
+    {
+      "id": "agent402",
+      "name": "Agent402",
+      "category": "Agent infrastructure",
+      "website": "https://agent402.tools/",
+      "logo": "/logos/map/agent402.webp",
+      "mapped": true,
+      "first": "2026-11",
       "closed": null
     }
   ]

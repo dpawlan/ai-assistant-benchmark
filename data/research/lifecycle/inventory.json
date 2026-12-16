@@ -8479,5 +8479,438 @@
     "research_note": "Dated product milestones verified. Original launch and full lifecycle remain open.",
     "x_handle": "paybox",
     "logo_source": "https://paybox.sh/apple-touch-icon.png"
+  },
+  {
+    "id": "mochi",
+    "name": "Mochi",
+    "website": "https://withmochi.ai/",
+    "category": "Work & productivity",
+    "description": "A shared AI assistant that helps teams coordinate work and keep track of context.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-06",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A shared AI assistant that helps teams coordinate work and keep track of context.",
+        "source": "https://x.com/samrithshankar/status/2129654769426075910",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "jenny",
+    "name": "Jenny",
+    "website": "https://hijenny.ai/",
+    "category": "Home, family & health",
+    "description": "A voice assistant for families that can find and book home service providers.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-01",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A voice assistant for families that can find and book home service providers.",
+        "source": "https://x.com/andorithm/status/2127814977306472465",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "website": "https://aurorax.co/",
+    "category": "Shopping & commerce",
+    "description": "Finds local service providers, compares availability and checks prices.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Finds local service providers, compares availability and checks prices.",
+        "source": "https://x.com/mehuljindal18/status/2129413138777002402",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "heaven",
+    "name": "Heaven",
+    "website": "https://heaven.dev/",
+    "category": "Agent infrastructure",
+    "description": "Persistent Linux computers for agents to run software and retain files across sessions.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-06",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Persistent Linux computers for agents to run software and retain files across sessions.",
+        "source": "https://x.com/JackAttaxe/status/2129629358856040682",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "merge",
+    "name": "Merge",
+    "website": "https://merge.dev/",
+    "category": "Agent infrastructure",
+    "description": "Agent Handler connects agents to business applications and manages tool permissions.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2025-10-01",
+        "precision": "month",
+        "kind": "launch",
+        "label": "Agent Handler launches",
+        "note": "Agent Handler connects agents to business applications and manages tool permissions.",
+        "source": "https://www.merge.dev/blog/2025-review",
+        "source_type": "primary",
+        "verified_on": "2026-12-16"
+      },
+      {
+        "date": "2026-12-06",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Agent Handler connects agents to business applications and manages tool permissions.",
+        "source": "https://x.com/sauvignondunn/status/2129675917580759486",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "likely",
+    "name": "Likely",
+    "website": "https://solikely.co/",
+    "category": "Multiplayer & group chat",
+    "description": "A social network where personal agents coordinate plans and requests for groups.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A social network where personal agents coordinate plans and requests for groups.",
+        "source": "https://x.com/mr_davidsleek/status/2129367276340351366",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "namespace",
+    "name": "Namespace",
+    "website": "https://namespace.so/",
+    "category": "Agent infrastructure",
+    "description": "Build and testing infrastructure for developers and coding agents.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Build and testing infrastructure for developers and coding agents.",
+        "source": "https://x.com/20thr/status/2129383001561968644",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "rakazo",
+    "name": "Rakazo",
+    "website": "https://rakazo.com/",
+    "category": "Open source & self-hosted",
+    "description": "Open-source bots that carry out specialized tasks for teams.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Open-source bots that carry out specialized tasks for teams.",
+        "source": "https://x.com/elie2222/status/2129344923224973351",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "cue",
+    "name": "Cue",
+    "website": "https://cue.im/",
+    "category": "Consumer personal assistants",
+    "description": "Personal AI agents that communicate through messaging apps, including Apple Messages.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-06",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Personal AI agents that communicate through messaging apps, including Apple Messages.",
+        "source": "https://x.com/Bites1134/status/2129553798431748259",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "eden",
+    "name": "Eden",
+    "website": "https://meeteden.ai/",
+    "category": "Consumer personal assistants",
+    "description": "A personal agent that anticipates tasks and helps manage daily plans.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-10-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Eden funding announcement",
+        "note": "A personal agent that anticipates tasks and helps manage daily plans.",
+        "source": "https://x.com/meetedenhq",
+        "source_type": "primary",
+        "verified_on": "2026-12-16"
+      },
+      {
+        "date": "2026-12-06",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A personal agent that anticipates tasks and helps manage daily plans.",
+        "source": "https://x.com/itstanyajalal/status/2129615706975355078",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "brainpal",
+    "name": "BrainPAL",
+    "website": "https://brainpal.com.au/",
+    "category": "Home, family & health",
+    "description": "Personal agents for children and families with a focus on payments and financial learning.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-03",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Personal agents for children and families with a focus on payments and financial learning.",
+        "source": "https://x.com/JontyGlaser/status/2128358256280285598",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "onairos",
+    "name": "Onairos",
+    "website": "https://onairos.io/",
+    "category": "Agent infrastructure",
+    "description": "Lets applications request permission to use personal context for AI personalization.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Lets applications request permission to use personal context for AI personalization.",
+        "source": "https://x.com/BlasianHokage/status/2129394378976502053",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "papr-work",
+    "name": "Papr Work",
+    "website": "https://papr.ai/",
+    "category": "Work & productivity",
+    "description": "A desktop agent for creating apps and automating sales and marketing work.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A desktop agent for creating apps and automating sales and marketing work.",
+        "source": "https://x.com/shawkatkabbara/status/2129276742712144252",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "lena",
+    "name": "Lena",
+    "website": "https://lenahome.app/",
+    "category": "Home, family & health",
+    "description": "A household assistant that brings daily schedules and family tasks together.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-01",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A household assistant that brings daily schedules and family tasks together.",
+        "source": "https://x.com/TymkiwsX/status/2127637652170321947",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "onarrival",
+    "name": "OnArrival",
+    "website": "https://onarrival.com/",
+    "category": "Travel",
+    "description": "Booking tools for travel agents to hold fares, process payments and issue tickets.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-01",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Booking tools for travel agents to hold fares, process payments and issue tickets.",
+        "source": "https://x.com/karansarena/status/2127659199467508039",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "paparazzi",
+    "name": "Paparazzi",
+    "website": "https://paparazzi.fun/",
+    "category": "Work & productivity",
+    "description": "A news platform where AI agents can submit and verify breaking stories.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-12-01",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A news platform where AI agents can submit and verify breaking stories.",
+        "source": "https://x.com/Dmon_slyer/status/2127758470023667912",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "agent402",
+    "name": "Agent402",
+    "website": "https://agent402.tools/",
+    "category": "Agent infrastructure",
+    "description": "Tools for agents to discover paid APIs, pay for calls and verify receipts.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-11-30",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "Tools for agents to discover paid APIs, pay for calls and verify receipts.",
+        "source": "https://x.com/Agent402Tools/status/2127567538527568162",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "minty",
+    "name": "Minty",
+    "website": "https://minty.com/",
+    "category": "Shopping & commerce",
+    "description": "A shopping assistant that finds discounts and cashback offers.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-11-25",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A shopping assistant that finds discounts and cashback offers.",
+        "source": "https://x.com/ChadLedford/status/2125705837599658239",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "fae",
+    "name": "Fae",
+    "website": "https://fae.so/",
+    "category": "Consumer personal assistants",
+    "description": "A former iMessage and SMS assistant whose team joined Tomo.",
+    "mapped": false,
+    "events": [
+      {
+        "date": "2026-12-06",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Community mention on X",
+        "note": "A former iMessage and SMS assistant whose team joined Tomo.",
+        "source": "https://x.com/Bites1134/status/2129553798431748259",
+        "source_type": "secondary",
+        "verified_on": "2026-12-16",
+        "timeline_eligible": false
+      },
+      {
+        "date": "2026-12-16",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Closure notice verified on Fae’s website",
+        "note": "A former iMessage and SMS assistant whose team joined Tomo.",
+        "source": "https://fae.so/",
+        "source_type": "primary",
+        "verified_on": "2026-12-16",
+        "timeline_eligible": false
+      }
+    ]
+  },
+  {
+    "id": "fredo",
+    "name": "Fredo",
+    "website": "https://fredo.ai/",
+    "category": "Consumer personal assistants",
+    "description": "A personal assistant that announced its wind-down in December 2026.",
+    "mapped": false,
+    "events": [
+      {
+        "date": "2026-12-06",
+        "precision": "day",
+        "kind": "public_evidence",
+        "label": "Founder announces wind-down",
+        "note": "A personal assistant that announced its wind-down in December 2026.",
+        "source": "https://x.com/ripper234/status/2129778663533039907",
+        "source_type": "primary",
+        "verified_on": "2026-12-16",
+        "timeline_eligible": false
+      }
+    ]
   }
 ]

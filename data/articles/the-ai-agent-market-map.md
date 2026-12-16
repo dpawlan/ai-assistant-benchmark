@@ -1,14 +1,14 @@
 ---
-title: "The AI Agent Market Map: 324 Products to Know"
+title: "The AI Agent Market Map: 342 Products to Know"
 dek: "A directory of AI assistants, specialized agents, and the infrastructure behind them. Find product descriptions, websites, and X accounts where available."
 date: 2026-11-23
-updated: 2026-12-13
+updated: 2026-12-16
 author: David Pawlan
 kind: Market map
-hero: /images/articles/ai-agent-market-map-b388db2d78.png
+hero: /images/articles/ai-agent-market-map-05c02de801.png
 ---
 
-We mapped 324 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
+We mapped 342 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
 
 The directory links to each product and its X account where available. [Explore the interactive map](/market-map) to browse by category and see how the market has changed over time.
 
@@ -91,6 +91,8 @@ The directory links to each product and its X account where available. [Explore 
 - **[Kaval](https://kaval.chat/)** — WhatsApp assistant for managing bookings, reminders, and everyday errands. · [@AskKaval](https://x.com/AskKaval)
 - **[Hyv](https://hyv.me/)** — A personal agent in WhatsApp and Telegram that handles reminders, calls, and follow-ups. · [@hyvdotme](https://x.com/hyvdotme)
 - **[Thine](https://www.thine.com/)** — A personal AI memory assistant that captures conversations, surfaces follow-ups, and drafts replies. · [@ThineAI](https://x.com/ThineAI)
+- **[Cue](https://cue.im/)** — Personal AI agents that communicate through messaging apps, including Apple Messages.
+- **[Eden](https://meeteden.ai/)** — A personal agent that anticipates tasks and helps manage daily plans. · [@meetedenhq](https://x.com/meetedenhq)
 
 ## Shopping & commerce
 
@@ -101,6 +103,8 @@ The directory links to each product and its X account where available. [Explore 
 - **[StoreRouter](https://storerouter.ai/)** — A product-search API that gives agents structured catalog data across online stores. · [@storerouter](https://x.com/storerouter)
 - **[Waverunner](https://waverunner.ai/)** — A commerce platform with agents for payment routing, subscriptions, and customer operations. · [@Waverunnerai](https://x.com/Waverunnerai)
 - **[Kifly](https://kifly.ai/)** — Connects merchant catalogs and checkout to shopping assistants. · [@Kiflyai](https://x.com/Kiflyai)
+- **[Aurora](https://aurorax.co/)** — Finds local service providers, compares availability and checks prices. · [@aurorax_ai](https://x.com/aurorax_ai)
+- **[Minty](https://minty.com/)** — A shopping assistant that finds discounts and cashback offers.
 
 ## Travel
 
@@ -112,6 +116,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Arden](https://arden.co/)** — AI travel assistant that manages trips and automatically claims missed savings.
 - **[Veeza AI](https://www.veeza.ai/en)** — AI that fills tourist-visa forms, prepares documents and handles appointments. · [@veezaai](https://x.com/veezaai)
 - **[Lola](https://lola.com/)** — AI assistant for experiences — find hotels and restaurants, and book them. · [@lolainsiders](https://x.com/lolainsiders)
+- **[OnArrival](https://onarrival.com/)** — Booking tools for travel agents to hold fares, process payments and issue tickets. · [@TravelOnArrival](https://x.com/TravelOnArrival)
 
 ## Finance & money
 
@@ -147,6 +152,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[Rene](https://rene.co/)** — A shared personal AI assistant. · [@Rene_Labs](https://x.com/Rene_Labs)
 - **[Qordinate](https://www.qordinate.ai/)** — An AI assistant designed for collaborative work. · [@qordinate_ai](https://x.com/qordinate_ai)
 - **[Laze](https://laze.so/)** — A shared workspace where teammates can chat with each other’s AI agents. · [@laze_so](https://x.com/laze_so)
+- **[Likely](https://solikely.co/)** — A social network where personal agents coordinate plans and requests for groups. · [@solikelyco](https://x.com/solikelyco)
 
 ## Home, family & health
 
@@ -165,6 +171,9 @@ The directory links to each product and its X account where available. [Explore 
 - **[Offseason](https://offseasonwellness.com/)** — A wellness assistant on iMessage that plans and books routines around your calendar, goals, and wearable data. · [@offseasonai](https://x.com/offseasonai)
 - **[Alma](https://almahelps.com/)** — Text-based assistant for moms that helps with groceries, appointments, school, and reminders. · [@almahelps](https://x.com/almahelps)
 - **[Joy](https://joy.co/)** — A family assistant you can text for parenting questions and everyday tasks, with child-development experts on call. · [@joy_parent_club](https://x.com/joy_parent_club)
+- **[Jenny](https://hijenny.ai/)** — A voice assistant for families that can find and book home service providers. · [@HiJenny_ai](https://x.com/HiJenny_ai)
+- **[BrainPAL](https://brainpal.com.au/)** — Personal agents for children and families with a focus on payments and financial learning.
+- **[Lena](https://lenahome.app/)** — A household assistant that brings daily schedules and family tasks together. · [@LenaHomeApp](https://x.com/LenaHomeApp)
 
 ## Voice & phone
 
@@ -240,6 +249,9 @@ The directory links to each product and its X account where available. [Explore 
 - **[Vybe](https://www.vybe.build/)** — AI coworkers for Slack that can research, write, and act across connected work tools. · [@vybe_build](https://x.com/vybe_build)
 - **[SPIRITT](https://spiritt.ai/)** — An agent that builds software and runs recurring business workflows from a shared workspace. · [@SPIRITT_ai](https://x.com/SPIRITT_ai)
 - **[TeamShift](https://teamshift.io/)** — AI workers for small-business operations, including calls and quote follow-ups, with human approvals. · [@teamshift_io](https://x.com/teamshift_io)
+- **[Mochi](https://withmochi.ai/)** — A shared AI assistant that helps teams coordinate work and keep track of context. · [@withmochiai](https://x.com/withmochiai)
+- **[Papr Work](https://papr.ai/)** — A desktop agent for creating apps and automating sales and marketing work.
+- **[Paparazzi](https://paparazzi.fun/)** — A news platform where AI agents can submit and verify breaking stories. · [@Paparazzidotfun](https://x.com/Paparazzidotfun)
 
 ## Open source & self-hosted
 
@@ -254,6 +266,7 @@ The directory links to each product and its X account where available. [Explore 
 - **[OpenBot](https://open.bot/)** — A self-hostable AI coworker platform from CopilotKit, with tools, approvals, and shared workspaces. · [@0penBot](https://x.com/0penBot)
 - **[Row-Bot](https://row-bot.ai/)** — Open-source, local-first workspace for research, automation, and running agents on your own machine. · [@row_bot_ai](https://x.com/row_bot_ai)
 - **[ZetaTron](https://gitlab.com/zetatron-group/Zetatron-project/-/releases)** — A proprietary desktop app for running agents with tools, memory, and scheduled tasks on your own computer.
+- **[Rakazo](https://rakazo.com/)** — Open-source bots that carry out specialized tasks for teams.
 
 ## Agent orchestration & collaboration
 
@@ -379,3 +392,8 @@ The directory links to each product and its X account where available. [Explore 
 - **[AgentLine](https://agentline.cloud/)** — Gives AI agents phone numbers for voice calls and SMS. · [@AgentLineHQ](https://x.com/AgentLineHQ)
 - **[Blooio](https://blooio.com/)** — Messaging infrastructure for agents across iMessage, SMS, RCS, and WhatsApp. · [@blooio](https://x.com/blooio)
 - **[PayBox](https://paybox.sh/)** — MoonPay’s vault for giving agents permissioned access to wallets, cards, and payments. · [@paybox](https://x.com/paybox)
+- **[Heaven](https://heaven.dev/)** — Persistent Linux computers for agents to run software and retain files across sessions. · [@heavendotdev](https://x.com/heavendotdev)
+- **[Merge](https://merge.dev/)** — Agent Handler connects agents to business applications and manages tool permissions. · [@merge_api](https://x.com/merge_api)
+- **[Namespace](https://namespace.so/)** — Build and testing infrastructure for developers and coding agents. · [@namespacelabs](https://x.com/namespacelabs)
+- **[Onairos](https://onairos.io/)** — Lets applications request permission to use personal context for AI personalization. · [@onairosapp](https://x.com/onairosapp)
+- **[Agent402](https://agent402.tools/)** — Tools for agents to discover paid APIs, pay for calls and verify receipts. · [@Agent402Tools](https://x.com/Agent402Tools)

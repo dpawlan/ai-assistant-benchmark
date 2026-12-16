@@ -19,6 +19,18 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
   const [list, directory] = useState(false);
   const [product, choose] = useState<Product>();
   const panel = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    function syncPanel() {
+      const slug = location.pathname.split('/')[2];
+      const selected = products.find(p => p.id === slug);
+      choose(selected);
+      if (selected) panel.current?.showModal();
+      else panel.current?.close();
+    }
+    window.addEventListener('popstate', syncPanel);
+    return () => window.removeEventListener('popstate', syncPanel);
+  }, [products]);
+
   const categories = Array.from(new Set(products.map(p => p.category)));
   const start = all ? Math.min(...products.flatMap(p => p.first ? [monthIndex(p.first)] : [])) : end - 12;
   const [cinema, showCinema] = useState(false);
@@ -163,15 +175,20 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
       {cards.map(({c, capacity, group}) => {
         return <section key={c} className={fixedMap ? "anchored" : undefined}>
           <button className="title" disabled={cinema} onClick={() => {if (cinema) return; select(category ? '' : c); window.scrollTo(0,0);}}>{c}<small>{group.length}</small>{cinema ? '' : category ? '×' : '↗'}</button>
-          <div className="tiles">{group.map(p => <button key={p.id} data-product={p.id} className={month !== end && p.first && monthIndex(p.first) === month ? 'entry arrival' : 'entry'} aria-label={p.name} onPointerEnter={e => {
+          <div className="tiles">{group.map(p => <a href={`/market-map/${p.id}`} key={p.id} data-product={p.id} className={month !== end && p.first && monthIndex(p.first) === month ? 'entry arrival' : 'entry'} aria-label={p.name} onPointerEnter={e => {
               if (e.pointerType !== 'mouse' || playing) return;
               const r = e.currentTarget.getBoundingClientRect();
               inspect({p,above:r.top>175,x:Math.max(12,Math.min(innerWidth-252,r.left-96)),y:r.top>175?r.top-6:r.bottom+6});
-            }} onPointerLeave={() => inspect(undefined)} onClick={() => {inspect(undefined); play(false); choose(p); panel.current?.showModal();}}>
+            }} onPointerLeave={() => inspect(undefined)} onClick={e => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              e.preventDefault();
+              history.pushState({mapPreview:true}, '', e.currentTarget.href);
+              inspect(undefined); play(false); choose(p); panel.current?.showModal();
+            }}>
             {p.logo ? <img src={p.logo} alt="" /> : p.name[0]}
             {(list || names || category || query) && <span>{p.name}</span>}
             {list && <small>{p.description || p.website}</small>}
-          </button>)}
+          </a>)}
             {fixedMap && Array.from({length:capacity-group.length}, (_,i) =>
               <span key={'slot-'+i} aria-hidden="true" />)}
           </div>
@@ -196,13 +213,16 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
       <select aria-label="Speed" value={speed} onChange={e => setSpeed(+e.target.value)}>{[1,2,0.5].map(n => <option key={n} value={n}>{n}×</option>)}</select>
       <button onClick={() => jump(end)}>Reset</button>
     </div>
-    <dialog ref={panel} aria-label="Product details">
+    <dialog onClose={() => {
+      if (history.state?.mapPreview && location.pathname === '/market-map/'+product?.id) history.back();
+    }} ref={panel} aria-label="Product details">
       <button aria-label="Close" id="close" onClick={() => panel.current?.close()}>✕</button>
       {product && <>{product.logo && <img src={product.logo} alt="" />}<h2>{product.name}</h2><small>{product.category}</small>
         <p>{product.description}</p>
         {product.first ? <p>First documented · {formatMonth(monthIndex(product.first))}
           {product.evidence && <a className="evidence" href={product.evidence.source} target="_blank" rel="noreferrer">{product.evidence.label} ↗</a>}</p> : <p>First public date unknown</p>}
         {product.closed && <p>Closed · {formatMonth(monthIndex(product.closed))}</p>}
+        <a href={`/market-map/${product.id}`}>View full profile →</a>
         <a href={product.website} target="_blank" rel="noreferrer">Website ↗</a>
         {product.social && <a href={product.social} target="_blank" rel="noreferrer">{product.handle} ↗</a>}</>}
     </dialog>

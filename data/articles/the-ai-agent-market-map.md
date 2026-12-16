@@ -1,14 +1,14 @@
 ---
-title: "The AI Agent Market Map: 343 Products to Know"
+title: "The AI Agent Market Map: 344 Products to Know"
 dek: "A directory of AI assistants, specialized agents, and the infrastructure behind them. Find product descriptions, websites, and X accounts where available."
 date: 2026-11-23
 updated: 2026-12-16
 author: David Pawlan
 kind: Market map
-hero: /images/articles/ai-agent-market-map-3bb3150092.png
+hero: /images/articles/ai-agent-market-map-504bdd9fcf.png
 ---
 
-We mapped 343 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
+We mapped 344 AI products across 14 categories, from personal assistants and travel agents to the infrastructure that lets them browse, remember, communicate, and pay. This is our most comprehensive AI agent market map yet.
 
 The directory links to each product and its X account where available. [Explore the interactive map](/market-map) to browse by category and see how the market has changed over time.
 
@@ -398,3 +398,4 @@ The directory links to each product and its X account where available. [Explore 
 - **[Namespace](https://namespace.so/)** — Build and testing infrastructure for developers and coding agents. · [@namespacelabs](https://x.com/namespacelabs)
 - **[Onairos](https://onairos.io/)** — Lets applications request permission to use personal context for AI personalization. · [@onairosapp](https://x.com/onairosapp)
 - **[Agent402](https://agent402.tools/)** — Tools for agents to discover paid APIs, pay for calls and verify receipts. · [@Agent402Tools](https://x.com/Agent402Tools)
+- **[Ora](https://ora.ai/)** — Tests whether AI agents can find a website, understand its content and complete tasks like booking or checkout. · [@oradotai](https://x.com/oradotai)

@@ -8932,5 +8932,25 @@
         "verified_on": "2026-12-16"
       }
     ]
+  },
+  {
+    "id": "ora",
+    "name": "Ora",
+    "website": "https://ora.ai/",
+    "category": "Agent infrastructure",
+    "description": "Tests whether AI agents can find a website, understand its content and complete tasks like booking or checkout.",
+    "mapped": true,
+    "events": [
+      {
+        "date": "2026-04-08",
+        "precision": "day",
+        "kind": "announcement",
+        "label": "Ora introduces Deep Scan",
+        "note": "Tests whether AI agents can find a website, understand its content and complete tasks like booking or checkout.",
+        "source": "https://ora.ai/blog/introducing-deep-scan",
+        "source_type": "primary",
+        "verified_on": "2026-12-16"
+      }
+    ]
   }
 ]

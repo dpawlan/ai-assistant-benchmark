@@ -134,3 +134,25 @@ body:has(.ab-explorer.cinema){overflow:hidden}
 .ab-explorer.cinema .title:disabled{opacity:1}
 @media(min-aspect-ratio:3/4) and (max-aspect-ratio:5/4){.ab-explorer.cinema #grid{width:1040px;columns:3}}
 .ab-explorer a.entry{color:inherit;text-decoration:none;border-radius:8px;cursor:pointer}
+
+.ab-explorer {
+  .changes {letter-spacing:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .changes span:first-child {color:#155fc7}
+  .changes span:last-child {color:#c82838}
+  #period .changes span {display:block;color:#91bfff}
+  #period .changes span:last-child {color:#ff9fa8}
+  .departure,.closedThisMonth {background:#ffe2e5;box-shadow:0 0 0 2px #ed4053,0 0 11px #e128454d;border-radius:8px}
+  .departure {pointer-events:none;animation:ab-depart ease-in forwards;animation-duration:inherit}
+  @media(prefers-reduced-motion:no-preference){
+    .arrival {animation:ab-arrive ease-out both;animation-duration:inherit}
+  }
+  @media(prefers-reduced-motion:reduce){.departure{visibility:hidden}}
+}
+@keyframes ab-depart {
+  0%,72% {opacity:1;transform:scale(1)}
+  100% {opacity:0;transform:scale(.45)}
+}
+@keyframes ab-arrive {
+  0% {opacity:0;transform:scale(.55)}
+  34%,100% {opacity:1;transform:scale(1)}
+}

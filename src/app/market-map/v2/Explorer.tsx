@@ -57,43 +57,30 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
   const fixedMap = !list && !category && !query.trim();
   const matches = new Set(visible);
   const cards = inventory.map(items => ({
-    c: items[0].category, capacity: items.length, group: items.filter(p => matches.has(p))
+    c: items[0].category, slots: [...items].sort((a,b) => (a.first || "z").localeCompare(b.first || "z")), group: items.filter(p => matches.has(p))
   })).filter(card => fixedMap || card.group.length);
   const groups = cards.map(card => card.group).filter(group => group.length);
   const grid = useRef<HTMLDivElement>(null);
-  const previous = useRef(new Map<string, [number,number]>());
-  useLayoutEffect(() => {
-    const next = new Map<string, [number,number]>();
-    const animate = fixedMap && !matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (fixedMap) grid.current?.querySelectorAll<HTMLElement>('[data-product]').forEach(el => {
-      const id = el.dataset.product!;
-      const x = el.offsetLeft, y = el.offsetTop;
-      next.set(id,[x,y]);
-      const old = previous.current.get(id);
-      if (!animate || !previous.current.size) return;
-      if (!old) {
-        el.animate([{opacity:0,transform:'scale(.72)'},{opacity:1,transform:'scale(1)'}],
-          {duration:420/speed,easing:'ease-out'});
-      } else if (old[0] !== x || old[1] !== y) {
-        el.animate([{transform:`translate(${old[0]-x}px,${old[1]-y}px)`},{transform:'translate(0,0)'}],
-          {duration:380/speed,easing:'cubic-bezier(.22,.7,.25,1)'});
-      }
-    });
-    previous.current = next;
-  }, [month, fixedMap, past, names, speed]);
+  const duration = (all ? 320 : 1100) / speed;
+  const closing = (p: Product) => month < end && !!p.closed && monthIndex(p.closed) === month
+    && matchesAt(p, month - 1);
+  const shutdowns = products.filter(closing).length;
   const counts = Array.from({length:end-start+1}, (_,i) =>
     products.filter(p => matchesAt(p,start+i)).length);
   const peak = Math.max(1,...counts);
   const points = counts.map((n,i) => [i*600/(end-start),29-27*n/peak].join(',')).join(' ');
   const period = month === end ? 'Current' : formatMonth(month);
   const additions = visible.filter(p => p.first && monthIndex(p.first) === month).length;
+  const changes = month === end ? null : <small className="changes">
+    <span>+{additions} first seen</span>{' '}<span>{shutdowns ? '−' : ''}{shutdowns} shutdown{shutdowns === 1 ? '' : 's'}</span>
+  </small>;
   const dated = products.filter(p => p.mapped && p.first).length;
   const total = products.filter(p => p.mapped).length;
   const [focus, expand] = useState(false);
   const [notice, notify] = useState('');
   const [hover, inspect] = useState<{p: Product; x:number; y:number; above:boolean}>();
   useEffect(() => {
-    function escape(e: KeyboardEvent) { if (e.key === 'Escape' && !panel.current?.open) { if (cinema) { previous.current.clear(); showCinema(false); play(false); } else expand(false); } }
+    function escape(e: KeyboardEvent) { if (e.key === 'Escape' && !panel.current?.open) { if (cinema) { showCinema(false); play(false); } else expand(false); } }
     window.addEventListener('keydown', escape);
     return () => window.removeEventListener('keydown', escape);
   }, [cinema]);
@@ -136,24 +123,24 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
     const timer = setTimeout(() => {
       setMonth(Math.min(next, end));
       if (next >= end) play(false);
-    }, (all ? 320 : 1100) / speed);
+    }, duration);
     return () => clearTimeout(timer);
-  }, [month, playing, end, speed, all]);
+  }, [month, playing, end, duration]);
   return <div className={cinema ? "ab-explorer focused cinema" : focus ? "ab-explorer focused" : "ab-explorer wrap mid"} onScroll={() => inspect(undefined)}>
     {cinema && <div className="filmHead">
       <div><small>Assistant Benchmark</small><h2 className="page-title">The AI Agent Market Map</h2></div>
-      <div className="stamp">{period}<small>{visible.length} products</small></div>
-      <button aria-label="Exit cinema" onClick={() => {previous.current.clear(); showCinema(false); play(false);}}>×</button>
+      <div className="stamp">{period}<small>{visible.length} products</small>{changes}</div>
+      <button aria-label="Exit cinema" onClick={() => {showCinema(false); play(false);}}>×</button>
     </div>}
     <div className="intro">
       <div><h1 className="page-title">The AI Agent Market Map</h1>
       <aside className="page-sub">{visible.length} products · {groups.length} categories · Updated {new Date(asOf.slice(0,10)+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}</aside>
       <details className="method"><summary>How dates work</summary>
-        Products appear in the month of their earliest public evidence in our records, such as a launch, post, beta or waitlist. Earlier evidence may exist. Select a logo to see its source. We have dates for {dated} of {total} current products. Undated products appear only in the current snapshot.
+        Products appear in the month of their earliest public evidence in our records, such as a launch, post, beta or waitlist. Earlier evidence may exist. Select a logo to see its source. We have dates for {dated} of {total} current products. Blue marks first appearances. Red marks documented shutdowns. The current snapshot includes undated products and reflects the latest directory membership.
       </details></div>
       <div className="actions">
         <button className="watch" onClick={() => {
-          previous.current.clear(); directory(false); label(false); search(''); select(''); inspect(undefined);
+          directory(false); label(false); search(''); select(''); inspect(undefined);
           showCinema(true); setMonth(start); play(true);
         }}>▶ Cinema</button>
         <button onClick={() => expand(!focus)}>{focus ? '↙ Exit full screen' : '⛶ Full screen'}</button>
@@ -172,10 +159,16 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
     </div>
     <div ref={stage} className="stage"><div ref={grid} id="grid" className={[list && 'list', (list || cards.length < 2) && 'single', (names || category || query) && 'named'].filter(Boolean).join(' ')}>
       {!fixedMap && !visible.length && <button onClick={() => {search(''); select(''); jump(end);}}>No matches · Reset filters</button>}
-      {cards.map(({c, capacity, group}) => {
+      {cards.map(({c, slots, group}) => {
         return <section key={c} className={fixedMap ? "anchored" : undefined}>
           <button className="title" disabled={cinema} onClick={() => {if (cinema) return; select(category ? '' : c); window.scrollTo(0,0);}}>{c}<small>{group.length}</small>{cinema ? '' : category ? '×' : '↗'}</button>
-          <div className="tiles">{group.map(p => <a href={`/market-map/${p.id}`} key={p.id} data-product={p.id} className={month !== end && p.first && monthIndex(p.first) === month ? 'entry arrival' : 'entry'} aria-label={p.name} onPointerEnter={e => {
+          <div className="tiles" style={{animationDuration: duration+'ms'}}>{(fixedMap ? slots : group).map(p =>
+            !matches.has(p) ? closing(p) ?
+              <span key={'exit-'+p.id} aria-hidden="true" className="entry departure">
+                {p.logo ? <img src={p.logo} alt="" /> : p.name[0]}
+                {names && <span>{p.name}</span>}
+              </span> : <span key={'slot-'+p.id} aria-hidden="true" />
+            : <a href={`/market-map/${p.id}`} key={p.id} data-product={p.id} className={closing(p) ? "entry closedThisMonth" : month !== end && p.first && monthIndex(p.first) === month ? 'entry arrival' : 'entry'} aria-label={p.name} onPointerEnter={e => {
               if (e.pointerType !== 'mouse' || playing) return;
               const r = e.currentTarget.getBoundingClientRect();
               inspect({p,above:r.top>175,x:Math.max(12,Math.min(innerWidth-252,r.left-96)),y:r.top>175?r.top-6:r.bottom+6});
@@ -189,8 +182,6 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
             {(list || names || category || query) && <span>{p.name}</span>}
             {list && <small>{p.description || p.website}</small>}
           </a>)}
-            {fixedMap && Array.from({length:capacity-group.length}, (_,i) =>
-              <span key={'slot-'+i} aria-hidden="true" />)}
           </div>
         </section>;
       })}
@@ -199,7 +190,7 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
     {hover && <div className="hint" style={{left:hover.x,top:hover.y,transform:hover.above?'translateY(-100%)':undefined}}><b>{hover.p.name}</b>{hover.p.description}</div>}
     <div className="timeline">
       <button id="play" aria-label={playing ? 'Pause' : 'Play'} onClick={() => {if (month === end) setMonth(start); play(!playing);}}>{playing ? 'Ⅱ' : '▶'}</button>
-      <strong id="period">{period}<small>{month === end ? visible.length + ' shown' : '+' + additions + ' first seen'}</small></strong>
+      <strong id="period">{period}<small>{visible.length + ' shown'}</small>{!cinema && changes}</strong>
       <div className="track">
         <svg className="growth" viewBox="0 0 600 30" preserveAspectRatio="none" role="img" aria-label={`Products shown over time, from ${counts[0]} to ${counts[counts.length-1]}`}>
           <polygon points={'0,30 '+points+' 600,30'} fill="#548fff33" />

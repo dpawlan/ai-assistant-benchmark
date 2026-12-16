@@ -144,3 +144,25 @@ body:has(.ab-explorer.cinema){overflow:hidden}
   .departure,.closedThisMonth {background:#ffe2e5;box-shadow:0 0 0 2px #ed4053,0 0 11px #e128454d;border-radius:8px}
   .departure {pointer-events:none;opacity:0}
 }
+
+.ab-explorer :is(.filters,.timeline) select {
+  appearance:none;
+  padding-right:34px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25l4.5-4.5' fill='none' stroke='%23546274' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position:right 12px center;
+  background-repeat:no-repeat;
+  text-overflow:ellipsis;
+}
+.ab-explorer .timeline select {
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25l4.5-4.5' fill='none' stroke='%23e2e8f0' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+@media(max-width:720px){
+  .ab-explorer :is(.filters,.timeline) select {
+    padding-right:26px;
+    background-position:right 9px center;
+    background-size:10px auto;
+  }
+}
+@media(forced-colors:active){
+  .ab-explorer :is(.filters,.timeline) select {appearance:auto;background-image:none;padding-right:8px}
+}

@@ -47,8 +47,9 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
     observer.observe(frame); observer.observe(map); fit();
     return () => { observer.disconnect(); map.style.transform = ''; };
   }, [cinema]);
-  const matchesAt = (p: Product, month: number) => (!category || category === p.category)
-    && p.name.toLowerCase().includes(query.trim().toLowerCase())
+  const matchesFilter = (p: Product) => (!category || category === p.category)
+    && p.name.toLowerCase().includes(query.trim().toLowerCase());
+  const matchesAt = (p: Product, month: number) => matchesFilter(p)
     && (month === end ? past || p.mapped : p.first && monthIndex(p.first) <= month && (past || !p.closed || monthIndex(p.closed) > month));
   const visible = products.filter(p => matchesAt(p,month));
   // Anchor the map to the full inventory, independent of the timeline.
@@ -64,15 +65,25 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
   const duration = (all ? 320 : 1100) / speed;
   const closing = (p: Product) => month < end && !!p.closed && monthIndex(p.closed) === month
     && matchesAt(p, month - 1);
-  const shutdowns = products.filter(closing).length;
+
   const counts = Array.from({length:end-start+1}, (_,i) =>
     products.filter(p => matchesAt(p,start+i)).length);
   const peak = Math.max(1,...counts);
   const points = counts.map((n,i) => [i*600/(end-start),29-27*n/peak].join(',')).join(' ');
   const period = month === end ? 'Current' : formatMonth(month);
-  const additions = visible.filter(p => p.first && monthIndex(p.first) === month).length;
-  const changes = month === end ? null : <small className="changes">
-    <span>+{additions} first seen</span>{' '}<span>{shutdowns ? '−' : ''}{shutdowns} shutdown{shutdowns === 1 ? '' : 's'}</span>
+  // Count events independently of current membership so closed products stay in the arrival total.
+  const through = Math.min(month, end - 1);
+  const yearStart = Math.floor(through / 12) * 12;
+  const yearToDate = (field: 'first' | 'closed') => products.filter(p => {
+    const date = p[field];
+    if (!date || !matchesFilter(p)) return false;
+    const index = monthIndex(date);
+    return index >= yearStart && index <= through;
+  }).length;
+  const additions = yearToDate('first');
+  const shutdowns = yearToDate('closed');
+  const changes = <small className="changes">
+    {cinema ? 'YTD · ' : 'Year to date'}<span>+{additions} first seen</span>{' '}<span>{shutdowns ? '−' : ''}{shutdowns} shutdown{shutdowns === 1 ? '' : 's'}</span>
   </small>;
   const dated = products.filter(p => p.mapped && p.first).length;
   const total = products.filter(p => p.mapped).length;
@@ -136,7 +147,7 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
       <div><h1 className="page-title">The AI Agent Market Map</h1>
       <aside className="page-sub">{visible.length} products · {groups.length} categories · Updated {new Date(asOf.slice(0,10)+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}</aside>
       <details className="method"><summary>How dates work</summary>
-        Products appear in the month of their earliest public evidence in our records, such as a launch, post, beta or waitlist. Earlier evidence may exist. Select a logo to see its source. We have dates for {dated} of {total} current products. Blue marks first appearances. Red marks documented shutdowns. The current snapshot includes undated products and reflects the latest directory membership.
+        Products appear in the month of their earliest public evidence in our records, such as a launch, post, beta or waitlist. Earlier evidence may exist. Select a logo to see its source. We have dates for {dated} of {total} current products. Year-to-date totals count first appearances and documented shutdowns since January, including products that have since closed. Blue marks first appearances. Red marks documented shutdowns. The current snapshot includes undated products and reflects the latest directory membership.
       </details></div>
       <div className="actions">
         <button className="watch" onClick={() => {
@@ -190,7 +201,7 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
     {hover && <div className="hint" style={{left:hover.x,top:hover.y,transform:hover.above?'translateY(-100%)':undefined}}><b>{hover.p.name}</b>{hover.p.description}</div>}
     <div className="timeline">
       <button id="play" aria-label={playing ? 'Pause' : 'Play'} onClick={() => {if (month === end) setMonth(start); play(!playing);}}>{playing ? 'Ⅱ' : '▶'}</button>
-      <strong id="period">{period}<small>{visible.length + ' shown'}</small>{!cinema && changes}</strong>
+      <strong id="period">{period}<small>{visible.length} shown</small>{!cinema && changes}</strong>
       <div className="track">
         <svg className="growth" viewBox="0 0 600 30" preserveAspectRatio="none" role="img" aria-label={`Products shown over time, from ${counts[0]} to ${counts[counts.length-1]}`}>
           <polygon points={'0,30 '+points+' 600,30'} fill="#548fff33" />

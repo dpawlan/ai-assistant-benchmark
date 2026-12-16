@@ -329,3 +329,12 @@ _Updated 2026-12-15 vault scan (+7 rows)._
 - EU wait commentary alongside Gemini Spark; OpenClaw/Muse/Dots setup comparisons.
 
 **Feedback rows:** 211 (as of 2026-12-15)
+
+_Updated 2026-12-16 vault scan (+15 rows)._
+
+**New this scan:**
+- Complaints dominate: shared ChatGPT/Work/Codex quota, harness behavior, and limited usefulness for some tasks.
+- Bugs: missing macOS push notifications; long-standing Word doc creation failure reports.
+- Mixed hands-on notes (research/drafts vs scheduled posting); comparisons with Muse, Grok Bot, Dots.
+
+**Feedback rows:** 226 (as of 2026-12-16)

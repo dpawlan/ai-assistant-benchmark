@@ -41851,5 +41851,261 @@
     "source": "x",
     "collected_at": "2026-12-15",
     "notes": ""
+  },
+  {
+    "id": "2133204058425192948",
+    "agent": "grok-bot",
+    "quote": "Hermes Agent 1.0 just left beta. setup is now one question: pick the free model and you're chatting with zero API key\n\nmeanwhile someone on Grokbot's own team posted that usage burns too fast, listing six triggers reported by 570 users https://t.co/MKlceuNx35",
+    "author": "JonMacBiz",
+    "author_name": "Jon Mac",
+    "date": "2026-12-16",
+    "url": "https://x.com/JonMacBiz/status/2133204058425192948",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133211007098982765",
+    "agent": "grok-bot",
+    "quote": "@HoCayden Own inbox plus a named human owner is the right default. My Grok Bot has its own email, and I'm still the one who hits send.",
+    "author": "aferrari",
+    "author_name": "Alex Ferrari",
+    "date": "2026-12-16",
+    "url": "https://x.com/aferrari/status/2133211007098982765",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210803541320113",
+    "agent": "grok-bot",
+    "quote": "@JasonTezos eh. They asked me to pay up for grok bot.",
+    "author": "ahchoen",
+    "author_name": "Choen Lee",
+    "date": "2026-12-16",
+    "url": "https://x.com/ahchoen/status/2133210803541320113",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210775455998246",
+    "agent": "grok-bot",
+    "quote": "Grok Bot can now build you a real app and put it online. You just text it what you want\n\nIt came out on Monday. Before this you'd get some code and then have no idea what to do with it. Now the bot makes the pages, adds a database so it remembers things, sets up a login, puts it on the internet and hands you a link. It shows you a preview first and nothing goes live until you press publish\n\n6 small ones I'd ask for, copy and change the details:\n\n1. Rent split\n\"Make an app where 4 flatmates see who paid rent this month and who still owes. Everyone can mark their own payment\"\n\n2. Party page\n\"Make a page for my birthday on Saturday at 8. Friends write their name, if they're coming and what they bring. Show me the total\"\n\n3. Plant reminder\n\"Make an app with my plants and how often each one needs water. Show me today's thirsty ones at the top\"\n\n4. Book swap\n\"Make a shelf where people at work add books they can lend. Show which ones are free and who has the rest\"\n\n5. Dog walks\n\"Make a weekly plan for walking the dog. 3 people, two walks a day, anyone can take an empty spot\"\n\n6. Wish list\n\"Make a gift list for my birthday. Friends can mark a gift as taken so nobody buys the same thing, but hide it from me\"\n\nStart small. One screen, one job. Then ask for changes the way you'd text a friend, like \"make the button bigger\"\n\nThe annoying part: it's not free. You need a paid plan, Premium is $30 a month. And private apps ask people to sign in with Grok, so for a party page make it public and don't put your address in there\n\nWhat would you build first?",
+    "author": "0xANSTY",
+    "author_name": "ANSTY",
+    "date": "2026-12-16",
+    "url": "https://x.com/0xANSTY/status/2133210775455998246",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210726860771812",
+    "agent": "grok-bot",
+    "quote": "holy f*ck, i mapped 12 GitHub repos into a Grok Bot design QA team\n\nthe test case is painfully familiar. at 320 px, half the cart’s Pay button disappears.\n\nreproduce → fix the grid → test the total → check the keyboard → compare screenshots → human review\n\nhere’s what each repo does:\n\nREPRO BOT\n\n01 Storybook → isolates the checkout\nhttps://t.co/pzMgjvgOTm\n\n02 MSW → mocks a cart with a long product name\nhttps://t.co/0csmDedFeb\n\n03 Playwright → runs the checkout at 320 px\nhttps://t.co/G5nEYEDq1k\n\n04 Puppeteer → finds the row pushing the button off-screen\nhttps://t.co/Vm2LnaruAP\n\nCODE BOT\n\n05 Stylelint → checks the edited CSS\nhttps://t.co/RQkDPLeCTZ\n\n06 Vitest → checks the total after discounts\nhttps://t.co/aSSWye4jAQ\n\nACCESS BOT\n\n07 axe-core → checks labels and contrast\nhttps://t.co/hUdrNRID3Y\n\n08 user-event → tabs to Pay and presses Enter\nhttps://t.co/WYxUJuCW1M\n\nVISUAL BOT\n\n09 Pixelmatch → marks the pixels that changed\nhttps://t.co/BfQrKnq5zj\n\n10 BackstopJS → compares the cart at 320, 390 and 768 px\nhttps://t.co/N0BYvbfnIZ\n\nREVIEW BOT\n\n11 Lighthouse → audits the mobile page\nhttps://t.co/fUMP3f1Vvm\n\n12 Allure2 → puts test results and screenshots in one report\nhttps://t.co/zwrmiLRhZT\n\nthe fix shown in the video changes the grid from `22rem auto` to `minmax(0, 1fr) auto`. then the preview goes to a human for review.\n\nbookmark this before your next mobile checkout goes live ↓",
+    "author": "Yumzlef",
+    "author_name": "Yumzlef",
+    "date": "2026-12-16",
+    "url": "https://x.com/Yumzlef/status/2133210726860771812",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210377353920622",
+    "agent": "grok-bot",
+    "quote": "@ASankarraman And my grok bot says there is no code mode to use!!!! https://t.co/VBibqJM5mv",
+    "author": "phamannre",
+    "author_name": "Patrick Hamann",
+    "date": "2026-12-16",
+    "url": "https://x.com/phamannre/status/2133210377353920622",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133182191068762599",
+    "agent": "grok-bot",
+    "quote": "Yeah… exactly. Have you never used Openclaw, Hermes, or GrokBot? I suspect not if you don’t think Dot needs to be unlocked more. I didn’t say skydive needs a dot integration, I said dots need the skydive integration, those are two different things. Skydive is great on its own, dots are extremely limited. Expand your skills with other tools and you might understand what I’m saying.",
+    "author": "Maticated",
+    "author_name": "Mat Windle",
+    "date": "2026-12-16",
+    "url": "https://x.com/Maticated/status/2133182191068762599",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133158151893418115",
+    "agent": "grok-bot",
+    "quote": "@KristaMHilton Build an Hermes Agent bot for routines within Grokbot to save resources... thats what I do",
+    "author": "miltongeorgem",
+    "author_name": "Miltos George",
+    "date": "2026-12-16",
+    "url": "https://x.com/miltongeorgem/status/2133158151893418115",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210178258387396",
+    "agent": "grok-bot",
+    "quote": "@kobaHUB the part i rely on most is my skills. they're plain markdown files, so they moved with me when i switched to grok bot",
+    "author": "kamilbanc",
+    "author_name": "Kamil Banc",
+    "date": "2026-12-16",
+    "url": "https://x.com/kamilbanc/status/2133210178258387396",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210167969980524",
+    "agent": "grok-bot",
+    "quote": "@BreakingSpells Lately grok has been even worse than ChatGPT on that, and grok bot is completely useless. It whines about me calling people Asian.",
+    "author": "DoDeportations",
+    "author_name": "Department Of Deportations",
+    "date": "2026-12-16",
+    "url": "https://x.com/DoDeportations/status/2133210167969980524",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210126324469826",
+    "agent": "grok-bot",
+    "quote": "@maestrooth my grok bot team drafts my x replies every morning, and each one waits for me to post it myself",
+    "author": "kamilbanc",
+    "author_name": "Kamil Banc",
+    "date": "2026-12-16",
+    "url": "https://x.com/kamilbanc/status/2133210126324469826",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133210036499251507",
+    "agent": "grok-bot",
+    "quote": "holy f*ck. 45 days after i wiped my data, 63 sites put me back. grok bot removed them again\n\non Oct 28 grok bot wiped me from 164 sites\n\non Dec 12 i had it check all 164 again\n\ndata brokers don't stop at one deletion. they buy fresh lists and re-add you\n\nwhat grok bot found on https://t.co/9ldMvydrVr https://t.co/sx9P2IhcNU",
+    "author": "irongiantXBT",
+    "author_name": "Iron Giant",
+    "date": "2026-12-16",
+    "url": "https://x.com/irongiantXBT/status/2133210036499251507",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133209991255650619",
+    "agent": "grok-bot",
+    "quote": "@BigGuyLittleTie @grok @bot Fair, it can't pull data X doesn't expose. Where it earns its keep is repeat work: inbox triage, research, drafting, chasing loose ends. Are you doing $25 tasks or $1000-an-hour tasks? Hand it the $25 ones and keep the rest.",
+    "author": "wizzouk",
+    "author_name": "Craig “Wizzo” Fletcher",
+    "date": "2026-12-16",
+    "url": "https://x.com/wizzouk/status/2133209991255650619",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133209985446252732",
+    "agent": "grok-bot",
+    "quote": "grok bot with 1password connected is legit so crazy",
+    "author": "baldodev",
+    "author_name": "baldwin",
+    "date": "2026-12-16",
+    "url": "https://x.com/baldodev/status/2133209985446252732",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133209953166860580",
+    "agent": "grok-bot",
+    "quote": "grok bot is probably the most polished app of 2026\ni would even rank it above linear",
+    "author": "netapy",
+    "author_name": "Baudouin",
+    "date": "2026-12-16",
+    "url": "https://x.com/netapy/status/2133209953166860580",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133183326815171002",
+    "agent": "grok-bot",
+    "quote": "between @OpenAI Dots, @bot and @Muse \n\n@OpenAI Dots is worst, best is @bot and @Muse is good at somethings and okaish with some.\n\nUsing GPT 6.3 Astra in Work is whole different experience it outperforms almost any model but when you use same GPT 6.3 Astra in Dots it’s terrible.",
+    "author": "utkarsh1446",
+    "author_name": "Utkarsh Tiwari",
+    "date": "2026-12-16",
+    "url": "https://x.com/utkarsh1446/status/2133183326815171002",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
   }
 ]

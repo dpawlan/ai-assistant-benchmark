@@ -677,3 +677,13 @@ _Updated 2026-12-15 vault scan (+13 rows)._
 - Praise for $100 Hermes sub; history/tool-output size observations.
 
 **Feedback rows:** 516 (as of 2026-12-15)
+
+_Updated 2026-12-16 vault scan (+27 rows)._
+
+**New this scan:**
+- Use cases: Home Assistant on Mac mini; content-style twin; voice→landing page; local DeepSeek/Qwen edits; SSH server checks.
+- Praise for skills/memory, Android/local setups; feature request for Skydive-like capabilities.
+- Complaints: UI after update; weak on some local GPU setups; a few call it useless vs Pi/t3code stacks.
+- Comparisons with Grok Bot, Muse, OpenClaw, and Gemini Neon context tradeoffs; token/cache observations.
+
+**Feedback rows:** 543 (as of 2026-12-16)

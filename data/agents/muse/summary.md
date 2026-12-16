@@ -764,3 +764,12 @@ _Updated 2026-12-15 vault scan (+18 rows)._
 - Desire for Charm hardware; Physical AI / in-car context commentary.
 
 **Feedback rows:** 654 (as of 2026-12-15)
+
+_Updated 2026-12-16 vault scan (+21 rows)._
+
+**New this scan:**
+- Use cases: groceries, shopping, Gmail/Drive triage, gym logs, travel playlists, overnight task lists, avatar/image work.
+- Praise for image/video quality, quota endurance, and follow-up research after chats.
+- Comparisons with ChatGPT/Dots and self-hosted Hermes/OpenClaw; WhatsApp access and triage limits noted.
+
+**Feedback rows:** 675 (as of 2026-12-16)

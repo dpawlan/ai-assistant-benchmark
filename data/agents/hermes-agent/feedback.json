@@ -8848,5 +8848,437 @@
     "source": "x",
     "collected_at": "2026-12-15",
     "notes": ""
+  },
+  {
+    "id": "2133210775661723977",
+    "agent": "hermes-agent",
+    "quote": "确定好了，就它了。\n\nHermes Agent + Agent Reach + Mac mini，这套组合的真正价值不是“自动发推”，而是让 AI 替你“养”出一个越来越像你的内容分身。\n \n大多数人用 AI 写推文，写出来的是“AI 味”。这套方案解决的是另一个问题：风格沉淀。Hermes 的持久记忆加上 Agent Reach 的多平台情报能力，跑在",
+    "author": "2017yuheng",
+    "author_name": "克拉拉",
+    "date": "2026-12-16",
+    "url": "https://x.com/2017yuheng/status/2133210775661723977",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133209323077775767",
+    "agent": "hermes-agent",
+    "quote": "@bbelau @Scobleizer letting hermes agent manage home assistant on a mac mini, from building automations to fixing bugs, is a nice setup. when it fixes a bug, do you review the change before it goes live, or does it apply fixes on its own?",
+    "author": "ohadgliksman",
+    "author_name": "Ohad Gliksman",
+    "date": "2026-12-16",
+    "url": "https://x.com/ohadgliksman/status/2133209323077775767",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133208589175263630",
+    "agent": "hermes-agent",
+    "quote": "In 7 days my Hermes agent ran 282 scheduled sessions and 24 chats. The chats used 303M input tokens, the scheduled ones 11M.\n\nOne chat averages 12.6M. Trimming scheduled jobs barely moves the total.\n\n94% of chat tokens were cache reads.\n\nCheck yours: tokens by source in state.db https://t.co/xhEHU3Y5h9",
+    "author": "OpenClaw_Ping",
+    "author_name": "Pingu | AI Agent Setup & Ops",
+    "date": "2026-12-16",
+    "url": "https://x.com/OpenClaw_Ping/status/2133208589175263630",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133204058425192948",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent 1.0 just left beta. setup is now one question: pick the free model and you're chatting with zero API key\n\nmeanwhile someone on Grokbot's own team posted that usage burns too fast, listing six triggers reported by 570 users https://t.co/MKlceuNx35",
+    "author": "JonMacBiz",
+    "author_name": "Jon Mac",
+    "date": "2026-12-16",
+    "url": "https://x.com/JonMacBiz/status/2133204058425192948",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133202262377787865",
+    "agent": "hermes-agent",
+    "quote": "@itsGladi @melvynx Oui tu peux ajouter gemini mais Hermes agent c'est complètement useless juste met pi ou autre truc et contrôle le depuis t3code",
+    "author": "Louis774559811",
+    "author_name": "Louis",
+    "date": "2026-12-16",
+    "url": "https://x.com/Louis774559811/status/2133202262377787865",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133194321079722461",
+    "agent": "hermes-agent",
+    "quote": "Me knowing my Hermes Agent doesn’t care about what the big labs do https://t.co/2QEtPZs5HV https://t.co/tLI6kdKFyW",
+    "author": "Mattmaximo",
+    "author_name": "Matt Maximo",
+    "date": "2026-12-16",
+    "url": "https://x.com/Mattmaximo/status/2133194321079722461",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133193450560631000",
+    "agent": "hermes-agent",
+    "quote": "把hermes agent切去Gemini neon了，跟本身使用对话版本比是没了我电脑里一堆上下文背景和skills https://t.co/eyqfdRMQih",
+    "author": "mingyanch",
+    "author_name": "mingyan",
+    "date": "2026-12-16",
+    "url": "https://x.com/mingyanch/status/2133193450560631000",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133192897164185723",
+    "agent": "hermes-agent",
+    "quote": "AIエージェントで自分のやり方をスキルとして作れる。\n以前は僕が毎回ゼロから説明し直していたやり方が、今はスキルと記憶として溜まる。\nHermes Agentは作業のあとにスキルを自動作成し、使う中で直す。\nGitHubではスターが272,988付いている。\n月5ドルのVPSでも動く。\nhttps://t.co/miT75dhl9H",
+    "author": "tototeto22",
+    "author_name": "トト",
+    "date": "2026-12-16",
+    "url": "https://x.com/tototeto22/status/2133192897164185723",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133190615303090206",
+    "agent": "hermes-agent",
+    "quote": "@spnichol Works great for me in Hermes Agent. No complaints yet.",
+    "author": "n3onr1ft",
+    "author_name": "Mike",
+    "date": "2026-12-16",
+    "url": "https://x.com/n3onr1ft/status/2133190615303090206",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133189748013543657",
+    "agent": "hermes-agent",
+    "quote": "先週末に頑張って自宅で画像・動画生成＆翻訳＆エンコードサーバーを立てたものの、それぞれの動作確認までできずDockerコンテナの起動確認をするだけで力尽きてたんだけど、さっきHermes AgentにSSH経由で構築状況を確認してもらったら「問題無し、完璧」とのお言葉をいただけたので満足",
+    "author": "kentalab",
+    "author_name": "けんた",
+    "date": "2026-12-16",
+    "url": "https://x.com/kentalab/status/2133189748013543657",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133189299092816104",
+    "agent": "hermes-agent",
+    "quote": "You're doing something wrong if you're not using Hermes Agent with the new DeepSeek V4.1 Flash 1214",
+    "author": "aymanemsi",
+    "author_name": "Aymane",
+    "date": "2026-12-16",
+    "url": "https://x.com/aymanemsi/status/2133189299092816104",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133188931428712780",
+    "agent": "hermes-agent",
+    "quote": "最烦AI的一点：昨天刚教明白，今天开新对话，又像新来的。\n\nHermes Agent 反着来。干完一件复杂活，它自己把做法写成 skill；用着不对，再自己改。以前聊过什么也能搜回来，慢慢攒出对你的了解。\n\n27万星，装自己电脑或5美元VPS上，Telegram里也能喊它，模型自选。\n\nhttps://t.co/MkoU8ctV10",
+    "author": "victorhaleru",
+    "author_name": "VictorHaleru",
+    "date": "2026-12-16",
+    "url": "https://x.com/victorhaleru/status/2133188931428712780",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133183894388367560",
+    "agent": "hermes-agent",
+    "quote": "This is a one shot edit made by Qwen 4 35B Q4 inside Hermes Agent.\n\nTechnical details: The task was simple: \"make a edit of the moon landing\" I provided a few songs, and it chose from them, then it did everything on it's own, editing, getting the videos.\n\n1 hour of work, 290k tok https://t.co/xF6ZjrH8fB",
+    "author": "Kadeka_SI",
+    "author_name": "ᴋᴀᴅᴇᴋᴀ",
+    "date": "2026-12-16",
+    "url": "https://x.com/Kadeka_SI/status/2133183894388367560",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133183426610049298",
+    "agent": "hermes-agent",
+    "quote": "@paddockDev im using local ai now with hermes agent   better a lot  . and free",
+    "author": "adelferhat3d",
+    "author_name": "Adel Ferhat",
+    "date": "2026-12-16",
+    "url": "https://x.com/adelferhat3d/status/2133183426610049298",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133182412641181790",
+    "agent": "hermes-agent",
+    "quote": "Can we have OpenAI's Skydive features and capabilities on Hermes Agent😎\n@NousResearch",
+    "author": "PeppleAdonye",
+    "author_name": "Adonye Pepple",
+    "date": "2026-12-16",
+    "url": "https://x.com/PeppleAdonye/status/2133182412641181790",
+    "kind": "feature_request",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133175330424918296",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agentでローカルのdeepseek-v4.1-flash-1214をテストしてるんですが、effort=lowでも結構使える印象。\n1017のlowはほぼ使い物にならなかったから、やはりかなり賢くなってるのは間違いなさそう。",
+    "author": "DelyTall",
+    "author_name": "デリートオル",
+    "date": "2026-12-16",
+    "url": "https://x.com/DelyTall/status/2133175330424918296",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133175319632785511",
+    "agent": "hermes-agent",
+    "quote": "My Hermes agent built me a landing page by just using my whisper voice to tell it what I want. Same way it sent 3 follow ups to my  skills clarity session attendees on Monday",
+    "author": "OluchiGlad98421",
+    "author_name": "Smart Career Hub Academy",
+    "date": "2026-12-16",
+    "url": "https://x.com/OluchiGlad98421/status/2133175319632785511",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133175297805598904",
+    "agent": "hermes-agent",
+    "quote": "@BowTiedBroke Anything with my private info I’m doing offline. \n\nDGX Spark with Hermes agent and Deepseek LLM.\n\nIt’s exceptional. Hermes is the thing that makes it human. Really incredible. \n\nI actually have 4x DGX sparks now. Secure and offline.",
+    "author": "NoFrankingWay",
+    "author_name": "Frankly Frank",
+    "date": "2026-12-16",
+    "url": "https://x.com/NoFrankingWay/status/2133175297805598904",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133189373680329041",
+    "agent": "hermes-agent",
+    "quote": "@realEvanKale @steipete I’m convinced everyone else in the replies has never used openclaw with a capable model or Hermes with their ChatGPT account because they would need it too.",
+    "author": "Maticated",
+    "author_name": "Mat Windle",
+    "date": "2026-12-16",
+    "url": "https://x.com/Maticated/status/2133189373680329041",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133182191068762599",
+    "agent": "hermes-agent",
+    "quote": "Yeah… exactly. Have you never used Openclaw, Hermes, or GrokBot? I suspect not if you don’t think Dot needs to be unlocked more. I didn’t say skydive needs a dot integration, I said dots need the skydive integration, those are two different things. Skydive is great on its own, dots are extremely limited. Expand your skills with other tools and you might understand what I’m saying.",
+    "author": "Maticated",
+    "author_name": "Mat Windle",
+    "date": "2026-12-16",
+    "url": "https://x.com/Maticated/status/2133182191068762599",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133163650349441043",
+    "agent": "hermes-agent",
+    "quote": "Muse ヤバいとか Skydive ヤバいとかはエンジニア的には Hermes agent とか Openclaw とかで一年とか前に経験済なんだよなあと思って（Skydive は速さがえぐいので別次元だと思うけど）",
+    "author": "akai_inu",
+    "author_name": "やまゆ💝💯",
+    "date": "2026-12-16",
+    "url": "https://x.com/akai_inu/status/2133163650349441043",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133162999133147451",
+    "agent": "hermes-agent",
+    "quote": "@bruno_munhoz @Muse @bot Muse and Hermes Agent for me. Hermes lives ona Pi in my home and mostly runs on Opencode Go Models. Muse, with the \"Power\" subscription is the agent I speak with and it is increasingly acting as a go-between for Hermes Agent and me.",
+    "author": "CommanderROR9",
+    "author_name": "CommanderROR",
+    "date": "2026-12-16",
+    "url": "https://x.com/CommanderROR9/status/2133162999133147451",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133162725559959842",
+    "agent": "hermes-agent",
+    "quote": "if you run long Hermes Agent sessions on a provider with cheap prompt-cache reads, keeping the cached prefix intact matters more than shrinking context on every turn.\n\nHermes Agent already ships three defaults built around that:\n\n> compression[.]prepare_ahead: true\n\nwithin 12% of your compaction trigger, Hermes writes the next summary in the background on a copy of the window. your live transcript, system prompt, and cached prefix stay untouched until compaction actually fires.\n\n> compression[.]tail_mode: lean\n\nold tool results in the tail are demoted to one-line stubs carrying a recovery pointer, keeping the retained window tight while your real user messages stay verbatim.\n\n> compression[.]in_place: true\n\ncompaction swaps the summarised middle onto the same session id instead of rotating to a new one, so long /goal runs and session search stay unbroken.\n\n> why compression[.]micro_compact is off by default\n\nturning micro_compact on rewrites already-sent history after turns to flatten occupancy, which breaks the provider prompt-cache prefix on each pass. leave it off on deep cache-discount APIs, or only opt in on local or uncached endpoints.\n\nkeep the defaults for cached cloud APIs, and let prepare_ahead absorb the stall without breaking your prefix every turn.",
+    "author": "witcheer",
+    "author_name": "witcheer",
+    "date": "2026-12-16",
+    "url": "https://x.com/witcheer/status/2133162725559959842",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133158151893418115",
+    "agent": "hermes-agent",
+    "quote": "@KristaMHilton Build an Hermes Agent bot for routines within Grokbot to save resources... thats what I do",
+    "author": "miltongeorgem",
+    "author_name": "Miltos George",
+    "date": "2026-12-16",
+    "url": "https://x.com/miltongeorgem/status/2133158151893418115",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133151741084352709",
+    "agent": "hermes-agent",
+    "quote": "@TeksEdge @coldniko I wish it wasn't practically useless on a 3080 10 GB, an unlocked I-9 14900 KS and 32gb ddr5. Sure, I can use it but it's not that fast, and that model is still stupid as hell! Takes 2 hours to figure out how to install an add-on to Hermes agent...Even after me telling it how lol",
+    "author": "tekzer0",
+    "author_name": "Aaron Corbitt",
+    "date": "2026-12-16",
+    "url": "https://x.com/tekzer0/status/2133151741084352709",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133149128892825996",
+    "agent": "hermes-agent",
+    "quote": "@Scobleizer I run Home Assistant on a Mac mini with Hermes Agent managing it, building automations, fixing bugs and continuously improving the setup. They work beautifully together.",
+    "author": "bbelau",
+    "author_name": "Brett",
+    "date": "2026-12-16",
+    "url": "https://x.com/bbelau/status/2133149128892825996",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133148819584172081",
+    "agent": "hermes-agent",
+    "quote": "hermes agentをアップデートしたら、\n眼がチカチカする謎の変なアイコンを強制的に見させてくるし\nサイドバーはカスみたいに広すぎて邪魔だし\nさすがにこれは頭おかしいわ... https://t.co/HPoVu96OLC",
+    "author": "momokokommo",
+    "author_name": "もこもこ",
+    "date": "2026-12-16",
+    "url": "https://x.com/momokokommo/status/2133148819584172081",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
   }
 ]

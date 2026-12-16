@@ -542,3 +542,12 @@ _Updated 2026-12-15 vault scan (+19 rows)._
 - Complaints on hypocrisy / shared problems with setups.
 
 **Feedback rows:** 338 (as of 2026-12-15)
+
+_Updated 2026-12-16 vault scan (+12 rows)._
+
+**New this scan:**
+- Use cases: unattended builds while away; local Gemma routing; agent phone/SMS shopping; Visa gift-card purchases.
+- Praise for collaboration/auto-summary updates; complaints that it is too heavy; crypto-skill caution on ClawHub.
+- Comparisons with Hermes, Muse, Omarchy, and multi-agent unlock debates.
+
+**Feedback rows:** 350 (as of 2026-12-16)

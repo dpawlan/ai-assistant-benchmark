@@ -885,3 +885,12 @@ _Updated 2026-12-15 vault scan (+22 rows)._
 - Bug: some Grok Bot messages hang without a reply (14 Dec outage).
 
 **Feedback rows:** 1948 (as of 2026-12-15)
+
+_Updated 2026-12-16 vault scan (+16 rows)._
+
+**New this scan:**
+- Use cases: own-email send control; app publishing; design QA across repos; morning X reply drafts; skills as markdown; privacy wipe/removal loops.
+- Praise for polish and 1Password-connected workflows; complaints on paywalls, refusal tone, and missing code mode.
+- Comparisons with Hermes/OpenClaw/Dots/Muse in multi-agent stacks.
+
+**Feedback rows:** 1964 (as of 2026-12-16)

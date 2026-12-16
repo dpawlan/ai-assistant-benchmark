@@ -452,3 +452,10 @@ _Updated 2026-12-14 vault scan (+1 row)._
 - Meta cuts Instinct WhatsApp in India and the US; stays on elsewhere.
 
 **Feedback rows:** 371 (as of 2026-12-14)
+
+_Updated 2026-12-16 vault scan (+1 row)._
+
+**New this scan:**
+- Use case: iMessage group chat with family + Instinct agent.
+
+**Feedback rows:** 372 (as of 2026-12-16)

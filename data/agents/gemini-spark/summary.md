@@ -265,3 +265,10 @@ _Updated 2026-12-15 vault scan (+3 rows)._
 - Wait comparisons with ChatGPT Dots rollout lag.
 
 **Feedback rows:** 88 (as of 2026-12-15)
+
+_Updated 2026-12-16 vault scan (+1 row)._
+
+**New this scan:**
+- Comparison: new Gemini agent framed as Spark re-skinned; little difference vs Task mode noted.
+
+**Feedback rows:** 89 (as of 2026-12-16)

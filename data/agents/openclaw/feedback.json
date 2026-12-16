@@ -5787,5 +5787,197 @@
     "source": "x",
     "collected_at": "2026-12-15",
     "notes": ""
+  },
+  {
+    "id": "2133196277110186131",
+    "agent": "openclaw",
+    "quote": "@openclaw Agents collaborating reliably plus auto-summaries make this OpenClaw update a big win for long chats.",
+    "author": "Teachwilson6",
+    "author_name": "Wilson AI",
+    "date": "2026-12-16",
+    "url": "https://x.com/Teachwilson6/status/2133196277110186131",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133195713840582929",
+    "agent": "openclaw",
+    "quote": "AGI is here… I’m out eating and walking and through my openclaw agent im building…\n\n- testing libraries\n- baking demo videos\n- post training models\n- vibing hardwar\n- and running similations on everything\n\nWhat a time to be alive. P.s the skewers were a hit 🤌 https://t.co/87YKEFOHSz",
+    "author": "vincent_koc",
+    "author_name": "Vincent Koc",
+    "date": "2026-12-16",
+    "url": "https://x.com/vincent_koc/status/2133195713840582929",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133195563130585555",
+    "agent": "openclaw",
+    "quote": "@gubatron This is not new:) Jimmy (my OpenClaw agent) had his own phone almost a year ago and used text messages to buy used HW:)",
+    "author": "vpavlin",
+    "author_name": "Václav Pavlín | λ",
+    "date": "2026-12-16",
+    "url": "https://x.com/vpavlin/status/2133195563130585555",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133190020156805492",
+    "agent": "openclaw",
+    "quote": "API 账单最冤的部分，是拿顶级模型干打杂的活。\n\n我后来把 Gemma 4 跑在本地，又接进 OpenClaw。不是想替代云端大模型，就是给高频小事找个便宜打手。跑起来其实就三步：装 Ollama，拉 Gemma 4，先在本地聊通，再把接口接给 OpenClaw 分流。\n\n我现在这么分工，照着抄就行：\n\n1. 本地接高频低风险的：摘要初稿、标题候选、文本分类、格式整理。错了改一下就行，不值得每次按 token 付钱。\n2. 云端留给难活：长文推理、复杂代码、要查证的结论。本地模型省的是钱，顶级模型省的是返工，这笔账别算反。\n3. 速度别只看首字。本地不用排队、断网也能跑，但机器配置差，生成长文照样慢；云端快是快，调用一多，账单和限额一起找上门。\n4. 隐私敏感的文本优先本地。草稿、内部笔记这类，先在自己机器里过一遍，少往外送一份是一份。\n5. 先拿一周真实任务试分流。哪类活本地总出错，就送回云端，别为了省钱硬扛，返工时间比 API 费贵。\n\n说到底，本地模型不是平替，是分工。把打杂的活接走，云端预算留给真正需要脑子的地方，账单看着都顺眼一点。 #AI #本地模型",
+    "author": "JabenChou",
+    "author_name": "Nasply",
+    "date": "2026-12-16",
+    "url": "https://x.com/JabenChou/status/2133190020156805492",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133189815906566297",
+    "agent": "openclaw",
+    "quote": "Omarchy reminds me of OpenClaw. I've been using it the last couple weeks and it feels like when I started using open claw in January and my mind was opened to how agents would work in the future. Openclaw then inspired Muse, Dots,Duet and many others.\n\n @dhh has cooked with @omarchy. It's such a clean and seamless OS to use and how it puts agents right at the center makes me question why I would want to use any other OS in future. While it's still a bit technical so isn't right for everyone (just like openclaw was), it will likely inspire the other OSs to adapt just like Openclaw did for agents. Although it probably won't be as quick given harder switching costs of OSs, but I certainly hope Microsoft, Apple and Google are watching and learning",
+    "author": "AlanShiflett",
+    "author_name": "Alan Shiflett",
+    "date": "2026-12-16",
+    "url": "https://x.com/AlanShiflett/status/2133189815906566297",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133189373680329041",
+    "agent": "openclaw",
+    "quote": "@realEvanKale @steipete I’m convinced everyone else in the replies has never used openclaw with a capable model or Hermes with their ChatGPT account because they would need it too.",
+    "author": "Maticated",
+    "author_name": "Mat Windle",
+    "date": "2026-12-16",
+    "url": "https://x.com/Maticated/status/2133189373680329041",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133187577561977000",
+    "agent": "openclaw",
+    "quote": "@HuggingModels OpenClaw is too heavy, and I stopped using it a long time ago.",
+    "author": "deeplinkc",
+    "author_name": "YunFei",
+    "date": "2026-12-16",
+    "url": "https://x.com/deeplinkc/status/2133187577561977000",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133182838187147533",
+    "agent": "openclaw",
+    "quote": "OpenClawに「モデルをDeepSeek V4.1-Flash-1214(OpenCode Go)に変えて」って頼んだら、「もうなってるよ🦞」と\n\nなんで？😂",
+    "author": "neko_yanagee",
+    "author_name": "猫🐈‍⬛ニャナギー𝕏",
+    "date": "2026-12-16",
+    "url": "https://x.com/neko_yanagee/status/2133182838187147533",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133182364662796434",
+    "agent": "openclaw",
+    "quote": "@wardenprotocol @openclaw Official publisher status on ClawHub is honestly the only reason I'd try a crypto skill here. Way too much sketchy stuff floating around, clean to see a verified setup for Base and Solana.",
+    "author": "wennnichtwer",
+    "author_name": "kryptoBaum",
+    "date": "2026-12-16",
+    "url": "https://x.com/wennnichtwer/status/2133182364662796434",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133182191068762599",
+    "agent": "openclaw",
+    "quote": "Yeah… exactly. Have you never used Openclaw, Hermes, or GrokBot? I suspect not if you don’t think Dot needs to be unlocked more. I didn’t say skydive needs a dot integration, I said dots need the skydive integration, those are two different things. Skydive is great on its own, dots are extremely limited. Expand your skills with other tools and you might understand what I’m saying.",
+    "author": "Maticated",
+    "author_name": "Mat Windle",
+    "date": "2026-12-16",
+    "url": "https://x.com/Maticated/status/2133182191068762599",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133163650349441043",
+    "agent": "openclaw",
+    "quote": "Muse ヤバいとか Skydive ヤバいとかはエンジニア的には Hermes agent とか Openclaw とかで一年とか前に経験済なんだよなあと思って（Skydive は速さがえぐいので別次元だと思うけど）",
+    "author": "akai_inu",
+    "author_name": "やまゆ💝💯",
+    "date": "2026-12-16",
+    "url": "https://x.com/akai_inu/status/2133163650349441043",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
+  },
+  {
+    "id": "2133176251246657767",
+    "agent": "openclaw",
+    "quote": "OpenClawにVisaギフトカード5000円をあげて、買い物さしてみた。500円以下で適当に買ってっていったらダウンロードするゲーム買ってきた。でも、君のUbuntu GUIついてないから遊べないんだな。キャプチャと3Dセキュアが鬼門。\nElectrum入れてビットコインも渡してみたが、クリプトの方が買い物は全然楽",
+    "author": "chan2001x",
+    "author_name": "Cantik🌟",
+    "date": "2026-12-16",
+    "url": "https://x.com/chan2001x/status/2133176251246657767",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-16",
+    "notes": ""
   }
 ]

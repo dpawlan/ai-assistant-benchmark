@@ -62,9 +62,56 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
   })).filter(card => fixedMap || card.group.length);
   const groups = cards.map(card => card.group).filter(group => group.length);
   const grid = useRef<HTMLDivElement>(null);
-  const duration = (all ? 320 : 1100) / speed;
+
   const closing = (p: Product) => month < end && !!p.closed && monthIndex(p.closed) === month
     && matchesAt(p, month - 1);
+
+  const duration = (all ? 420 : !past && products.some(closing) ? 1900 : 1350) / speed;
+  // Reserve the full category height but animate between consecutive packed grids.
+  useLayoutEffect(() => {
+    if (!fixedMap || !grid.current || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const effects: Animation[] = [];
+    for (const tiles of grid.current.querySelectorAll<HTMLElement>('.tiles')) {
+      const cells = Array.from(tiles.children) as HTMLElement[];
+      const hasExit = tiles.querySelector('.departure') !== null;
+      const delay = hasExit ? duration * .56 : 0;
+      const span = duration - delay;
+      const arrivals = tiles.querySelectorAll('.arrival').length;
+      let rank = 0;
+      for (const cell of cells) {
+        if (cell.classList.contains('arrival')) {
+          const stagger = rank++ / Math.max(1, arrivals - 1);
+          effects.push(cell.animate([
+            {opacity:0,transform:'translateY(6px) scale(.55)'},
+            {opacity:1,transform:'scale(1.06)',offset:.72},
+            {opacity:1,transform:'scale(1)'}
+          ], {delay:delay + span * ((hasExit ? .4 : .06) + (hasExit ? .24 : .55) * stagger), duration:span * .35, fill:'backwards', easing:'ease-out'}));
+        } else if (cell.dataset.from) {
+          const source = cells[Number(cell.dataset.from)];
+          if (!source) continue;
+          const dx = source.offsetLeft - cell.offsetLeft, dy = source.offsetTop - cell.offsetTop;
+          const from = 'translate('+dx+'px,'+dy+'px)';
+          if (cell.classList.contains('departure')) {
+            effects.push(cell.animate([
+              {transform:from,opacity:1,offset:0}, {transform:from,opacity:1,offset:.42},
+              {transform:from+' scale(.35)',opacity:0,offset:.56},
+              {transform:from+' scale(.35)',opacity:0}
+            ], {duration,fill:'both',easing:'linear'}));
+          } else if (dx || dy) {
+            // Wrap at row edges instead of crossing the intervening logos.
+            const path = dy ? [
+              {transform:from,opacity:1},
+              {transform:'translate('+(dx-16)+'px,'+dy+'px)',opacity:0,offset:.45},
+              {transform:'translateX(16px)',opacity:0,offset:.46},
+              {transform:'none',opacity:1}
+            ] : [{transform:from},{transform:'none'}];
+            effects.push(cell.animate(path,{delay,duration:span*.68,fill:'backwards',easing:'cubic-bezier(.35,0,.2,1)'}));
+          }
+        }
+      }
+    }
+    return () => effects.forEach(effect => effect.cancel());
+  }, [month, fixedMap, past, names, duration, cinema, start]);
 
   const counts = Array.from({length:end-start+1}, (_,i) =>
     products.filter(p => matchesAt(p,start+i)).length);
@@ -171,15 +218,14 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
     <div ref={stage} className="stage"><div ref={grid} id="grid" className={[list && 'list', (list || cards.length < 2) && 'single', (names || category || query) && 'named'].filter(Boolean).join(' ')}>
       {!fixedMap && !visible.length && <button onClick={() => {search(''); select(''); jump(end);}}>No matches · Reset filters</button>}
       {cards.map(({c, slots, group}) => {
+        const before = fixedMap && month < end && month > start ? slots.filter(p => matchesAt(p,month-1)) : [];
+        const order = new Map(before.map((p,i) => [p.id,i]));
+        const packed = fixedMap ? slots.filter(p => matches.has(p)) : group;
+        const exits = before.filter(p => !matches.has(p) && closing(p));
         return <section key={c} className={fixedMap ? "anchored" : undefined}>
           <button className="title" disabled={cinema} onClick={() => {if (cinema) return; select(category ? '' : c); window.scrollTo(0,0);}}>{c}<small>{group.length}</small>{cinema ? '' : category ? '×' : '↗'}</button>
-          <div className="tiles" style={{animationDuration: duration+'ms'}}>{(fixedMap ? slots : group).map(p =>
-            !matches.has(p) ? closing(p) ?
-              <span key={'exit-'+p.id} aria-hidden="true" className="entry departure">
-                {p.logo ? <img src={p.logo} alt="" /> : p.name[0]}
-                {names && <span>{p.name}</span>}
-              </span> : <span key={'slot-'+p.id} aria-hidden="true" />
-            : <a href={`/market-map/${p.id}`} key={p.id} data-product={p.id} className={closing(p) ? "entry closedThisMonth" : month !== end && p.first && monthIndex(p.first) === month ? 'entry arrival' : 'entry'} aria-label={p.name} onPointerEnter={e => {
+          <div className="tiles">{packed.map(p =>
+            <a data-from={order.get(p.id)} href={`/market-map/${p.id}`} key={p.id} data-product={p.id} className={closing(p) ? "entry closedThisMonth" : month !== end && p.first && monthIndex(p.first) === month ? 'entry arrival' : 'entry'} aria-label={p.name} onPointerEnter={e => {
               if (e.pointerType !== 'mouse' || playing) return;
               const r = e.currentTarget.getBoundingClientRect();
               inspect({p,above:r.top>175,x:Math.max(12,Math.min(innerWidth-252,r.left-96)),y:r.top>175?r.top-6:r.bottom+6});
@@ -193,6 +239,12 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
             {(list || names || category || query) && <span>{p.name}</span>}
             {list && <small>{p.description || p.website}</small>}
           </a>)}
+            {exits.map(p => <span key={'exit-'+p.id} data-from={order.get(p.id)} aria-hidden="true" className="entry departure">
+              {p.logo ? <img src={p.logo} alt="" /> : p.name[0]}
+              {names && <span>{p.name}</span>}
+            </span>)}
+            {fixedMap && Array.from({length:slots.length-packed.length-exits.length}, (_,i) =>
+              <span key={'slot-'+i} aria-hidden="true" />)}
           </div>
         </section>;
       })}
@@ -208,7 +260,7 @@ export default function Explorer({ products, asOf }: { products: Product[]; asOf
           <polyline points={points} fill="none" stroke="#82b1ff" strokeWidth="1.6" vectorEffect="non-scaling-stroke"/>
         </svg>
         <div className="rail">
-        <span style={{width: ((month-start)/(end-start)*100)+'%', transitionDuration: playing && month !== start ? ((all ? 320 : 1100)/speed)+'ms' : '0ms'}} />
+        <span style={{width: ((month-start)/(end-start)*100)+'%', transitionDuration: playing && month !== start ? duration+'ms' : '0ms'}} />
         <input id="slider" aria-label="Timeline" aria-valuetext={period} type="range" min={start} max={end} value={month} onChange={e => jump(+e.target.value)} /></div>
         <div><span>{formatMonth(start)}</span><span>{formatMonth(Math.floor((start+end)/2))}</span><span>Current</span></div></div>
       <select aria-label="Range" value={all ? 'all' : 'recent'} onChange={e => {setAll(e.target.value === 'all'); jump(end);}}><option value="recent">12 months</option><option value="all">All years</option></select>

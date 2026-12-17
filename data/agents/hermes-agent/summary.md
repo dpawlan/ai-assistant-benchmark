@@ -687,3 +687,13 @@ _Updated 2026-12-16 vault scan (+27 rows)._
 - Comparisons with Grok Bot, Muse, OpenClaw, and Gemini Neon context tradeoffs; token/cache observations.
 
 **Feedback rows:** 543 (as of 2026-12-16)
+
+_Updated 2026-12-17 vault scan (+28 rows)._
+
+**New this scan:**
+- Mobile/iOS/Android app rollout: mini-tools in chat, localhost without sub, Computer Use on Linux.
+- Use cases: Simplex multi-agent stacks; financial-news monitoring; Briefing Editions; local archives; managing other Hermes profiles.
+- Praise for toolkit/MoA flexibility and self-hosted free setups; complaints on redesign heaviness, paywalled mobile, and late mobile vs Muse.
+- Comparisons with Grok Bot/Muse on proactivity; tips for silent cron/webhooks.
+
+**Feedback rows:** 571 (as of 2026-12-17)

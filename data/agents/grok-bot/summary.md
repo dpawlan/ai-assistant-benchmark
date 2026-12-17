@@ -894,3 +894,12 @@ _Updated 2026-12-16 vault scan (+16 rows)._
 - Comparisons with Hermes/OpenClaw/Dots/Muse in multi-agent stacks.
 
 **Feedback rows:** 1964 (as of 2026-12-16)
+
+_Updated 2026-12-17 vault scan (+24 rows)._
+
+**New this scan:**
+- Use cases: multi-bot game/dev teams; customer support; Sidekix desktop overlay; code-mode routines; family/medical research bots.
+- Praise for polish/private-key setups and top-six benchmark wins; complaints on phone hang-ups, Watch sign-in cards, and usage burn vs Muse.
+- Comparisons casting MuseX as a quota workaround; badge-count bug notes.
+
+**Feedback rows:** 1988 (as of 2026-12-17)

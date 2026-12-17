@@ -773,3 +773,13 @@ _Updated 2026-12-16 vault scan (+21 rows)._
 - Comparisons with ChatGPT/Dots and self-hosted Hermes/OpenClaw; WhatsApp access and triage limits noted.
 
 **Feedback rows:** 675 (as of 2026-12-16)
+
+_Updated 2026-12-17 vault scan (+17 rows)._
+
+**New this scan:**
+- Video 2 / Image 2 praise (realism, vintage shots, price); free-quota compression notes.
+- Use cases: inventory/diet apps; gacha task dumps; Claude-scripted Muse video workflows.
+- Complaints: Windows permissions friction; opaque video usage meters; Charm Android parity request.
+- Comparisons: Muse Spark free/fast vs ChatGPT Dots for admin tasks; Hermes mobile late vs Muse.
+
+**Feedback rows:** 692 (as of 2026-12-17)

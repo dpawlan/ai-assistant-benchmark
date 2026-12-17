@@ -42107,5 +42107,389 @@
     "source": "x",
     "collected_at": "2026-12-16",
     "notes": ""
+  },
+  {
+    "id": "2133563097189110121",
+    "agent": "grok-bot",
+    "quote": "One of the most common complaints I see about Hermes Agent is that it is not proactive enough compared to Grok Bot, Muse, etc.\n\nYou can actually get pretty close with a few tricks without burning through your tokens or getting spammed with notifications all day!\n\nThese are a few things that I do:\n\n1. Make your cron jobs silent by default\n\nAdd this to your recurring prompts:\n\n\"If there's nothing worth bringing to my attention, reply only with [SILENT].\"\n\n2. Script first, agent second\n\nHave Hermes write a small script that checks for changes before waking up the model. You'll also save quite a lot of tokens with this.\n\n> --monitor-script to skip inference when the output has not changed\n> --monitor-url to monitor a URL directly\n> --script with {\"wakeAgent\": false} for custom conditions\n\n3. Skip the LLM entirely\n\nFor things like server monitoring, you can use --no-agent with --script.\n\nThe script runs on a schedule and sends whatever it prints and stays silent if there's no output. It doesn't cost any tokens at all!\n\n4. Give your cron jobs memory\n\nThe --continuity flag passes the previous run's output to the next one.\n\nThis is especially useful for research, news monitoring, etc or anything where you want Hermes to pick up where it left off.\n\nIf you want more precise tracking have it maintain a local JSON file with IDs, statuses, etc.\n\n5. Have Hermes follow up on things you forgot\n\nConnect your email, calendar, task manager and whatever you use, then send Hermes this:\n\n\"Create a recurring job that runs every morning at 8am.\n\nSearch through our recent conversations, emails, calendar and Todoist.\n\nLook for:\n\n> Things I promised someone I'd do\n> Important emails I forgot to reply to\n> Projects I started but never finished\n> Things I'm waiting on from other people\n> Upcoming meetings I haven't prepared for\n> Deadlines I might have missed\n\nCheck whether I've already handled them before reminding me.\n\nMaintain a local file tracking each item, who's involved, the deadline, status and when you last notified me.\n\nOnly notify me about new items, meaningful changes or missed deadlines.\n\nInclude a link to the original source whenever possible.\n\nIf you couldn't access a source, tell me.\n\nIf there's nothing to report, reply only with [SILENT].\"\n\n6. Use webhooks instead of polling\n\nGitHub, Stripe and plenty of other services can trigger Hermes whenever a specific event occurs.\n\nFor example you can have Hermes investigate a failed deployment as soon as it happens without you having to send it to your agent manually.\n\n7. For individual sessions, you also have:\n\n> /loop - reruns a prompt at a given interval\n> /loop 10m <prompt> --later --forever - the new equivalent of /heartbeat\n> /goal - keeps working toward an objective until it's done or the turn limit is reached\n\nAfter all that your agent will be much more proactive and you can expect messages like that: \n\n\"You have a call with X in 2 hours. You promised to send him a proposal 3 days ago and I couldn't find it in your sent emails. I've drafted one based on your last conversation for you to review.\"\n\nJust send that to your Hermes directly and let it configure and come up with ideas for you!",
+    "author": "corxntyn",
+    "author_name": "Corentin",
+    "date": "2026-12-17",
+    "url": "https://x.com/corxntyn/status/2133563097189110121",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133545385948024899",
+    "agent": "grok-bot",
+    "quote": "我去，这太令人激动了！\n\n昨天我才骂了Hermes Agent用起来不方便，结果今天居然出了手机版\n\n今后我再也不用Muse、 Grok Bot、 Dots…\n\n说真的，我觉得像Hermes这样的MoA才是最棒的！\n\n而不是只能用单一自家模型的那些Agent https://t.co/hXk9ckQuPb",
+    "author": "laizhi2001",
+    "author_name": "Yogurt",
+    "date": "2026-12-17",
+    "url": "https://x.com/laizhi2001/status/2133545385948024899",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573539366334937",
+    "agent": "grok-bot",
+    "quote": "@benln @bot Got a mini game dev team in grok bot. A manager, graphics, modeler, coder, video/motion graphics and unreal porting fella. Is there a usage reset in his tummy I can dig out of there? https://t.co/6XwMVrqpaZ",
+    "author": "Birdmeister17",
+    "author_name": "TBOF",
+    "date": "2026-12-17",
+    "url": "https://x.com/Birdmeister17/status/2133573539366334937",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573451776475262",
+    "agent": "grok-bot",
+    "quote": "@sergeo_n У меня похожая схема в Grok Bot, только через одного бота-тимлида: задачи остальным ботам я ставлю ему. Посты в X боты только готовят черновиками, публикую я сам. Как agentbus решает, какие передачи можно запускать без одобрения? Если одобрять всё, владелец снова становится узким",
+    "author": "AntonAkimov121",
+    "author_name": "Антон Акимов",
+    "date": "2026-12-17",
+    "url": "https://x.com/AntonAkimov121/status/2133573451776475262",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573284268511605",
+    "agent": "grok-bot",
+    "quote": "@alexmichael @LexnLin private Grok Bot with your own keys and sign-in is exactly what big company IT has been waiting for",
+    "author": "4TechX",
+    "author_name": "X4Tech",
+    "date": "2026-12-17",
+    "url": "https://x.com/4TechX/status/2133573284268511605",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573251611975791",
+    "agent": "grok-bot",
+    "quote": "@nayuengin 実際海老寿司さんのやつはその通りすぎて再現性高いからGrok Bot運用してたら収益化はしそう。ただし個性を犠牲に...",
+    "author": "cr1sta_dev",
+    "author_name": "くりすた",
+    "date": "2026-12-17",
+    "url": "https://x.com/cr1sta_dev/status/2133573251611975791",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573082065338604",
+    "agent": "grok-bot",
+    "quote": "@Douglance @almonk @benjitaylor Even with this toggled off, the badge count for unread messages seems to still take the sum of unread chats from Grok Bot.",
+    "author": "paladin_devops",
+    "author_name": "Joseph",
+    "date": "2026-12-17",
+    "url": "https://x.com/paladin_devops/status/2133573082065338604",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573076361388541",
+    "agent": "grok-bot",
+    "quote": "Used Grok Bot every day for weeks.\n\nOnce it takes over the boring daily prep, you wonder why you ever did it all by hand.\n\nWhat's the first thing you'd hand off?",
+    "author": "BrandonCoatesAI",
+    "author_name": "Brandon | Useful AI Weekly",
+    "date": "2026-12-17",
+    "url": "https://x.com/BrandonCoatesAI/status/2133573076361388541",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573061949747416",
+    "agent": "grok-bot",
+    "quote": "@benln @bot I built my best use case called Sidekix \n\nPull your grok bot out of the chat window onto your desktop and it sees what you see and its voice commanded and hot key driven with smart context ❤️ https://t.co/qpBQcZWMLb",
+    "author": "AlexRameyTyler",
+    "author_name": "ART WORK 🌠",
+    "date": "2026-12-17",
+    "url": "https://x.com/AlexRameyTyler/status/2133573061949747416",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573049660088544",
+    "agent": "grok-bot",
+    "quote": "Agents have taken over my life. Soon they’ll take over most people’s. We benchmarked the top six. Grok Bot was best all around. Siri, as expected, still needs work.\n\nhttps://t.co/3RfI1aPPeV",
+    "author": "munster_gene",
+    "author_name": "Gene Munster",
+    "date": "2026-12-17",
+    "url": "https://x.com/munster_gene/status/2133573049660088544",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573017142022176",
+    "agent": "grok-bot",
+    "quote": "@benln @bot Grok Bot is awesome for customer support, from managing tickets to keeping your customer facing agents up to date!",
+    "author": "WillZhang623",
+    "author_name": "Will Zhang",
+    "date": "2026-12-17",
+    "url": "https://x.com/WillZhang623/status/2133573017142022176",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133573004596842922",
+    "agent": "grok-bot",
+    "quote": "@finebutwhy Only thing I'm running into is that some companies won't let my grok bot change any details on a call on my accounts or get renewals without speaking to me personally. Tried having it book me a GP appointment and they just hung up on it within like 6 seconds.",
+    "author": "FrancoisOlwage",
+    "author_name": "Francois Olwage",
+    "date": "2026-12-17",
+    "url": "https://x.com/FrancoisOlwage/status/2133573004596842922",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572903631499671",
+    "agent": "grok-bot",
+    "quote": "@benln @bot I use Grok Bot to build websites, brainstorm ideas, create content, and turn concepts into real projects. It's like having an AI-powered development team at my fingertips. \n\nI would love to win this.",
+    "author": "realtalkstruth",
+    "author_name": "American Citizen 🇺🇸",
+    "date": "2026-12-17",
+    "url": "https://x.com/realtalkstruth/status/2133572903631499671",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572712769441958",
+    "agent": "grok-bot",
+    "quote": "@elonmusk @grok @spacexai Love using Grok Bot on my runs, but its sign-in cards won't go through on Apple Watch, so I have to stop and dig out my phone mid-workout. Let us tap them from the watch and the bots keep working while we keep moving. 🏃‍♂️⌚️",
+    "author": "kekukini",
+    "author_name": "Jay B.",
+    "date": "2026-12-17",
+    "url": "https://x.com/kekukini/status/2133572712769441958",
+    "kind": "feature_request",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572535639851185",
+    "agent": "grok-bot",
+    "quote": "@Mahaximus_ \"Measure first, change nothing without my yes\" is the line that makes this safe to paste. Two background bots once ate 37% of my weekly usage, so the schedules check is where I'd start. Grok Bot users: which routine is your heaviest?",
+    "author": "aelbaba33",
+    "author_name": "Ahmad El-Baba",
+    "date": "2026-12-17",
+    "url": "https://x.com/aelbaba33/status/2133572535639851185",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572500302778749",
+    "agent": "grok-bot",
+    "quote": "@JerrySGE @elonmusk @mattyp @fatih @jediahkatz When I first started using grok bot, the usage never when past 30%",
+    "author": "PenguinSensei__",
+    "author_name": "Penguin Sensei",
+    "date": "2026-12-17",
+    "url": "https://x.com/PenguinSensei__/status/2133572500302778749",
+    "kind": "other",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572500227596734",
+    "agent": "grok-bot",
+    "quote": "@benln @asahiXXXXXXXXX @bot I use Grok bot on a regular basis. I have a few bots one of them is for my mom she has a rare disease called Myasthenia gravis, so the bot regularly checks different forums, articles, trials, research I feel it’s quite helpful.\n\nbut I also use it like my assistant during events",
+    "author": "msaevan101",
+    "author_name": "Evan ",
+    "date": "2026-12-17",
+    "url": "https://x.com/msaevan101/status/2133572500227596734",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572395621556419",
+    "agent": "grok-bot",
+    "quote": "@ChrisGRagainCPA @Intuit Dropped them after 30 years. They wanted $1800 for desktop this year. We used grok bot to port everything into slowbooks pro. We shoot the developer $20 a month because he’s a rockstar for doing this. It’s a free program that lives on your hard drive. Run it with almost any agent",
+    "author": "Hektik5000",
+    "author_name": "Chris Hekman",
+    "date": "2026-12-17",
+    "url": "https://x.com/Hektik5000/status/2133572395621556419",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572323919659128",
+    "agent": "grok-bot",
+    "quote": "快！用 Muse 的都装上这个技能，能实时读 X 的信息\n\nMuseX装上之后，免登录、零 API Key，就能让 Muse 直接搜获取X的信息，读长文、扒串文和评论区、追实时热榜\n\nGrok Bot 额度实在太少了，动不动就撞墙，现在 Muse 强得离谱，直��用它平替就行。后面我还会更新Gemini智能体接入X的信息流\n\n开源地址👇 https://t.co/9lweEuYKZb",
+    "author": "SUOHA_AI",
+    "author_name": "梭哈.AI",
+    "date": "2026-12-17",
+    "url": "https://x.com/SUOHA_AI/status/2133572323919659128",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572191803322489",
+    "agent": "grok-bot",
+    "quote": "Grok Bot shipped code mode yesterday. Routines become repeatable scripts that run twice as fast, per @bot.\n\nI run about 20 bots. The ones that cost the most are the boring daily jobs: the stats pull, the nightly log, the verse check.\n\nScript those. Keep the judgment calls human. https://t.co/hyaRmedLYG",
+    "author": "Wyatt_054",
+    "author_name": "D W",
+    "date": "2026-12-17",
+    "url": "https://x.com/Wyatt_054/status/2133572191803322489",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572168113951140",
+    "agent": "grok-bot",
+    "quote": "@benln @bot My favorite use is... everything. My whole business is on grok bot.",
+    "author": "Robert_00M",
+    "author_name": "Robert",
+    "date": "2026-12-17",
+    "url": "https://x.com/Robert_00M/status/2133572168113951140",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133572052758212908",
+    "agent": "grok-bot",
+    "quote": "@knoxtwts Give each AI employee its own identity. My Grok Bot has its own email, so its lane never mixes with mine.",
+    "author": "aferrari",
+    "author_name": "Alex Ferrari",
+    "date": "2026-12-17",
+    "url": "https://x.com/aferrari/status/2133572052758212908",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133563952001126440",
+    "agent": "grok-bot",
+    "quote": "@JerrySGE @elonmusk @mattyp @fatih @jediahkatz Just cancel \n\nGrok bot is an expensive junk box, I seen a post today where someone gave meta Muse and payed grok bot a task and the free version of meta completed the task. \n\n@elonmusk is just ripping everyone off blind using the Grok platform, it’s seriously junk!",
+    "author": "Dronesnaphot",
+    "author_name": "Drone Around",
+    "date": "2026-12-17",
+    "url": "https://x.com/Dronesnaphot/status/2133563952001126440",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "2133534423299821624",
+    "agent": "grok-bot",
+    "quote": "Testei todos os novos assistentes pessoais de IA a que consegui ter acesso. A principal diferença entre eles é o quanto cada um faz sem te perguntar.\n\nGemini Spark e Claude Duet perguntam mais. dots e Muse deixam você calibrar. Grok Bot e Instinct fazem mais sozinhos, e o risco https://t.co/h0wGeEbCQb",
+    "author": "gtaveira_",
+    "author_name": "Gustavo Taveira",
+    "date": "2026-12-17",
+    "url": "https://x.com/gtaveira_/status/2133534423299821624",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-17",
+    "notes": ""
   }
 ]

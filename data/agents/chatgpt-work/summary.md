@@ -338,3 +338,12 @@ _Updated 2026-12-16 vault scan (+15 rows)._
 - Mixed hands-on notes (research/drafts vs scheduled posting); comparisons with Muse, Grok Bot, Dots.
 
 **Feedback rows:** 226 (as of 2026-12-16)
+
+_Updated 2026-12-17 vault scan (+15 rows)._
+
+**New this scan:**
+- Complaints dominate: shared ChatGPT/Work/Codex quota; product merge frustration; cancellation notes.
+- Bugs: Dots persistent-memory loss after Codex update; Work vs Codex permission mismatch; Dots passport date entry failure.
+- Use case: Astra High Work → Codex Persistent handoff; autonomy comparisons with Spark/Muse/Grok/Instinct.
+
+**Feedback rows:** 241 (as of 2026-12-17)

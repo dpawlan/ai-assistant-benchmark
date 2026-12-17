@@ -551,3 +551,12 @@ _Updated 2026-12-16 vault scan (+12 rows)._
 - Comparisons with Hermes, Muse, Omarchy, and multi-agent unlock debates.
 
 **Feedback rows:** 350 (as of 2026-12-16)
+
+_Updated 2026-12-17 vault scan (+7 rows)._
+
+**New this scan:**
+- Use cases: Mac mini start; website attack batting; local-model agents + Matrix screensaver; Hermes+OpenClaw stacks.
+- Praise that daily auto-updates settled; install/env pain still called out.
+- Comparison framing Claude Duet as OpenClaw-like.
+
+**Feedback rows:** 357 (as of 2026-12-17)

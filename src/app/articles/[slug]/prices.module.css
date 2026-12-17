@@ -1,0 +1,19 @@
+.prices.prices{font:15px/1.5 var(--font);font-variant-numeric:tabular-nums}
+.prices small{display:block;color:var(--sec);font-size:14px;margin:12px 0}
+.tools{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 24px}
+.tools button,.tools select{font:inherit;font-size:13px;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer}
+.tools button:disabled:not([aria-pressed=true]){opacity:.5}
+.prices details{border-bottom:1px solid var(--line)}
+.prices summary{display:flex;align-items:center;gap:16px;padding:13px 0;cursor:pointer;font-weight:600}
+.prices summary svg{margin-left:auto}
+.prices summary:after{content:'+';color:var(--blue)}
+.prices details[open] summary:after{content:'−'}
+.prices>svg circle{cursor:pointer;stroke:white;stroke-width:1.4}
+.prices>svg circle:hover{stroke:currentColor}
+.readout{background:var(--blue-16);border-radius:10px;padding:14px}
+@media(max-width:540px){.prices summary svg{width:56px}.prices summary{gap:8px;font-size:14px}.prices>svg text{font-size:21px}}
+
+.prices td.note{font-size:13px;color:var(--sec);padding:0 0 14px;line-height:1.45}
+.prices tbody tr:nth-child(odd) td{border-bottom:0;padding-bottom:5px}
+.prices td:first-child{white-space:nowrap}
+.prices td.note:first-child{white-space:normal}

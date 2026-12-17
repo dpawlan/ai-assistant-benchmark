@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import PriceHistory from './PriceHistory';
 import { ogUrl } from '@/lib/og';
 import Link from 'next/link';
 import { Metadata } from 'next';
@@ -43,6 +45,7 @@ export default async function ArticlePage({ params }: Props) {
   const { slug } = await params;
   const article = getArticle(slug);
   if (!article) notFound();
+  const pricing = slug === 'the-ai-price-war';
   const agents = getAgents();
   const bySlug = Object.fromEntries(agents.map(a => [a.slug, a]));
   const report = article.report ? getReport(article.report) : null;
@@ -76,7 +79,7 @@ export default async function ArticlePage({ params }: Props) {
             {report && <Link href={`/reports/${report.key}`}>{report.title}</Link>}
           </p>
           <h1 className="art-title">{article.title}</h1>
-          <p className="art-dek">{article.dek}</p>
+          {!pricing && article.dek && <p className="art-dek">{article.dek}</p>}
           <div className="art-byline">
             <AuthorAvatar author={author} name={article.author} size={36} />
             <span className="art-byline-text">
@@ -88,10 +91,10 @@ export default async function ArticlePage({ params }: Props) {
               Share
             </a>
           </div>
-          {article.preview && <p className="rp-preview">Preview with placeholder prose.</p>}
+          {article.preview && !pricing && <p className="rp-preview">Preview with placeholder prose.</p>}
         </header>
 
-        <ArticleHero article={article} report={report} agents={involved} bySlug={bySlug} />
+        {pricing ? <video src="/price-war/AI-Price-War-Audited.mp4" muted autoPlay playsInline loop controls aria-label="AI input token prices by model family" style={{display:'block',width:'min(100%, 43vh, 460px)',aspectRatio:'9/16',margin:'26px auto',borderRadius:14,border:'1px solid var(--line)'}} /> : <ArticleHero article={article} report={report} agents={involved} bySlug={bySlug} />}
 
         {article.takeaways.length > 0 && (
           <aside className="art-short">
@@ -103,6 +106,9 @@ export default async function ArticlePage({ params }: Props) {
         <div className="art-body">
           <Markdown body={article.body} sectionVisual={slug === 'the-ai-agent-market-map' ? (heading) => <MarketMapSection heading={heading} /> : undefined} />
         </div>
+
+        {pricing && <PriceHistory rows={readFileSync('public/price-war/AI-Model-Prices-Audited.csv','utf8').trim().split(/\r?\n/).slice(1).map(line=>Array.from(line.matchAll(/(?:^|,)("(?:[^"]|"")*"|[^,]*)/g), ([,field]) =>
+          field.startsWith('"') ? field.slice(1,-1).replaceAll('""','"') : field))} />}
 
         {report && (
           <Link href={`/reports/${report.key}`} className="art-report-card">

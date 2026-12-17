@@ -272,3 +272,11 @@ _Updated 2026-12-16 vault scan (+1 row)._
 - Comparison: new Gemini agent framed as Spark re-skinned; little difference vs Task mode noted.
 
 **Feedback rows:** 89 (as of 2026-12-16)
+
+_Updated 2026-12-17 vault scan (+2 rows)._
+
+**New this scan:**
+- Autonomy comparison: Spark asks more than Dots/Muse/Grok/Instinct.
+- Rename note: framed as Spark rebrand with little new.
+
+**Feedback rows:** 91 (as of 2026-12-17)

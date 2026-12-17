@@ -459,3 +459,10 @@ _Updated 2026-12-16 vault scan (+1 row)._
 - Use case: iMessage group chat with family + Instinct agent.
 
 **Feedback rows:** 372 (as of 2026-12-16)
+
+_Updated 2026-12-17 vault scan (+1 row)._
+
+**New this scan:**
+- Roundup: Instinct does more unsupervised vs Spark/Duet; risk noted alongside Grok Bot.
+
+**Feedback rows:** 373 (as of 2026-12-17)

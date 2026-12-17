@@ -94,7 +94,7 @@ export default async function ArticlePage({ params }: Props) {
           {article.preview && !pricing && <p className="rp-preview">Preview with placeholder prose.</p>}
         </header>
 
-        {pricing ? <video src="/price-war/AI-Price-War-Audited.mp4" muted autoPlay playsInline loop controls aria-label="AI input token prices by model family" style={{display:'block',width:'min(100%, 43vh, 460px)',aspectRatio:'9/16',margin:'26px auto',borderRadius:14,border:'1px solid var(--line)'}} /> : <ArticleHero article={article} report={report} agents={involved} bySlug={bySlug} />}
+        {pricing ? <video src="/price-war/AI-Price-War.mp4" muted autoPlay playsInline loop controls aria-label="AI input token prices by model family" style={{display:'block',width:'min(100%, 43vh, 460px)',aspectRatio:'9/16',margin:'26px auto',borderRadius:14,border:'1px solid var(--line)'}} /> : <ArticleHero article={article} report={report} agents={involved} bySlug={bySlug} />}
 
         {article.takeaways.length > 0 && (
           <aside className="art-short">

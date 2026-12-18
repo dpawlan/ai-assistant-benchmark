@@ -49,3 +49,10 @@ _Updated 2026-11-06 weekday vault scan (+1 row)._
 - (2026-11-06) @mohastaf: Thinks Slashy will take over Notion in mail and calendar; Notion has lost direction.
 
 **Feedback rows:** 251 (as of 2026-11-06)
+
+_Updated 2026-12-18 vault scan (+1 row)._
+
+**New this scan:**
+- Appears in a current agent-stack roundup as the email lane beside Grok Bot / Cursor / Codex / Claude.
+
+**Feedback rows:** 252 (as of 2026-12-18)

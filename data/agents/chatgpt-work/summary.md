@@ -347,3 +347,11 @@ _Updated 2026-12-17 vault scan (+15 rows)._
 - Use case: Astra High Work → Codex Persistent handoff; autonomy comparisons with Spark/Muse/Grok/Instinct.
 
 **Feedback rows:** 241 (as of 2026-12-17)
+
+_Updated 2026-12-18 vault scan (+5 rows)._
+
+**New this scan:**
+- Complaints: Work vs Codex thread bleed; forced merge making replies curt until model tweak; switch-away after ChatGPT friction.
+- Comparisons placing Work for no-code cloud-browser errands vs Claude/Gemini/Grok stacks.
+
+**Feedback rows:** 246 (as of 2026-12-18)

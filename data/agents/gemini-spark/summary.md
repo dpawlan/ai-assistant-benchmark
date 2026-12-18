@@ -280,3 +280,11 @@ _Updated 2026-12-17 vault scan (+2 rows)._
 - Rename note: framed as Spark rebrand with little new.
 
 **Feedback rows:** 91 (as of 2026-12-17)
+
+_Updated 2026-12-18 vault scan (+9 rows)._
+
+**New this scan:**
+- Product-line confusion (Omni/Spark/Agent); Chat vs Task mode explainers; “Spark for five minutes” rename notes.
+- Comparisons in Deepwater/inbox benchmarks with Grok Bot and Muse; EU/availability still quiet in this batch.
+
+**Feedback rows:** 100 (as of 2026-12-18)

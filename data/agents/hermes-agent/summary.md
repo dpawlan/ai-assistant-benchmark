@@ -697,3 +697,12 @@ _Updated 2026-12-17 vault scan (+28 rows)._
 - Comparisons with Grok Bot/Muse on proactivity; tips for silent cron/webhooks.
 
 **Feedback rows:** 571 (as of 2026-12-17)
+
+_Updated 2026-12-18 vault scan (+32 rows)._
+
+**New this scan:**
+- Mobile/iOS/Android rollout notes; DoctorPack phone troubleshooting; Teams bot scope; voice briefs in Hermes Mobile.
+- Use cases: Pixel 8 Pro dedicated phone, 2012 HP Pavilion homelab, local-model stacks, DeepSeek V4.1 Flash praise.
+- Comparisons with OpenClaw/Grok Bot/Muse; bug note on wrong model in logs after long coding sessions.
+
+**Feedback rows:** 603 (as of 2026-12-18)

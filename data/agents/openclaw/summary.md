@@ -560,3 +560,12 @@ _Updated 2026-12-17 vault scan (+7 rows)._
 - Comparison framing Claude Duet as OpenClaw-like.
 
 **Feedback rows:** 357 (as of 2026-12-17)
+
+_Updated 2026-12-18 vault scan (+18 rows)._
+
+**New this scan:**
+- Use cases: custom frontend + TTS wrap, Ollama local agents, Xero custom connector, PostSyncer social publish bridge.
+- Comparisons with Hermes/Muse/Grok Bot; setup difficulty vs Muse smoothness; timeline-quiet “what happened to OpenClaw” notes.
+- Bug/security adjacent: approval bypass mentioned alongside other agent CVEs.
+
+**Feedback rows:** 375 (as of 2026-12-18)

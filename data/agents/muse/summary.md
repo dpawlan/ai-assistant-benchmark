@@ -783,3 +783,12 @@ _Updated 2026-12-17 vault scan (+17 rows)._
 - Comparisons: Muse Spark free/fast vs ChatGPT Dots for admin tasks; Hermes mobile late vs Muse.
 
 **Feedback rows:** 692 (as of 2026-12-17)
+
+_Updated 2026-12-18 vault scan (+31 rows)._
+
+**New this scan:**
+- Use cases: UGC ads to $1k/day spend, job applications, saved-Reels workflows, cloud browser vs Chrome extension primers.
+- Praise on free-plan daily assistant quality; WhatsApp India distribution / third-party agent cut threads with Instinct.
+- Comparisons vs Grok Bot/Instinct/Dots/OpenClaw; speed-vs-depth tradeoffs called out.
+
+**Feedback rows:** 723 (as of 2026-12-18)

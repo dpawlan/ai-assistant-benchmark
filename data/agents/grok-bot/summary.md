@@ -903,3 +903,12 @@ _Updated 2026-12-17 vault scan (+24 rows)._
 - Comparisons casting MuseX as a quota workaround; badge-count bug notes.
 
 **Feedback rows:** 1988 (as of 2026-12-17)
+
+_Updated 2026-12-18 vault scan (+33 rows)._
+
+**New this scan:**
+- Use cases: business ops, workout/meal plans to watches, news generation, Drive handoffs, Muse-from-Grok tricks, connector/Workspace plugs.
+- Praise for fiction writing and daily power use; complaints on silent token-pool cuts, shower voice transcription, and Tesla permission loops.
+- Feature request: edit bot instructions in the desktop client; comparisons vs Muse/Instinct/Dots/Claude Duet.
+
+**Feedback rows:** 2021 (as of 2026-12-18)

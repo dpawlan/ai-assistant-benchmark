@@ -466,3 +466,11 @@ _Updated 2026-12-17 vault scan (+1 row)._
 - Roundup: Instinct does more unsupervised vs Spark/Duet; risk noted alongside Grok Bot.
 
 **Feedback rows:** 373 (as of 2026-12-17)
+
+_Updated 2026-12-18 vault scan (+11 rows)._
+
+**New this scan:**
+- WhatsApp India distribution / third-party agent cut threads shared with Muse; scale (~100k India) speculation.
+- Comparisons in Muse/Dots/Grok stacks; autonomy vs chat-only friction notes.
+
+**Feedback rows:** 384 (as of 2026-12-18)

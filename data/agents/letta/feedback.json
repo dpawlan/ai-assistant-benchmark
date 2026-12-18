@@ -144,5 +144,21 @@
       "views": 6397,
       "fetched": "2026-09-11"
     }
+  },
+  {
+    "id": "2133563461221093783",
+    "agent": "letta",
+    "quote": "We ran self-hosted Letta Code 0.34.98 (local backend, Dream -&gt; git-backed MemFS / Context Repositories) in MemROI — an open coding-agent memory benchmark with multi-session state changes (5 repeats, 110 verified fields)",
+    "author": "st_3otov",
+    "author_name": "Stanislav | LedgerMind",
+    "date": "2026-12-17",
+    "url": "https://x.com/st_3otov/status/2133563461221093783",
+    "kind": "use_case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-18",
+    "notes": ""
   }
 ]

@@ -1,0 +1,24 @@
+{
+  "slug": "twin",
+  "name": "Twin",
+  "site": "https://twin.so/",
+  "handles": [
+    "twin_so"
+  ],
+  "status": "confirmed",
+  "product_class": null,
+  "notes": "Personal AI assistant on WhatsApp from twin.so, in private beta. It researches, books and buys in a live browser you can watch, takes payment through a secure form rather than in chat, places phone calls, and reads Gmail and Google Calendar once connected. Added after hands-on testing over WhatsApp.",
+  "public_signal": "low",
+  "tagline": "You have better things to do",
+  "icon": "/logos/twin.png",
+  "kind": "general",
+  "access": {
+    "pricing": "unknown",
+    "price": "Not stated; private beta by invite code",
+    "regions": "Not stated",
+    "channels": [
+      "WhatsApp"
+    ],
+    "checked": "2026-12-18"
+  }
+}

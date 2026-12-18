@@ -1,0 +1,17 @@
+{
+  "source": "whatsapp-export",
+  "timed": true,
+  "exported_at": "2026-12-18T14:53:19.588Z",
+  "analyzed_at": "2026-12-18T14:53:19.614Z",
+  "messages": 114,
+  "from_me": 32,
+  "from_agent": 82,
+  "days_active": 4,
+  "first": "2026-12-04",
+  "last": "2026-12-17",
+  "median_reply_s": 15,
+  "p90_reply_s": 24,
+  "unanswered": 0,
+  "proactive_messages": 2,
+  "episodes": 8
+}

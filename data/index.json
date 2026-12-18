@@ -1,8 +1,8 @@
 {
   "updated": "2026-12-03",
-  "agent_count": 152,
+  "agent_count": 153,
   "feedback_count": 5646,
-  "confirmed": 120,
+  "confirmed": 121,
   "stretch": 32,
   "agents": [
     {
@@ -3365,6 +3365,26 @@
           "Telegram",
           "LINE",
           "Desktop app"
+        ],
+        "checked": "2026-12-18"
+      }
+    },
+    {
+      "slug": "twin",
+      "name": "Twin",
+      "status": "confirmed",
+      "site": "https://twin.so/",
+      "feedback_count": 0,
+      "public_signal": "low",
+      "tagline": "You have better things to do",
+      "icon": "/logos/twin.png",
+      "kind": "general",
+      "access": {
+        "pricing": "unknown",
+        "price": "Not stated; private beta by invite code",
+        "regions": "Not stated",
+        "channels": [
+          "WhatsApp"
         ],
         "checked": "2026-12-18"
       }

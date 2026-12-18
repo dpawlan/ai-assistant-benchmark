@@ -1,0 +1,19 @@
+{
+  "id": "twin-2026-12-16-hotel",
+  "agent": "twin",
+  "category": "online_task",
+  "protocol": "task",
+  "date": "2026-12-16",
+  "signals": {
+    "turns": 18,
+    "my_messages": 5,
+    "agent_messages": 13,
+    "first_reply_s": 18,
+    "duration_min": 31,
+    "agent_said_done": false,
+    "agent_said_cant": false,
+    "agent_asked_question": true,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:53:49.171Z"
+}

@@ -3852,6 +3852,31 @@
         "+12342883008"
       ],
       "_note": "Added 2026-12-18 after hands-on testing over iMessage. Common word: domain-only queries and match."
+    },
+    "twin": {
+      "name": "Twin",
+      "handles": [
+        "twin_so"
+      ],
+      "domain": "twin.so",
+      "x_queries": [
+        "\"twin.so\"",
+        "@twin_so"
+      ],
+      "reddit_queries": [
+        "\"twin.so\""
+      ],
+      "hn_queries": [
+        "\"twin.so\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "twin.so",
+        "@twin_so"
+      ],
+      "imessage_handles": [],
+      "_note": "Added 2026-12-18 after hands-on testing over WhatsApp (import-whatsapp). Common word: domain and handle only."
     }
   },
   "_redact_terms": [

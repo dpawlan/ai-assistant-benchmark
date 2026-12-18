@@ -1,0 +1,19 @@
+{
+  "id": "twin-2026-12-16-purchasing",
+  "agent": "twin",
+  "category": "purchasing",
+  "protocol": "observed",
+  "date": "2026-12-16",
+  "signals": {
+    "turns": 38,
+    "my_messages": 10,
+    "agent_messages": 28,
+    "first_reply_s": 21,
+    "duration_min": 119,
+    "agent_said_done": true,
+    "agent_said_cant": true,
+    "agent_asked_question": true,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:53:49.171Z"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "twin-2026-12-17-phone",
+  "agent": "twin",
+  "category": "phone_calls",
+  "protocol": "observed",
+  "date": "2026-12-17",
+  "signals": {
+    "turns": 3,
+    "my_messages": 1,
+    "agent_messages": 2,
+    "first_reply_s": 19,
+    "duration_min": 1,
+    "agent_said_done": false,
+    "agent_said_cant": false,
+    "agent_asked_question": true,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:53:49.172Z"
+}

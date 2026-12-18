@@ -1,0 +1,19 @@
+{
+  "id": "twin-2026-12-17-travel",
+  "agent": "twin",
+  "category": "travel",
+  "protocol": "observed",
+  "date": "2026-12-17",
+  "signals": {
+    "turns": 14,
+    "my_messages": 4,
+    "agent_messages": 10,
+    "first_reply_s": 15,
+    "duration_min": 50,
+    "agent_said_done": false,
+    "agent_said_cant": false,
+    "agent_asked_question": false,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:53:49.172Z"
+}

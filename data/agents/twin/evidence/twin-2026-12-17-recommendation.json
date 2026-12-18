@@ -1,0 +1,19 @@
+{
+  "id": "twin-2026-12-17-recommendation",
+  "agent": "twin",
+  "category": "recommendation_quality",
+  "protocol": "task",
+  "date": "2026-12-17",
+  "signals": {
+    "turns": 9,
+    "my_messages": 2,
+    "agent_messages": 7,
+    "first_reply_s": 488,
+    "duration_min": 82,
+    "agent_said_done": false,
+    "agent_said_cant": false,
+    "agent_asked_question": true,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:53:49.171Z"
+}

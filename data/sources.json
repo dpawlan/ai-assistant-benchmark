@@ -3829,6 +3829,29 @@
       ],
       "imessage_handles": [],
       "_note": "Benchmark test request #499. Website and iOS App Store listing verified."
+    },
+    "cue": {
+      "name": "Cue",
+      "handles": [],
+      "domain": "cue.im",
+      "x_queries": [
+        "\"cue.im\""
+      ],
+      "reddit_queries": [
+        "\"cue.im\""
+      ],
+      "hn_queries": [
+        "\"cue.im\""
+      ],
+      "appstore_ids": [],
+      "ph_slug": null,
+      "match": [
+        "cue.im"
+      ],
+      "imessage_handles": [
+        "+12342883008"
+      ],
+      "_note": "Added 2026-12-18 after hands-on testing over iMessage. Common word: domain-only queries and match."
     }
   },
   "_redact_terms": [

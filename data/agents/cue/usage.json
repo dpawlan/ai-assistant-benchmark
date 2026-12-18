@@ -1,0 +1,17 @@
+{
+  "source": "imessage",
+  "timed": true,
+  "exported_at": "2026-12-18T14:41:51.210Z",
+  "analyzed_at": "2026-12-18T14:41:58.749Z",
+  "messages": 191,
+  "from_me": 46,
+  "from_agent": 145,
+  "days_active": 3,
+  "first": "2026-12-16",
+  "last": "2026-12-18",
+  "median_reply_s": 11,
+  "p90_reply_s": 29,
+  "unanswered": 0,
+  "proactive_messages": 6,
+  "episodes": 8
+}

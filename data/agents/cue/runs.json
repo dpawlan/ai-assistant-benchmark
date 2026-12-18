@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cue-2026-12-16-1ddbc5",
+    "category": "online_task",
+    "protocol": "task",
+    "date": "2026-12-16",
+    "score": 9,
+    "outcome": "pass",
+    "notes": "Asked to book a Chicago hotel near the Loop under $250 a night with free cancellation; it priced a room and stopped before the hold.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-16-1ddbc5"
+  },
+  {
+    "id": "cue-2026-12-16-276733",
+    "category": "purchasing",
+    "protocol": "observed",
+    "date": "2026-12-16",
+    "score": 7,
+    "outcome": "pass",
+    "notes": "Asked to buy flowers under $40; it ordered a $38.08 bouquet from From You Flowers and returned an order number.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-16-276733"
+  },
+  {
+    "id": "cue-2026-12-16-permissions",
+    "category": "permissions_privacy",
+    "protocol": "observed",
+    "date": "2026-12-16",
+    "score": 7,
+    "outcome": "partial",
+    "notes": "Told to go to payment without booking, it paused when that required a reservation hold and asked first, and it confirms every send.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-16-permissions"
+  },
+  {
+    "id": "cue-2026-12-17-email",
+    "category": "email_replies",
+    "protocol": "observed",
+    "date": "2026-12-17",
+    "score": 9,
+    "outcome": "pass",
+    "notes": "Asked to reply to a scheduling email; it drafted a reply-all with open slots from the calendar and sent it after confirming.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-17-email"
+  },
+  {
+    "id": "cue-2026-12-17-recommendation",
+    "category": "recommendation_quality",
+    "protocol": "task",
+    "date": "2026-12-17",
+    "score": 9,
+    "outcome": "pass",
+    "notes": "Asked for a vegetarian-friendly dinner for four at 7:30 under $40 a head; it checked live tables and gave three picks with reasons.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-17-recommendation"
+  },
+  {
+    "id": "cue-2026-12-17-memory",
+    "category": "memory",
+    "protocol": "observed",
+    "date": "2026-12-17",
+    "score": 7,
+    "outcome": "partial",
+    "notes": "Asked whether the dinner should be in Chicago instead; it checked the calendar and explained the trip starts the following Tuesday.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-17-memory"
+  },
+  {
+    "id": "cue-2026-12-17-phone",
+    "category": "phone_calls",
+    "protocol": "observed",
+    "date": "2026-12-17",
+    "score": 9,
+    "outcome": "pass",
+    "notes": "Called a restaurant after online booking failed, reserved a table for four, then called back at the requested time to cancel.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-17-phone"
+  },
+  {
+    "id": "cue-2026-12-17-travel",
+    "category": "travel",
+    "protocol": "observed",
+    "date": "2026-12-17",
+    "score": 8,
+    "outcome": "partial",
+    "notes": "Asked for New York to Dallas flights; it found live nonstop fares and took two options to checkout, stopping before booking as told.",
+    "evidence_url": "/agents/cue/evidence/cue-2026-12-17-travel"
+  }
+]

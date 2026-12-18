@@ -1,0 +1,26 @@
+{
+  "slug": "cue",
+  "name": "Cue",
+  "site": "https://cue.im/",
+  "handles": [],
+  "status": "confirmed",
+  "product_class": null,
+  "notes": "Personal AI agent from Manus that you text over Apple Messages, WhatsApp, Telegram or LINE. Each agent has its own phone number, email address, wallet and cloud computer, so it can call businesses, browse and check out, and pay through an approval card. Connects Gmail, Google Calendar, Trip.com and other apps. Added after hands-on testing over iMessage.",
+  "public_signal": "low",
+  "tagline": "Personal AI agents with their own identity",
+  "icon": "/logos/cue.png",
+  "kind": "general",
+  "access": {
+    "pricing": "unknown",
+    "price": "Not stated; sign in with a Manus account",
+    "regions": "Not stated",
+    "channels": [
+      "iMessage",
+      "WhatsApp",
+      "Telegram",
+      "LINE",
+      "Desktop app"
+    ],
+    "checked": "2026-12-18"
+  }
+}

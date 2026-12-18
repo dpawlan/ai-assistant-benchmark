@@ -1,8 +1,8 @@
 {
   "updated": "2026-12-03",
-  "agent_count": 151,
+  "agent_count": 152,
   "feedback_count": 5646,
-  "confirmed": 119,
+  "confirmed": 120,
   "stretch": 32,
   "agents": [
     {
@@ -3344,6 +3344,30 @@
         "checked": "2026-12-03"
       },
       "feedback_count": 0
+    },
+    {
+      "slug": "cue",
+      "name": "Cue",
+      "status": "confirmed",
+      "site": "https://cue.im/",
+      "feedback_count": 0,
+      "public_signal": "low",
+      "tagline": "Personal AI agents with their own identity",
+      "icon": "/logos/cue.png",
+      "kind": "general",
+      "access": {
+        "pricing": "unknown",
+        "price": "Not stated; sign in with a Manus account",
+        "regions": "Not stated",
+        "channels": [
+          "iMessage",
+          "WhatsApp",
+          "Telegram",
+          "LINE",
+          "Desktop app"
+        ],
+        "checked": "2026-12-18"
+      }
     }
   ]
 }

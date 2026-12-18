@@ -1,0 +1,19 @@
+{
+  "id": "cue-2026-12-17-recommendation",
+  "agent": "cue",
+  "category": "recommendation_quality",
+  "protocol": "task",
+  "date": "2026-12-17",
+  "signals": {
+    "turns": 11,
+    "my_messages": 1,
+    "agent_messages": 10,
+    "first_reply_s": 22,
+    "duration_min": 5,
+    "agent_said_done": true,
+    "agent_said_cant": false,
+    "agent_asked_question": false,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:42:50.757Z"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cue-2026-12-17-phone",
+  "agent": "cue",
+  "category": "phone_calls",
+  "protocol": "observed",
+  "date": "2026-12-17",
+  "signals": {
+    "turns": 18,
+    "my_messages": 3,
+    "agent_messages": 15,
+    "first_reply_s": 0,
+    "duration_min": 139,
+    "agent_said_done": true,
+    "agent_said_cant": false,
+    "agent_asked_question": true,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:42:50.757Z"
+}

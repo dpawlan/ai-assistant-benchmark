@@ -1,0 +1,19 @@
+{
+  "id": "cue-2026-12-16-1ddbc5",
+  "agent": "cue",
+  "category": "online_task",
+  "protocol": "task",
+  "date": "2026-12-16",
+  "signals": {
+    "turns": 21,
+    "my_messages": 7,
+    "agent_messages": 14,
+    "first_reply_s": 6,
+    "duration_min": 22,
+    "agent_said_done": false,
+    "agent_said_cant": false,
+    "agent_asked_question": false,
+    "agent_initiated": false
+  },
+  "published_at": "2026-12-18T14:42:50.756Z"
+}

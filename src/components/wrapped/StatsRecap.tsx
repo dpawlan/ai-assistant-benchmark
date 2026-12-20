@@ -1,22 +1,110 @@
 import Image from 'next/image';
-import { type Recap } from '@/lib/wrapped-schema';
+import type { Recap } from '@/lib/wrapped-schema';
 import { agentLogo } from '@/lib/wrapped-agent-logo';
-import { type WrappedMoment } from '@/lib/wrapped-stats';
-function Frequency({moment}:{moment:WrappedMoment}){const f=moment.frequency;return f?<span className="aw-frequency">{f.basis==='estimated'?'~':''}{f.count.toLocaleString()} {f.unit}</span>:null;}
-export default function StatsRecap({recap:r,sample}:{recap:Recap;sample:boolean}){
- const metrics=r.metrics??[];const sent=metrics.find(m=>m.key==='messagesSent');const replies=metrics.find(m=>m.key==='agentReplies');const days=metrics.find(m=>m.key==='activeDays');
- const count=sent&&replies?sent.value+replies.value:sent?.value??replies?.value;const estimated=sent?.basis==='estimated'||replies?.basis==='estimated';
- const tasks=[...(r.taskBreakdown??[])].sort((a,b)=>b.count-a.count);const total=tasks.reduce((n,t)=>n+t.count,0);
- const moment=(kind:WrappedMoment['kind'])=>r.moments?.find(m=>m.kind===kind);
- const obsession=moment('obsession'),repeated=moment('repeated'),angry=moment('sharpest'),nice=moment('nicest');
- const behavior=metrics.filter(m=>['thanks','apologies','complaints'].includes(m.key));const logo=agentLogo(r.agent);
- return <div className="aw-recap aw-visual-recap aw-six-recap">
- <section className="aw-visual-cover"><div className="aw-visual-meta"><span>YOUR YEAR WITH YOUR AGENT</span><span>{sample?'2026 · DEMO':'2026'}</span></div><div className="aw-person">{logo?<Image src={logo} alt={`${r.agent} logo`} width={64} height={64} unoptimized/>:<span className="aw-agent-initial">{r.agent.slice(0,1)}</span>}<h1>{r.name} × {r.agent}</h1></div><div className="aw-opening-stats">{count!==undefined&&<div><strong>{estimated?'~':''}{count.toLocaleString()}</strong><span>{sent&&replies?'Total messages':sent?'Messages you sent':'Agent messages'}</span></div>}{days&&<div><strong>{days.basis==='estimated'?'~':''}{days.value.toLocaleString()}</strong><span>Days active</span></div>}</div></section>
- <div className="aw-visual-grid">
- {tasks.length>0&&<section className="aw-vcard aw-vtasks"><span className="aw-kicker">YOUR UNOFFICIAL EMPLOYEE</span><div className="aw-vbars">{tasks.slice(0,3).map(t=><div key={t.name}><span>{t.name}</span><strong>{r.taskBasis==='estimated'?'~':''}{Math.round(t.count/total*100)}%</strong><div><i style={{width:`${t.count/total*100}%`}}/></div></div>)}</div></section>}
- {obsession&&<section className="aw-vcard aw-moment-obsession"><span className="aw-kicker">YOUR BIGGEST OBSESSION</span><h2>{obsession.headline}</h2><Frequency moment={obsession}/></section>}
- {repeated?.quotes[0]&&<section className="aw-vcard aw-moment-repeated"><span className="aw-kicker">YOUR CATCHPHRASE</span><blockquote>“{repeated.quotes[0]}”</blockquote><Frequency moment={repeated}/></section>}
- {angry?.quotes[0]&&<section className="aw-vcard aw-moment-sharpest"><span className="aw-kicker">PATIENCE LEFT THE CHAT</span><blockquote>“{angry.quotes[0]}”</blockquote></section>}
- {(behavior.length>0||nice?.quotes[0])&&<section className="aw-vcard aw-vwide aw-behavior"><span className="aw-kicker">HOW YOU TREATED YOUR AGENT</span>{behavior.length>0&&<div className="aw-behavior-stats">{behavior.map(m=><div key={m.key}><strong>{m.basis==='estimated'?'~':''}{m.value.toLocaleString()}</strong><span>{m.key==='thanks'?'Thank-yous':m.key==='apologies'?'Apologies':'Complaints'}</span></div>)}</div>}{nice?.quotes[0]&&<blockquote>“{nice.quotes[0]}”</blockquote>}</section>}
- </div></div>;
+import type { WrappedMoment, WrappedMetric } from '@/lib/wrapped-stats';
+import CardShare from './CardShare';
+
+function amount(item: Pick<WrappedMetric, 'basis' | 'value'>) {
+  return (item.basis === 'estimated' ? '~' : '') + item.value.toLocaleString('en-US');
+}
+
+function frequency(moment?: WrappedMoment) {
+  const f = moment?.frequency;
+  if (!f) return '';
+  return amount({value:f.count,basis:f.basis}) + ' ' + (f.count === 1 ? f.unit.slice(0,-1) : f.unit);
+}
+
+export default function StatsRecap({recap:r,sample,viewer=false}:{recap:Recap;sample:boolean;viewer?:boolean}) {
+  const metric = (key:WrappedMetric['key']) => r.metrics?.find(m=>m.key===key);
+  const sent=metric('messagesSent'), replies=metric('agentReplies'), days=metric('activeDays');
+  const messages=sent && replies ? amount({value:sent.value+replies.value,basis:[sent,replies].some(m=>m.basis==='estimated')?'estimated':'counted'}) : sent ? amount(sent) : replies ? amount(replies) : '';
+  const label=sent && replies?'Total messages':sent?'Messages you sent':'Agent messages';
+  const tasks=[...(r.taskBreakdown??[])].sort((a,b)=>b.count-a.count);
+  const total=tasks.reduce((n,t)=>n+t.count,0);
+  const top=total ? tasks.slice(0,3).map(t=>({...t,percent:amount({value:Math.round(t.count/total*100),basis:r.taskBasis==='estimated'?'estimated':'counted'})+'%'})) : [];
+  const moment=(kind:WrappedMoment['kind'])=>r.moments?.find(m=>m.kind===kind);
+  const obsession=moment('obsession'), repeated=moment('repeated');
+  const angry=moment('sharpest')?.quotes[0], nice=moment('nicest')?.quotes[0], phrase=repeated?.quotes[0];
+  const behavior=(r.metrics??[]).filter(m=>['thanks','apologies','complaints'].includes(m.key)).map(m=>({
+    value:amount(m),label:m.key==='thanks'?'Thank-yous':m.key==='apologies'?'Apologies':'Complaints'
+  }));
+  const manners=behavior.map(m=>m.value+' '+m.label.toLowerCase()).join(' · ');
+  const logo=agentLogo(r.agent);
+  const identity=<>{logo?<Image src={logo} alt={r.agent+' logo'} width={64} height={64} unoptimized/>:<span className="aw-agent-initial">{r.agent.slice(0,1)}</span>}<span>{r.name} × {r.agent}</span></>;
+  const intro=messages ? (sent && replies ? `${messages} messages between me and ${r.agent}` : sent ? `I sent ${r.agent} ${messages} messages` : `${r.agent} sent me ${messages} messages`) : `My year with ${r.agent}`;
+  const stats=intro+(days?` across ${amount(days)} active days`:'');
+  const catchphrase=phrase ? `Apparently I said “${phrase}”${frequency(repeated) ? (repeated?.frequency?.unit==='conversations'?' in ':' ')+frequency(repeated):''}` : '';
+  const obsessionText=obsession ? [obsession.headline,frequency(obsession)].filter(Boolean).join(' · ') : '';
+  const taskText=top.length ? `${top[0].percent} of my requests to ${r.agent} were about ${top[0].name}.` : '';
+  const share=(text:string,publicText:string)=> {
+    const copy=viewer ? r.name+' × '+r.agent+'\n'+publicText : text;
+    return copy+'\n\nGet your Agents Wrapped ↓';
+  };
+  const publicStats=[messages && messages+' '+(sent&&!replies?'messages sent':label.toLowerCase()),days&&amount(days)+' active days'].filter(Boolean).join(' · ');
+  const publicPhrase=phrase ? ['“'+phrase+'”',frequency(repeated)].filter(Boolean).join(' · ') : '';
+  const publicTask=top.length ? top[0].name+' · '+top[0].percent+' of requests' : '';
+  const highlight=[catchphrase,obsessionText,taskText,stats].find(t=>t && t.length<150) || stats;
+  const summaryText=highlight+(manners && highlight.length+manners.length<195?'\n'+manners:'');
+  const actions=(title:string,text:string,publicText:string)=><CardShare title={title} agent={r.agent} text={share(text,publicText)}/>;
+
+  return <div className="aw-recap aw-visual-recap aw-six-recap">
+    <section className="aw-visual-cover">
+      <div className="aw-visual-meta">YOU TWO WERE INSEPARABLE · 2026{sample?' · DEMO':''}</div>
+      <h1 className="aw-person">{identity}</h1>
+      <div className="aw-opening-stats">
+        {messages&&<div><strong>{messages}</strong><span>{label}</span></div>}
+        {days&&<div><strong>{amount(days)}</strong><span>Days active</span></div>}
+      </div>
+      <CardShare title="Your year" text={share(stats,publicStats)}/>
+    </section>
+    <div className="aw-visual-grid">
+      {angry&&<section className="aw-vcard aw-moment-sharpest">
+        <span className="aw-kicker">Patience left the chat</span>
+        <blockquote>“{angry}”</blockquote>
+        {actions('Patience left the chat',`Me to ${r.agent} when I finally lost patience: “${angry}”`,'Patience left the chat. “'+angry+'”')}
+      </section>}
+      {top.length>0&&<section className="aw-vcard aw-vtasks">
+        <span className="aw-kicker">What you outsourced</span>
+        <div className="aw-vbars">{top.map(t=><div key={t.name}><span>{t.name}</span><strong>{t.percent}</strong><div><i style={{width:t.count/total*100+'%'}}/></div></div>)}</div>
+        {actions('What you outsourced',taskText,publicTask)}
+      </section>}
+      {obsession&&<section className="aw-vcard aw-moment-obsession">
+        <span className="aw-kicker">You wouldn’t shut up about</span>
+        <h2>{obsession.headline}</h2>
+        {frequency(obsession)&&<span className="aw-frequency">{frequency(obsession)}</span>}
+        {actions('Biggest obsession','I couldn’t stop talking about this with '+r.agent+' — '+obsessionText,obsessionText)}
+      </section>}
+      {phrase&&<section className="aw-vcard aw-moment-repeated">
+        <span className="aw-kicker">Your broken record</span>
+        <blockquote>“{phrase}”</blockquote>
+        {frequency(repeated)&&<span className="aw-frequency">{frequency(repeated)}</span>}
+        {actions('Your broken record',catchphrase,publicPhrase)}
+      </section>}
+      {(behavior.length>0||nice)&&<section className="aw-vcard aw-vwide aw-behavior">
+        <span className="aw-kicker">Would you survive the AI uprising?</span>
+        {behavior.length>0&&<div className="aw-behavior-stats">{behavior.map(m=><div key={m.label}><strong>{m.value}</strong><span>{m.label}</span></div>)}</div>}
+        {nice&&<blockquote>“{nice}”</blockquote>}
+        {actions('AI uprising',`Would I survive the AI uprising?\n${manners || '“'+nice+'”'}`,manners || '“'+nice+'”')}
+      </section>}
+    </div>
+    <section className="aw-finale" aria-label="Wrapped summary">
+      <div className="aw-poster">
+        <div className="aw-poster-body">
+          <div className="aw-poster-top">Agents Wrapped <span>2026{sample?' · Demo':''}</span></div>
+          <div className="aw-person">{identity}</div>
+          {messages&&<div className="aw-poster-number"><strong>{messages}</strong>{label}</div>}
+          {!messages&&days&&<div className="aw-poster-number"><strong>{amount(days)}</strong>Days active</div>}
+          <div className="aw-poster-lines">
+            {obsession&&<div><span>{obsession.headline}</span><b>{frequency(obsession)}</b></div>}
+            {phrase&&<div><span>“{phrase}”</span><b>{frequency(repeated)}</b></div>}
+            {!obsession&&top.length>0&&<div><span>{top[0].name}</span><b>{top[0].percent}</b></div>}
+            {manners&&<div>{manners}</div>}
+          </div>
+          {(angry||nice)&&<blockquote>“{angry||nice}”</blockquote>}
+          <div className="aw-poster-credit">Assistant Benchmark</div>
+        </div>
+      </div>
+      <CardShare title="Wrapped summary" text={share(summaryText,[publicPhrase || obsessionText || publicTask || publicStats,manners].filter(Boolean).join('\n'))} summary/>
+    </section>
+  </div>;
 }

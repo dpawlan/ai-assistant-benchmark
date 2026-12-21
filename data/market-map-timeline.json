@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-21",
   "products": [
     {
       "id": "dots",
@@ -1281,6 +1281,17 @@
       "mapped": true,
       "first": "2026-12",
       "closed": null
+    },
+    {
+      "id": "mo",
+      "name": "Mo",
+      "category": "Multiplayer & group chat",
+      "website": "https://getonmo.com/",
+      "logo": "/logos/map/mo.webp",
+      "mapped": true,
+      "first": null,
+      "closed": null,
+      "availability": "Invite-only"
     },
     {
       "id": "kicker",

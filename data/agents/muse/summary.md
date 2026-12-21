@@ -792,3 +792,12 @@ _Updated 2026-12-18 vault scan (+31 rows)._
 - Comparisons vs Grok Bot/Instinct/Dots/OpenClaw; speed-vs-depth tradeoffs called out.
 
 **Feedback rows:** 723 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+17 rows)._
+
+**New this scan:**
+- Daily-driver / free-tier praise vs Grok Bot workhorse; shopping share vs ChatGPT; 10.2M US downloads in 40 days.
+- Privacy/ads: chat-summary → FB/IG ads no earlier than Mar 31; Muse Interests connector summarizing for ads.
+- Complaints: failed YouTube Premium cancel; global availability ask; comparisons in Deepwater/proactive-agent roundups with Instinct/Dots/Duet/Spark.
+
+**Feedback rows:** 740 (as of 2026-12-21)

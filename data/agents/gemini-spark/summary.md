@@ -288,3 +288,11 @@ _Updated 2026-12-18 vault scan (+9 rows)._
 - Comparisons in Deepwater/inbox benchmarks with Grok Bot and Muse; EU/availability still quiet in this batch.
 
 **Feedback rows:** 100 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+5 rows)._
+
+**New this scan:**
+- Deepwater iPhone pass-rate comparisons; proactive-agent roundup with Duet/Dots/Muse.
+- Google Photos delete-adjacent trust notes; AI Studio vs Spark positioning; “nothing special, just like Gemini spark” dismissals.
+
+**Feedback rows:** 105 (as of 2026-12-21)

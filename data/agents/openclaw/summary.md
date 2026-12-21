@@ -569,3 +569,12 @@ _Updated 2026-12-18 vault scan (+18 rows)._
 - Bug/security adjacent: approval bypass mentioned alongside other agent CVEs.
 
 **Feedback rows:** 375 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+19 rows)._
+
+**New this scan:**
+- Use cases: every model/provider through OpenClaw; Sofía workflow on 2.0 web; Neon pool burned in hours at 70M tokens.
+- “OpenClaw Survivor” nostalgia vs return-to-Hermes friction; some prefer OpenClaw after bending Hermes; comparisons casting it as chat workflows / cloud OpenClaw vs Grok Bot.
+- Pioneer-but-cooked framing once Muse/Dots/Grok Bot arrived with managed backends.
+
+**Feedback rows:** 394 (as of 2026-12-21)

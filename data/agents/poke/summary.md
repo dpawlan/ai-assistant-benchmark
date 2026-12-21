@@ -72,3 +72,11 @@ _Updated 2026-11-16 weekday vault scan (+1 row)._
 - (2026-11-15) @wolpsie: "poke came and gone really fast"—suggests product lost momentum.
 
 **Feedback rows:** 243 (as of 2026-11-16)
+
+_Updated 2026-12-21 vault scan (+2 rows)._
+
+**New this scan:**
+- Deepwater iPhone agent pass-rate comparison inclusion.
+- Use case: text Poke to have its team call a county treasurer on a wrong tax bill (replacing a $2k/mo assistant).
+
+**Feedback rows:** 245 (as of 2026-12-21)

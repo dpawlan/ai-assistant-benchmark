@@ -706,3 +706,12 @@ _Updated 2026-12-18 vault scan (+32 rows)._
 - Comparisons with OpenClaw/Grok Bot/Muse; bug note on wrong model in logs after long coding sessions.
 
 **Feedback rows:** 603 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+32 rows)._
+
+**New this scan:**
+- Use cases: Discord send blocks, Obliteratus/Venice mobile, Focus/HIIT timers in Hermes Mobile, smart-lamp cloud kill, house-help ADB booking, Christmas gift lists, Claude Code hire / agent-to-agent commerce, NFC home automation, vacuum MCP + local Gemma.
+- Praise for kanban swarm, iPhone/Desktop apps, 3x-faster computer use; complaints on credits drain, post publishing gaps, group-chat bot stalls, cross-agent message forward request.
+- Comparisons with OpenClaw/Grok Bot/Muse/Dots; OpenRouter token leader notes; “experimental/bloated” vs DSH stacks.
+
+**Feedback rows:** 635 (as of 2026-12-21)

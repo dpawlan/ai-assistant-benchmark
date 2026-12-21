@@ -912,3 +912,12 @@ _Updated 2026-12-18 vault scan (+33 rows)._
 - Feature request: edit bot instructions in the desktop client; comparisons vs Muse/Instinct/Dots/Claude Duet.
 
 **Feedback rows:** 2021 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+30 rows)._
+
+**New this scan:**
+- Use cases: Supabase proof logs, IG→TikTok reel research, recurring jobs with prompt-injection guardrails, FORMAT SCOUT viral formats, Mac mini/Pro system-performance bots, $25/30-day business challenge, phone-number/group-chat texting.
+- Praise for specialized bots and speed; complaints on token burn, weekly limits by Tuesday, approval-tracking chaos; vacation Germany phone-call bug.
+- Comparisons vs Muse/Hermes/Dots; SpaceX-intended vs daily-driver Muse framing.
+
+**Feedback rows:** 2051 (as of 2026-12-21)

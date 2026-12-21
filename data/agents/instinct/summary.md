@@ -474,3 +474,12 @@ _Updated 2026-12-18 vault scan (+11 rows)._
 - Comparisons in Muse/Dots/Grok stacks; autonomy vs chat-only friction notes.
 
 **Feedback rows:** 384 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+13 rows)._
+
+**New this scan:**
+- Amazon official shopping integration (first third-party PA; US-only; recommend/build lists; checkout often still in Amazon app).
+- Timeline contrast: Meta WhatsApp eviction → Amazon deal same week; hotel booking on Booking/Expedia for US users.
+- Comparisons in Deepwater pass-rate lists; users keeping Muse+Instinct over ChatGPT renewals.
+
+**Feedback rows:** 397 (as of 2026-12-21)

@@ -56,3 +56,10 @@ _Updated 2026-12-18 vault scan (+1 row)._
 - Appears in a current agent-stack roundup as the email lane beside Grok Bot / Cursor / Codex / Claude.
 
 **Feedback rows:** 252 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+1 row)._
+
+**New this scan:**
+- Praise: shortens email triage to what needs a reply while keeping replies sounding like the user.
+
+**Feedback rows:** 253 (as of 2026-12-21)

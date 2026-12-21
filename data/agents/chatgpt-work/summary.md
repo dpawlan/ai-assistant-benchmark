@@ -355,3 +355,12 @@ _Updated 2026-12-18 vault scan (+5 rows)._
 - Comparisons placing Work for no-code cloud-browser errands vs Claude/Gemini/Grok stacks.
 
 **Feedback rows:** 246 (as of 2026-12-18)
+
+_Updated 2026-12-21 vault scan (+23 rows)._
+
+**New this scan:**
+- Shared Pro/Business usage pool with Skydive/Codex (background listening counts); thread-limit and PDF-draft complaints after merge; overnight “thinking” → read-only bug; iOS Flora CCA provisioning failure.
+- Use cases: Dot cron for usage pacing; ~30GB unused-file cleanup; Spotify Dot integration; co-founder screen with a @bot.
+- Praise for Dots autonomy/wrist Watch rollout; stack comparisons with Muse/Claude Duet/Gemini Spark.
+
+**Feedback rows:** 269 (as of 2026-12-21)

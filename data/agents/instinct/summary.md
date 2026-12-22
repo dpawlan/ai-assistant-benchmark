@@ -483,3 +483,12 @@ _Updated 2026-12-21 vault scan (+13 rows)._
 - Comparisons in Deepwater pass-rate lists; users keeping Muse+Instinct over ChatGPT renewals.
 
 **Feedback rows:** 397 (as of 2026-12-21)
+
+_Updated 2026-12-22 vault scan (+16 rows)._
+
+**New this scan:**
+- Amazon shopping MCP deal wave: first third-party PA into Amazon catalog (US iMessage/RCS); recommend-not-buy / Alexa checkout catch repeatedly cited.
+- Comparisons vs Muse/Dots Amazon blocks; Instinct “gets work done” vs Muse intervention; memory continuity vs Claude Duet.
+- Checkout-still-on-Amazon ads risk and price-visibility gaps from hands-on tests.
+
+**Feedback rows:** 413 (as of 2026-12-22)

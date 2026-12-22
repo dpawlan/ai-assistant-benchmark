@@ -23,3 +23,10 @@ _Updated 2026-09-11 weekday vault scan (+3 rows)._
 - (2026-07-31) Coding4Food: The introverts are absolutely thrilled. One user cheered, "I have a backlog of friends I ghosted on WhatsApp because I forgot to text back. 
 - (2026-07-31) Coding4Food: However, seasoned developers and tech critics raised major security and trust concerns: "Letting an AI reply on your behalf is a whole new l
 - (2026-07-30) UseCarly: Pally is one of the most complete personal AI assistants available in 2026. Its best trick is not chat: it assembles context from your messa
+
+_Updated 2026-12-22 vault scan (+1 rows)._
+
+**New this scan:**
+- Hotel/rental-car saved-card payments after approval-page confirm (Dec 21 changelog).
+
+**Feedback rows:** 110 (as of 2026-12-22)

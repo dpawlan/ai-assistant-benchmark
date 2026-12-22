@@ -12,3 +12,10 @@ _Updated 2026-12-18 vault scan (+1 row)._
 - Self-hosted Letta Code / MemROI multi-session memory benchmark note (Dream → git-backed MemFS).
 
 **Feedback rows:** 7 (as of 2026-12-18)
+
+_Updated 2026-12-22 vault scan (+1 rows)._
+
+**New this scan:**
+- MemROI complaint: rarely wrong but often “I don’t know” / doesn’t remember across scored runs.
+
+**Feedback rows:** 8 (as of 2026-12-22)

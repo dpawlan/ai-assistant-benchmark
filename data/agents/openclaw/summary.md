@@ -578,3 +578,12 @@ _Updated 2026-12-21 vault scan (+19 rows)._
 - Pioneer-but-cooked framing once Muse/Dots/Grok Bot arrived with managed backends.
 
 **Feedback rows:** 394 (as of 2026-12-21)
+
+_Updated 2026-12-22 vault scan (+19 rows)._
+
+**New this scan:**
+- Bitdefender: ~17% of analyzed OpenClaw skills malicious (crypto-heavy); hosted OpenClaw era-end / last subscriber notes; token/config security writeups.
+- Use cases: OpenClaw+OpenRouter cloud models; WooCommerce automation; ClawPeer everyday assistant; year-of Clawdbot→Moltbot→OpenClaw lineage.
+- Praise for Linux/business paperwork automation; OpenClaw↔Hermes switches both ways; $5K sprint head-to-head framing.
+
+**Feedback rows:** 413 (as of 2026-12-22)

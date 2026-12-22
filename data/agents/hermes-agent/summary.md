@@ -715,3 +715,12 @@ _Updated 2026-12-21 vault scan (+32 rows)._
 - Comparisons with OpenClaw/Grok Bot/Muse/Dots; OpenRouter token leader notes; “experimental/bloated” vs DSH stacks.
 
 **Feedback rows:** 635 (as of 2026-12-21)
+
+_Updated 2026-12-22 vault scan (+37 rows)._
+
+**New this scan:**
+- Microsoft Teams deal coverage; Hermes Mobile/Desktop UI praise and sidebar/desktop-broken complaints; v1.0.8 shared projects / staggered jobs / webhooks.
+- Use cases: MCP Obsidian→Notion→Linear digests; Workday job apps; phone→Mac mini SSH/Tailscale gateway; Blender scene via plugin; Trip Packing checklist in Mobile; phone-harness (screen tap/ADB); computer-use signup QA; website optimization / CAD Christmas gifts; maple-powered sensitive profiles.
+- Praise for Routstr, next-prompt suggestions, #1 harness votes, $80+/mo sub replacement; budget Hermes+router vs Grok Bot; OpenClaw→Hermes migrations and reverse switches; Muse Glimmer turbo speed-up.
+
+**Feedback rows:** 672 (as of 2026-12-22)

@@ -801,3 +801,13 @@ _Updated 2026-12-21 vault scan (+17 rows)._
 - Complaints: failed YouTube Premium cancel; global availability ask; comparisons in Deepwater/proactive-agent roundups with Instinct/Dots/Duet/Spark.
 
 **Feedback rows:** 740 (as of 2026-12-21)
+
+_Updated 2026-12-22 vault scan (+30 rows)._
+
+**New this scan:**
+- Muse Network launch: agent-to-agent scheduling/messaging with user-controlled sharing; Stanford privacy-leak probes (14%→2% with privacy preference).
+- India CCI/WhatsApp exclusivity complaint coverage (~500M users); Amazon blocked Muse while Instinct got shopping MCP.
+- Use cases: coffee order via Muse; museum gallery photo walkthroughs; health conversations without bracelet apps; Tailscale/Home Assistant LAN; Hermes Mac Mini bridge; Muse Glimmer turbo; Decoy encrypted memory vault across Claude/Codex/Muse.
+- Comparisons vs Grok Bot limits/computer, Gemini Gmail, Instinct “less intervention,” multi-agent bake-offs.
+
+**Feedback rows:** 770 (as of 2026-12-22)

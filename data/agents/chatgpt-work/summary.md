@@ -364,3 +364,12 @@ _Updated 2026-12-21 vault scan (+23 rows)._
 - Praise for Dots autonomy/wrist Watch rollout; stack comparisons with Muse/Claude Duet/Gemini Spark.
 
 **Feedback rows:** 269 (as of 2026-12-21)
+
+_Updated 2026-12-22 vault scan (+11 rows)._
+
+**New this scan:**
+- Praise for first-time Work use and “Work vs chats” power-user framing; Sharity store-pickup gift plugin use case.
+- Complaints: bring-back-chat; shared Dec 2026 ChatGPT/Work/Codex token meter; desktop tab flip wiping chats; intermittent Work access resets.
+- Dots secure-sign-in broken while Work works; OneDrive personal-account feature ask; unify chat/work/codex/dots/skydive product notes.
+
+**Feedback rows:** 280 (as of 2026-12-22)

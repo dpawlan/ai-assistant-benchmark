@@ -296,3 +296,10 @@ _Updated 2026-12-21 vault scan (+5 rows)._
 - Google Photos delete-adjacent trust notes; AI Studio vs Spark positioning; “nothing special, just like Gemini spark” dismissals.
 
 **Feedback rows:** 105 (as of 2026-12-21)
+
+_Updated 2026-12-22 vault scan (+1 rows)._
+
+**New this scan:**
+- Multi-agent bake-off list inclusion (travel/home/health/work/finance/social) alongside Grok Bot, Dots, Muse, and others.
+
+**Feedback rows:** 106 (as of 2026-12-22)

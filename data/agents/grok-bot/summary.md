@@ -921,3 +921,12 @@ _Updated 2026-12-21 vault scan (+30 rows)._
 - Comparisons vs Muse/Hermes/Dots; SpaceX-intended vs daily-driver Muse framing.
 
 **Feedback rows:** 2051 (as of 2026-12-21)
+
+_Updated 2026-12-22 vault scan (+30 rows)._
+
+**New this scan:**
+- Use cases: Skydive→Grok Bot→Claude browser motion stack; multi-bot workforce with per-bot laptops/MCP; crypto desk with Astra; X traction spotting / morning scanners; top-apps research repos; Home Assistant dashboards from phone; journals; routine X comments (hallucinated self-details called out).
+- Praise for voice calls, X-tied idea scraping, charting setups, allegory/image quality; 1.14.0 step-back-when-human-replies calibration.
+- Complaints: agents that don’t talk across apps (copy-paste glue); Connected Bots cross-app friend friction; limit size vs Muse; Claude→Grok Bot switches and Hermes budget alternatives.
+
+**Feedback rows:** 2081 (as of 2026-12-22)

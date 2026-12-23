@@ -587,3 +587,13 @@ _Updated 2026-12-22 vault scan (+19 rows)._
 - Praise for Linux/business paperwork automation; OpenClaw↔Hermes switches both ways; $5K sprint head-to-head framing.
 
 **Feedback rows:** 413 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+27 rows)._
+
+**New this scan:**
+- v2026.12.18 release (2,221 PRs, 209 contributors, Claude Opus/Sonnet 5.6 support); llmman model search across Docker Hub and Hugging Face in the web UI.
+- Complaint that scheduled jobs silently fail; question why OpenClaw is less proactive than Dots or Grok Bot.
+- Security: malicious PyMilvus 3.0.6 release hunted OpenClaw and coding-agent logins.
+- Use cases: robot body driven by cloud OpenClaw; Remote MCP game play; social arbitrage workflows; Nisso and other Mac alternatives compared; NVIDIA NemoClaw tie-up mention.
+
+**Feedback rows:** 440 (as of 2026-12-23)

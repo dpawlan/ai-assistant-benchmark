@@ -373,3 +373,12 @@ _Updated 2026-12-22 vault scan (+11 rows)._
 - Dots secure-sign-in broken while Work works; OneDrive personal-account feature ask; unify chat/work/codex/dots/skydive product notes.
 
 **Feedback rows:** 280 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+19 rows)._
+
+**New this scan:**
+- GPT-5.6 Sol/Terra retirement in ChatGPT Work and Codex starting Dec 23; Plus users note Astra only appears in Work and Codex.
+- Complaints: chat reasoning consuming Codex tokens; usage running out in 30 minutes; accidentally starting a Work thread that cannot switch to Codex.
+- Use cases: daily task planning replacing Notion; local shop owner building a web app; Socratic Tutor skill; Looker metrics in the Data agent; Sharity plugin.
+
+**Feedback rows:** 299 (as of 2026-12-23)

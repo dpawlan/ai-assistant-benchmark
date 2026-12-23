@@ -492,3 +492,12 @@ _Updated 2026-12-22 vault scan (+16 rows)._
 - Checkout-still-on-Amazon ads risk and price-visibility gaps from hands-on tests.
 
 **Feedback rows:** 413 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+9 rows)._
+
+**New this scan:**
+- Amazon shopping integration follow-ups: recommend listings but checkout stays on Amazon; shop-by-text, US only.
+- Use case: texting Instinct on WhatsApp to watch for an email reply.
+- Comparisons with ira, Muse and others; request for open benchmarks of personal agents.
+
+**Feedback rows:** 422 (as of 2026-12-23)

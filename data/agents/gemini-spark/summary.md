@@ -303,3 +303,10 @@ _Updated 2026-12-22 vault scan (+1 rows)._
 - Multi-agent bake-off list inclusion (travel/home/health/work/finance/social) alongside Grok Bot, Dots, Muse, and others.
 
 **Feedback rows:** 106 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+2 rows)._
+
+**New this scan:**
+- Named in daily-driver personal agent polls alongside Muse, Instinct, ChatGPT dots and Grok Bot.
+
+**Feedback rows:** 108 (as of 2026-12-23)

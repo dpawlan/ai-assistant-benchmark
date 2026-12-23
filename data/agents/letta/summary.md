@@ -19,3 +19,11 @@ _Updated 2026-12-22 vault scan (+1 rows)._
 - MemROI complaint: rarely wrong but often “I don’t know” / doesn’t remember across scored runs.
 
 **Feedback rows:** 8 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+5 rows)._
+
+**New this scan:**
+- CVE-2026-150649: default compose file exposes PostgreSQL on 5432 with letta/letta credentials.
+- Listed among useful open-source agent memory layers; Letta Code described as Apache-2.0 stateful coding harness with git-backed memory.
+
+**Feedback rows:** 13 (as of 2026-12-23)

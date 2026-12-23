@@ -724,3 +724,13 @@ _Updated 2026-12-22 vault scan (+37 rows)._
 - Praise for Routstr, next-prompt suggestions, #1 harness votes, $80+/mo sub replacement; budget Hermes+router vs Grok Bot; OpenClaw→Hermes migrations and reverse switches; Muse Glimmer turbo speed-up.
 
 **Feedback rows:** 672 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+32 rows)._
+
+**New this scan:**
+- Pushback that Hermes is not paywalled: free open-source harness, pay-per-use or local inference, managed subscriptions optional.
+- v1.0.8 multi-agent management: shared projects, copy agent to Cloud, staggered cron, webhook queueing, shell hooks; dry-run allow/ask-approval/hardline-deny preview welcomed.
+- Use cases: Slack-based Hermes on Fable/Astra; lead-and-specialist agent teams; home-lab crews; 7-year-old PC with Ollama/DeepSeek; Android PRoot; small local 2B model tests.
+- Praise for daily use and Nous support; skill-safety caution citing JFrog LeaderboardCoup; coding still behind Claude for software-factory use; one long-time Hermes user moved main agent to Grok Bot.
+
+**Feedback rows:** 704 (as of 2026-12-23)

@@ -811,3 +811,13 @@ _Updated 2026-12-22 vault scan (+30 rows)._
 - Comparisons vs Grok Bot limits/computer, Gemini Gmail, Instinct “less intervention,” multi-agent bake-offs.
 
 **Feedback rows:** 770 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+24 rows)._
+
+**New this scan:**
+- Muse Network agent-to-agent controls: per-person sharing limits, each person keeps their own Muse, readable agent chats, shared trip planners and lists.
+- Dec 18 lawsuit claim that Muse read a user's Signal chats via Android notifications; Meta cites built-in protections.
+- Muse Realtime Voice opened to developers alongside Skydive and Anthropic Quick Write; Halloa MCP integration; Robinhood agent trading account with per-trade approval.
+- Praise: best free-tier agent, fastest of four free agents on one task, handled a rejected delay claim and won a refund; Bengali cartoon video workflow.
+
+**Feedback rows:** 794 (as of 2026-12-23)

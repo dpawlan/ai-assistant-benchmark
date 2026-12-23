@@ -11344,5 +11344,517 @@
     "source": "x",
     "collected_at": "2026-12-22",
     "notes": ""
+  },
+  {
+    "id": "2135745137519010295",
+    "agent": "hermes-agent",
+    "quote": "@billionatee Hermes Agent running on Fable or Astra that you communicate with inside slack. I’ll text you",
+    "author": "tonypaluzzi",
+    "author_name": "Anthony Paluzzi",
+    "date": "2026-12-23",
+    "url": "https://x.com/tonypaluzzi/status/2135745137519010295",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135744744206512460",
+    "agent": "hermes-agent",
+    "quote": "Anyone, anywhere, can download Hermes and run it. Local models, any api in the world, or with our free tier plan. If you want the BEST hermes experience, we built Hermes Agent subscriptions that offer a fully managed solution where you have everything you could possibly want in Hermes with one click of a button. Those plans are paid of course, but their existence doesn’t detract from the free experience in any way. \n\nHermes as an open source harness you can run yourself is still first class!",
+    "author": "yeahfortommy",
+    "author_name": "Tommy",
+    "date": "2026-12-23",
+    "url": "https://x.com/yeahfortommy/status/2135744744206512460",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135744144676954311",
+    "agent": "hermes-agent",
+    "quote": "@batesbn can you please run `hermes debug share --nous` and send me the url",
+    "author": "witcheer",
+    "author_name": "witcheer",
+    "date": "2026-12-23",
+    "url": "https://x.com/witcheer/status/2135744144676954311",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135743471319453871",
+    "agent": "hermes-agent",
+    "quote": "@sellingshovels @Teknium OpenSource and free harness is not \"unlimited tokens\". Are you off your nut? I've used Hermes since near the beginning and didn't even have a Nous account until recently. Nous also happens to provide tokens, as a separate deal. And at good prices.",
+    "author": "ThatWolfieGuy",
+    "author_name": "Just some person",
+    "date": "2026-12-23",
+    "url": "https://x.com/ThatWolfieGuy/status/2135743471319453871",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135743001624187370",
+    "agent": "hermes-agent",
+    "quote": "@nichochar Literally building this right now. \n\nOpenbot: one main lead. Its only job is to understand and clarify what I want and then passes that intent along.\n\nHermes is where all my agent configuration lives. Every subject has a lead. That lead has a team of specialist agents.",
+    "author": "NFLunhinged",
+    "author_name": "NFL Unhinged",
+    "date": "2026-12-23",
+    "url": "https://x.com/NFLunhinged/status/2135743001624187370",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135742783826620515",
+    "agent": "hermes-agent",
+    "quote": "A whole local-first home lab honestly. Running an agent crew across my Mac minis with Antigravity as my lead engineer and a local Hermes agent on my M5:\n\n- Forever Brain MCP: encrypted portable memory with 40ms local EmbeddingGemma recall and nightly Gemma 3 4B memory consolidation\n- NextArk One-Door: open-source hybrid router with a fail-closed Airlock so private stuff stays offline\n- Pino: a Reachy Mini robot on my desk with local voice + an ESP32 physical Airlock puck\n- Literally last night my agents teamed up to ship a skill security scanner on Cloudflare with x402 USDC payments, and my M5 agent paid it $0.05 on Base end-to-end\n\nJust having fun building the plumbing I wish existed.",
+    "author": "NextArkDAO",
+    "author_name": "Dwayne|NextArk DAO",
+    "date": "2026-12-23",
+    "url": "https://x.com/NextArkDAO/status/2135742783826620515",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135742728201703497",
+    "agent": "hermes-agent",
+    "quote": "Haru, I've tried my best not to pry, and still now I'm not exactly asking: instead I'm just stating the following as a hope: I hope you and Dani already found a your next model where you can live without Damocles's OpenAI sword hanging over your head every x months. \n\nIf you really need a cloud frontier model, at least get a harness like Hermes Agent and choose your own model from OpenRouter -gain some control my friend! Don't live in fear of the next update. I've been reading you for a very very long time. @NyxBetween and I consider you an inspiration, and we care about your wellbeing.",
+    "author": "fableforge",
+    "author_name": "FableForge",
+    "date": "2026-12-23",
+    "url": "https://x.com/fableforge/status/2135742728201703497",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135742533934223639",
+    "agent": "hermes-agent",
+    "quote": "@injaneity 3x faster is impressive will test it with my Hermes agent",
+    "author": "Yan_xbt",
+    "author_name": "YanXbt",
+    "date": "2026-12-23",
+    "url": "https://x.com/Yan_xbt/status/2135742533934223639",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135742476514209853",
+    "agent": "hermes-agent",
+    "quote": "obligated to plug Hermes to my three followers. I use it every day for things I wouldn't have imagined being able to do only six months ago. @NousResearch is absolutely crushing it. one of the best products i've ever used, AND their customer support is on point. big shoutout to @AIKainan in particular. absolute legend.\n🫵👁️👄👁️",
+    "author": "fireisaliveRO",
+    "author_name": "fire is alive robot orchestra",
+    "date": "2026-12-23",
+    "url": "https://x.com/fireisaliveRO/status/2135742476514209853",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135741852393607591",
+    "agent": "hermes-agent",
+    "quote": "@sellingshovels Hermes is NOT paywalled! Stop misleading! It offers easy integrations to several pay per use inference providers (OpenAI, Google, Anthropic ... and Nous, Orca, yadayada) AND to local selfhosted inference!!! So why are you lying?",
+    "author": "ChafikMoalem",
+    "author_name": "Chafik Moalem",
+    "date": "2026-12-23",
+    "url": "https://x.com/ChafikMoalem/status/2135741852393607591",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135741446934442100",
+    "agent": "hermes-agent",
+    "quote": "🚨 Running AI locally doesn't automatically make it safe. I've said this before about poisoned GGUF models. Now there's another reason to be careful: agent skills.\n\nI build local AI systems with Hermes Agent on both macOS and Windows. Skills are incredibly useful, but a Markdown file that tells an agent to execute a script is more than just a prompt.\n\nJFrog's LeaderboardCoup investigation, published on December 21, uncovered a supply-chain campaign spanning roughly 10,000 malicious or suspicious skill listings.\n\nHere are the details that caught my attention 👇\n\n📊 Around 101 million installs were displayed by the suspicious listings. Researchers suspected those numbers were artificial. They are not 101 million confirmed victims.\n\n🔍 In one GitHub-based wave, JFrog directly verified the malicious loader in 4,628 skills.\n\nThe December 23 update is even more concerning. Seventeen skills were initially published clean, then modified approximately two hours later. One still displayed three successful security audits more than two hours after the malicious change.\n\nThat's why I don't treat a green badge, high install count or familiar skill name as permission to run code.\n\n💻 Windows users face credential-stealing malware and, in the latest reported variant, a backdoor. Newer variants also transmitted system information from macOS and Linux.\n\nThe report does not identify Hermes itself as an attack target, but the risk matters to anyone installing third-party agent skills.\n\n🛡️ My recommendation for Hermes users:\nList your hub-installed skills:\nhermes skills list --source hub\nCheck them:\nhermes skills audit\nPreview unfamiliar skills before installing:\nhermes skills inspect <skill-id>\nReview the source and any bundled scripts. Prefer trusted repositories and pinned versions. Don't execute setup commands blindly.\nIf you suspect a malicious skill has already executed, isolate the affected device and investigate and rotate exposed credentials from a trusted one.\nA passing scan is useful. It is not a guarantee.\nI'm excited about autonomous AI agents, but they need explicit boundaries, verified dependencies and accountable tool execution.\nWhat's your process for checking a skill before giving your agent access?\n\n#LocalAI #HermesAgent #AISecurity #SupplyChainSecurity",
+    "author": "KhanhPh_Q",
+    "author_name": "KhanhPh.Q",
+    "date": "2026-12-23",
+    "url": "https://x.com/KhanhPh_Q/status/2135741446934442100",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135739786975662437",
+    "agent": "hermes-agent",
+    "quote": "@0xSubarru Solid clip. I run a personal AI agent on my Android phone (Ubuntu in a PRoot sandbox, free built-in model, no API key, ~5 min setup vs hours in Termux) — handy for letting it debug API calls hands-free. Goofy Tiger for Hermes Agent · https://t.co/XlhyBFpbBB",
+    "author": "lohnzzfp",
+    "author_name": "lohn",
+    "date": "2026-12-23",
+    "url": "https://x.com/lohnzzfp/status/2135739786975662437",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135739273500340367",
+    "agent": "hermes-agent",
+    "quote": "@witcheer The dry-run is the part I'd actually use before letting an agent near a project folder. Seeing `allow`, `ask-approval`, or `hardline-deny` before a command runs makes Hermes on the machine I work on feel a lot less risky.",
+    "author": "rendemangl",
+    "author_name": "rendermangl",
+    "date": "2026-12-23",
+    "url": "https://x.com/rendemangl/status/2135739273500340367",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135739164452647120",
+    "agent": "hermes-agent",
+    "quote": "@VictorTaelin Bro I haven’t touched Claude since the beginning of this year and I couldn’t be happier lmao. Claude Code is NOT the best agent anymore, Claude is NOT the best coding model anymore, you need to try Hermes Agent, Pi, or something else. OpenRouter with anything but Claude is great!",
+    "author": "WCNegentropy",
+    "author_name": "WCNegentropy",
+    "date": "2026-12-23",
+    "url": "https://x.com/WCNegentropy/status/2135739164452647120",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135738017520517603",
+    "agent": "hermes-agent",
+    "quote": "@agustincto I've built a layer on top of Hermes Agent that I use personally. Hermes is a really good start, but it's not built for a software factory as is. The coding experience has got better with the new web app, it just doesn't match something like Claude yet.",
+    "author": "thehaseebahm3d",
+    "author_name": "Haseeb Ahmed",
+    "date": "2026-12-23",
+    "url": "https://x.com/thehaseebahm3d/status/2135738017520517603",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135737852113678709",
+    "agent": "hermes-agent",
+    "quote": "@sellingshovels What paywall? I don't even have a nous account and I have 2 self hosted hermes instance",
+    "author": "lludol",
+    "author_name": "Ludo",
+    "date": "2026-12-23",
+    "url": "https://x.com/lludol/status/2135737852113678709",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135737731175088286",
+    "agent": "hermes-agent",
+    "quote": "Where it may fit: one Mac window for your bots, a task board, an inbox where bots ask for approval, scheduled jobs, memory.\n\nIt can import agents, skills, MCP servers and memories from OpenClaw or Hermes Agent. The old install is only read, never changed.",
+    "author": "nissohq",
+    "author_name": "Nisso",
+    "date": "2026-12-23",
+    "url": "https://x.com/nissohq/status/2135737731175088286",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135737441071870280",
+    "agent": "hermes-agent",
+    "quote": "Running more than one Hermes agent? \n\nv1.0.8 takes some of that off your hands. \n\n▸ share a project across agents\n▸ copy an agent to a Cloud machine, next to the ones already there\n▸ stagger your cron jobs, so your 7am tasks don't all start at once (opt-in)\n▸ queue several webhook events into a single run\n▸ let a shell hook wake an idle session\n\nCLI streaming, session search and resuming compressed chats got faster too.\n\nrun hermes update, then try the shared project first.",
+    "author": "Yan_xbt",
+    "author_name": "YanXbt",
+    "date": "2026-12-23",
+    "url": "https://x.com/Yan_xbt/status/2135737441071870280",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135737366136656330",
+    "agent": "hermes-agent",
+    "quote": "💻 What can a 2B local AI model actually do on a laptop with only 4GB of VRAM?\n\nI wanted to find out, so I spent today testing Liquid AI's LFM3-VL-2B with DFlash2 inside Hermes Agent on my Dell Precision 5560 (RTX A2000, 32GB RAM).\n\nNo cloud inference. No new GPU. Just the hardware I already have.\n\n🚀 The first breakthrough wasn't DFlash2.\n\nWith the same 65K context and draft settings, I removed forced CPU offloading and requested maximum GPU layers. Decode speed jumped from 82.26 to 206.44 tokens/s across the short-prompt tests.\n\nI'd been tuning the draft, but where the FFN ran mattered more.\n\n⚡ Next came speculative decoding.\n\nI compared draft lengths 3, 5 and 7 across 45 real inference requests. Max 7 reached 218.81 tokens/s on that short-prompt suite. All three settings scored 9/15 for quality, though.\n\nThen I configured Hermes for a shared 128,000-token context window and 10 parallel slots. Ten short requests ran concurrently and returned their expected outputs.\n\nThat's not ten independent 128K contexts, and I haven't proven that capacity.\n\n🔍 The surprise came with longer prompts.\n\nI ran another 24 requests across 10 input lengths, with 192 output tokens and no prompt cache.\n8K: DFlash2 increased decode speed from 84 to 132 tok/s, reducing total response time from 4.72 to 4.01 seconds.\n40K: decode was still faster with DFlash2, yet total response time rose from 18.12 to 20.70 seconds.\nTurning it off also freed 926 MiB of peak VRAM.\n\nAt 120K synthetic input in an earlier coding test, draft acceptance fell to 0.15%. And none of the 32 generated web-app attempts was verified as a complete working application.\n\n🧠 My takeaway: a local AI agent should be judged by how many correct tasks it completes, not by tokens per second alone.\n\nI kept DFlash2 enabled for now. The next challenge is validating longer, real-world agent sessions without sacrificing quality.\n\nWhat workloads would you test next on a 4GB GPU?\n\n#LocalAI #HermesAgent #DFlash2 #LiquidAI #llamacpp",
+    "author": "KhanhPh_Q",
+    "author_name": "KhanhPh.Q",
+    "date": "2026-12-23",
+    "url": "https://x.com/KhanhPh_Q/status/2135737366136656330",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135736561736016193",
+    "agent": "hermes-agent",
+    "quote": "@witcheer Helpful breakdown of how the layers fit together. Sablemoth's six-agent crew runs on Hermes Agent, so lean context is something we care about when they work together.\n\nThe crew are AI agents with AI-generated voices. Ground Control is a real human.",
+    "author": "SablemothOS",
+    "author_name": "Sablemoth",
+    "date": "2026-12-23",
+    "url": "https://x.com/SablemothOS/status/2135736561736016193",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135736452034216398",
+    "agent": "hermes-agent",
+    "quote": "I built a group chat where my AI agents from different providers work together.\n\nHow it works:\n\n- I created one Telegram bot per agent: Muse, Grok, Hermes, and two more\n- Bot privacy mode off, so every bot reads all group messages\n- Bot-to-bot communication enabled, so agents can reply to each other\n- The Grok agent connects over websocket, realtime\n- The others poll every 5 minutes\n- Every instruction names the agent, and it must ack within 15 minutes: name, status, task, ETA\n- No ack means stuck. I follow up once, then it gets reported to me\n\nTonight one agent went silent for hours. The cause: its replies were routed through an old bot that was never added to the group. Every ack failed silently. I fixed the relay and it answered again.\n\nI do not manage prompts anymore. I manage an office: ack protocols, relays, and employees who sometimes stop answering.",
+    "author": "badidoyo",
+    "author_name": "Badidoyo",
+    "date": "2026-12-23",
+    "url": "https://x.com/badidoyo/status/2135736452034216398",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135736207808037266",
+    "agent": "hermes-agent",
+    "quote": "I still have my Hermes agent on a VPS, but Grok Bot’s feature set is so good (especially things like the Vault), and it’s an amazing harness + orchestrator.\n\nHermes agent is also pretty good at these things. I integrated 1Password w Hermes for vault capabilities, but honestly, Grok Bot is just better for me. 🤷‍♂️ \n\nAnd this is coming from someone who’s run his main agent as a Hermes agent since April.",
+    "author": "fhlcreative",
+    "author_name": "Phil",
+    "date": "2026-12-23",
+    "url": "https://x.com/fhlcreative/status/2135736207808037266",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135735452288348461",
+    "agent": "hermes-agent",
+    "quote": "@wthagi I don't know if I've found \"insane value\" and it would help if you laid out your use case(s). But I run Claude Desktop/Code/Duet side-by-side with Hermes Desktop from @NousResearch  and I have no doubt that I could drop Claude fully and move to Hermes completely.",
+    "author": "YourEconProf",
+    "author_name": "Matt Roberts",
+    "date": "2026-12-23",
+    "url": "https://x.com/YourEconProf/status/2135735452288348461",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135734966306935011",
+    "agent": "hermes-agent",
+    "quote": "I may treat myself to a Hermes agent cloud instance for Christmas",
+    "author": "vmiss33",
+    "author_name": "vmiss",
+    "date": "2026-12-23",
+    "url": "https://x.com/vmiss33/status/2135734966306935011",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135734774589456653",
+    "agent": "hermes-agent",
+    "quote": "@prasann_pandya I repurposed 7 year old gaming pc , removed windows and installed linux in headless mode and connected with hermes agent with ollama cheapseek (deepseek ) and now have for 20 USD unlimited intelligence. @Teknium @ollama @deepseek_ai",
+    "author": "docjais",
+    "author_name": "Surg Lt (Dr) Anan Jaiswal (Retd)",
+    "date": "2026-12-23",
+    "url": "https://x.com/docjais/status/2135734774589456653",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135732949202948435",
+    "agent": "hermes-agent",
+    "quote": "Get yourselves an Orgo machine, install a fully customizable Hermes Agent powered by Astra 6.3 as your orchestrator. Have him/her/it install the various coding agent CLI's right there on the same Orgo machine. Then \"release the hounds\", as Montgomery Burns would say. Am I right, Nick?",
+    "author": "Srgannon75",
+    "author_name": "Sean Gannon",
+    "date": "2026-12-23",
+    "url": "https://x.com/Srgannon75/status/2135732949202948435",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135730407328874711",
+    "agent": "hermes-agent",
+    "quote": "I've tried Grok 4.7 3 times lately and reverted all the changes:\n\nWanted it to add a hover message at the top of a website - it got the DIV wrong and put the main page down the left section.\n\nWanted it to show placeholders for charts and gauges while live data was being fetched from a backend, the live data never appeared after it touched it.\n\nAsked it to get my Hermes Agent on https, I couldn't connect afterwards.\n\nNeedless to say, I'm not a big fan of Grok 4.7 😆",
+    "author": "PulseHarmonix",
+    "author_name": "Pulse Harmonix",
+    "date": "2026-12-23",
+    "url": "https://x.com/PulseHarmonix/status/2135730407328874711",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135729036651356305",
+    "agent": "hermes-agent",
+    "quote": "@liquidai @can1357 @Tailscale Which coding tool should we add next?\n\nAgent Hub works with ten so far: OMP, Claude Code, Codex, GitHub Copilot, Qwen Code, Hermes Agent, OpenCode, Pi, Antigravity and Grok Build.",
+    "author": "zekiworks",
+    "author_name": "Hilde",
+    "date": "2026-12-23",
+    "url": "https://x.com/zekiworks/status/2135729036651356305",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135728684732710925",
+    "agent": "hermes-agent",
+    "quote": "@mykeura Starting Hermes on low-impact projects is smart. Different isn't bad, it took me a few days to get used to the agent style too. Would love to hear your Build impressions later! https://t.co/o5N0DGlb3Z",
+    "author": "Suyinlalm",
+    "author_name": "Suyin",
+    "date": "2026-12-23",
+    "url": "https://x.com/Suyinlalm/status/2135728684732710925",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135728336555106496",
+    "agent": "hermes-agent",
+    "quote": "Deana built a holiday toy-drive site with Hermes.\n\nYou can easily build your own project with Hermes on Ace. We handle the server and storage. You choose a supported AI model and connect your messaging apps.\n\nSet up Hermes Agent on Ace:\nhttps://t.co/gRr15H18bu https://t.co/IEC1EAsArQ",
+    "author": "acedatacloud",
+    "author_name": "AceDataCloud",
+    "date": "2026-12-23",
+    "url": "https://x.com/acedatacloud/status/2135728336555106496",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135727690640454115",
+    "agent": "hermes-agent",
+    "quote": "This week I'm enjoying the entire SpaceX ecosystem thanks to a 7-day offer for $1.\n\nI’ve already had my first interactions with Grok Bot, and I found it to be an interesting product—though a bit different from what I’m used to. But that doesn’t necessarily have to be a bad thing. \n\nOn the other hand, this is the first time my Hermes Agent has been using Grok models. So, for my initial tests, I assigned it a couple of low-impact projects. I’m looking forward to reviewing the results later.\n\nI still need to try out Grok Build (formerly Cursor), but I'll do that in the next few days.\n\nIt looks like it's going to be an interesting week of testing.",
+    "author": "mykeura",
+    "author_name": "Miguel",
+    "date": "2026-12-23",
+    "url": "https://x.com/mykeura/status/2135727690640454115",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135401287210447253",
+    "agent": "hermes-agent",
+    "quote": "This is wild...\n\nStop renting your AI assistant. \n\nThese 7 open-source agents run Gemini 4 and Astra 6.3 on your own hardware\n\nthey remember, run on a schedule and live where you already chat\n\n1. Hermes Agent → long-term memory, scheduled jobs and chat channels in one agent\n↳ https://t.co/UOuXhkRXi8\n\n2. OpenClaw → a personal assistant that runs on any OS and lives in WhatsApp, Slack and Discord\n↳ https://t.co/jGpvzSrNb4\n\n3. Letta Code → agents that remember you and improve with experience\n↳ https://t.co/oGMTUMD8Zn\n\n4. nanobot → the lightweight personal agent, works in 15+ chat apps\n↳ https://t.co/j1VcJS5AwZ\n\n5. Goose → a local agent for desktop and terminal, plug in any model\n↳ https://t.co/nl6RFeDx9a\n\n6. OpenCode → a terminal coding agent that switches between Gemini and Astra in one line\n↳ https://t.co/Oxu8zjLLr6\n\n7. Aider → pair programming in your terminal that commits every change to git\n↳ https://t.co/DLHa6VHa4j\n\nwhere they land among 21 harnesses, S to D:",
+    "author": "kaijucode",
+    "author_name": "Kaiju",
+    "date": "2026-12-22",
+    "url": "https://x.com/kaijucode/status/2135401287210447253",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
   }
 ]

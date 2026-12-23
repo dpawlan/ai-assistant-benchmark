@@ -38,3 +38,10 @@ _Updated 2026-11-06 weekday vault scan (+2 rows)._
 - (2026-11-05) @blennon_: A week since shutdown announced; outpouring of support vs fear of going unnoticed.
 
 **Feedback rows:** 136 (as of 2026-11-06)
+
+_Updated 2026-12-23 vault scan (+1 rows)._
+
+**New this scan:**
+- Retrospective on Ollie's Nov 6 shutdown; CEO: "We got close, but ultimately couldn't keep up."
+
+**Feedback rows:** 137 (as of 2026-12-23)

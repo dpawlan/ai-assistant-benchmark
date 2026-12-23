@@ -30,3 +30,10 @@ _Updated 2026-12-22 vault scan (+1 rows)._
 - Hotel/rental-car saved-card payments after approval-page confirm (Dec 21 changelog).
 
 **Feedback rows:** 110 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+1 rows)._
+
+**New this scan:**
+- Five straight days of changelog entries Dec 18–22; Dec 21 hotel and rental car payments only after approval-page confirmation.
+
+**Feedback rows:** 111 (as of 2026-12-23)

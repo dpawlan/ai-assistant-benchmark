@@ -930,3 +930,13 @@ _Updated 2026-12-22 vault scan (+30 rows)._
 - Complaints: agents that don’t talk across apps (copy-paste glue); Connected Bots cross-app friend friction; limit size vs Muse; Claude→Grok Bot switches and Hermes budget alternatives.
 
 **Feedback rows:** 2081 (as of 2026-12-22)
+
+_Updated 2026-12-23 vault scan (+33 rows)._
+
+**New this scan:**
+- Holiday 2x weekly limits through Jan 4; scheduled 30-min checks eating ~56% of the $20 plan, cut under 5% by webhooking Grok Bot only when criteria are met.
+- Use cases: bots hiring each other and paid in USDC; custom Solana sniper builds; chief-of-staff setup with Gemini as workhorse; Robinhood separate trading account for agents; phone calls, returns, parcel tracking.
+- Praise for iMessage and outbound calls, Vault, proactive unprompted messages, Software Factory workflow; a Hermes-since-April user switched main agent to Grok Bot.
+- Comparisons and questions: single super agent vs multi-agent; usage running out then filling gaps with ChatGPT Work; tool count vs routing accuracy.
+
+**Feedback rows:** 2114 (as of 2026-12-23)

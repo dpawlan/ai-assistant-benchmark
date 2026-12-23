@@ -176,5 +176,85 @@
     "source": "x",
     "collected_at": "2026-12-22",
     "notes": ""
+  },
+  {
+    "id": "2135703470405722386",
+    "agent": "letta",
+    "quote": "Open-source memory layers for AI agents that are actually useful:\n\n→ Hindsight\nUseful for agent memory that learns from past runs and episodes.\nhttps://t.co/wat5R6Cy5a\n\n→ Letta\nUseful for stateful agents with self-editing memory blocks across sessions.\nhttps://t.co/bTNkphRxNe\n\n→ Mem0\nUseful for drop-in persistent user and session memory in production apps.\nhttps://t.co/qBPORGkF4o\n\n→ Graphiti\nUseful for real-time temporal knowledge graphs that track changing facts.\nhttps://t.co/c2xOXy1hE1\n\n→ Cognee\nUseful for an open-source SDK combining vector and graph memory for agents.\nhttps://t.co/ogHv18KAmS",
+    "author": "Astrodevil_",
+    "author_name": "Mr. Ånand",
+    "date": "2026-12-23",
+    "url": "https://x.com/Astrodevil_/status/2135703470405722386",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135496160013873502",
+    "agent": "letta",
+    "quote": "A vulnerability record published on Saturday 12 December, CVE-2026-150649, covers Letta, an open source platform for building AI agents with memory. According to the record, Letta's default compose file publishes its PostgreSQL database on port 5432 with the username and password letta/letta. Anyone who can reach that port can log in, read and change every tenant's agents, messages and secrets, and run commands on the server. The record lists versions up to 0.16.8 as affected and rates it 9.3 under CVSS 4.0.\n\nIf you run Letta from the default setup, make sure that port is not reachable and change the database password.\n\nAgent platforms gather the secrets of many agents in one place, so one default password can open all of them at once. We think agents should make requests and pick up credentials in transit, rather than keep them alongside their memory. Link in bio.\n\nSource: https://t.co/J2TQDKbBWg",
+    "author": "Codezero_io",
+    "author_name": "Codezero",
+    "date": "2026-12-22",
+    "url": "https://x.com/Codezero_io/status/2135496160013873502",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135401287210447253",
+    "agent": "letta",
+    "quote": "This is wild...\n\nStop renting your AI assistant. \n\nThese 7 open-source agents run Gemini 4 and Astra 6.3 on your own hardware\n\nthey remember, run on a schedule and live where you already chat\n\n1. Hermes Agent → long-term memory, scheduled jobs and chat channels in one agent\n↳ https://t.co/UOuXhkRXi8\n\n2. OpenClaw → a personal assistant that runs on any OS and lives in WhatsApp, Slack and Discord\n↳ https://t.co/jGpvzSrNb4\n\n3. Letta Code → agents that remember you and improve with experience\n↳ https://t.co/oGMTUMD8Zn\n\n4. nanobot → the lightweight personal agent, works in 15+ chat apps\n↳ https://t.co/j1VcJS5AwZ\n\n5. Goose → a local agent for desktop and terminal, plug in any model\n↳ https://t.co/nl6RFeDx9a\n\n6. OpenCode → a terminal coding agent that switches between Gemini and Astra in one line\n↳ https://t.co/Oxu8zjLLr6\n\n7. Aider → pair programming in your terminal that commits every change to git\n↳ https://t.co/DLHa6VHa4j\n\nwhere they land among 21 harnesses, S to D:",
+    "author": "kaijucode",
+    "author_name": "Kaiju",
+    "date": "2026-12-22",
+    "url": "https://x.com/kaijucode/status/2135401287210447253",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135400523440267593",
+    "agent": "letta",
+    "quote": "Elon says companies will use Grok Bot \"as though it were a virtual human.\"\n\nmost people still use it to rewrite emails\n\nin this part of the SpaceX earnings call he says users use it more every week, not less, and wide enterprise rollout is coming in a few weeks\n\na virtual employee needs tools, not a better prompt\n\nGrok Bot for the daily work, Astra 6.3 for the hard calls, and these 10 free repos for the rest ↓\n\nn8n: connect your bots to hundreds of apps without code\nhttps://t.co/CuXmQ9h479\n\nMCP servers: ready-made tools your bots plug into\nhttps://t.co/kAfHYr77Wy\n\nE2B: safe cloud sandboxes for AI-written code\nhttps://t.co/Rpour77eTj\n\nAutoGen: agents that talk and hand off work\nhttps://t.co/6tOQBMuLGx\n\nLetta: agents that remember between runs\nhttps://t.co/BsLrXJz0rq\n\nCrawl4AI: any site into clean data your bots can read\nhttps://t.co/F1JVHC26TQ\n\nSkyvern: bots that click through real websites\nhttps://t.co/E1e85I5fjt\n\nLangfuse: see which bot burns your tokens\nhttps://t.co/xa1MDlnd4g\n\nPydantic AI: clean agents in plain Python\nhttps://t.co/SaTXhrZS1f\n\nTemporal: long jobs that don't die halfway\nhttps://t.co/JT0PCNRhJb\n\ntotal cost: $0\n\nsave this before your bot gets a desk",
+    "author": "mintzdev",
+    "author_name": "Mintz",
+    "date": "2026-12-22",
+    "url": "https://x.com/mintzdev/status/2135400523440267593",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135382883866964267",
+    "agent": "letta",
+    "quote": "Most coding agents start fresh every session. Letta Code is an Apache-2.0 stateful coding agent harness with git-backed memory — $0, no card, and no login required in local mode.\n\nBuilt by the MemGPT team, it evolves across long-running projects:\n\n• $0 Local Mode: Use `--backend local` to store agent state on your machine with no Letta account, plus direct unlimited inference via Ollama, LM Studio, or llama.cpp.\n• Git-Backed MemFS: Memory blocks and context are versioned in git (syncable to your own repo), paired with skills, background subagents, hooks, and schedules.\n• BYOK & Model Switching: Plug in your own API keys or free OpenAI-compatible endpoints via `/connect` and switch models anytime with `/model`.\n• Avoid Billing Traps: First launch defaults to Letta Cloud — choose local mode for localhost models and zero login. Cloud Free ($0) caps at 3 agents & 5 MiB/repo; skip paid gateway/sandbox credits and Pro ($20/mo).\n\nQuick start (Node 22.19+, or `uv tool install letta`):\nnpm install -g @letta-ai/letta-code && letta --backend local\n\nGitHub: https://t.co/fURbQP6xUT\nKodoly card: https://t.co/w1kJK1V5Tm",
+    "author": "KodolyAI",
+    "author_name": "Kodoly",
+    "date": "2026-12-22",
+    "url": "https://x.com/KodolyAI/status/2135382883866964267",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
   }
 ]

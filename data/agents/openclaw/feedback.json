@@ -6987,5 +6987,437 @@
     "source": "x",
     "collected_at": "2026-12-22",
     "notes": ""
+  },
+  {
+    "id": "2135746613595287776",
+    "agent": "openclaw",
+    "quote": "@OInvests @bot One.\n\nI’m firmly in the camp of single super agent over multi agent.  \n\nMulti agent may be best for grok bots but I’m openclaw and model agnostic.",
+    "author": "MarshallCSmith",
+    "author_name": "Marshall Smith 👨🏼‍💻",
+    "date": "2026-12-23",
+    "url": "https://x.com/MarshallCSmith/status/2135746613595287776",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135745981371347123",
+    "agent": "openclaw",
+    "quote": "@almosthumanrobo @HMGnewsroom It briefly reminded me of the Openclaw logo",
+    "author": "tc20331025",
+    "author_name": "system 2 1 0",
+    "date": "2026-12-23",
+    "url": "https://x.com/tc20331025/status/2135745981371347123",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135745656937660491",
+    "agent": "openclaw",
+    "quote": "@alex_prompter I cancelled Claude back when they went after OpenClaw users. I haven't missed it one bit. For the stuff I do and 99.5% of the people in the world do, you can get by just fine with other models. I don't have to have the best. I just have to have what gets my jobs done for me. It",
+    "author": "BelieveOnJesus",
+    "author_name": "Believe On Jesus Christ",
+    "date": "2026-12-23",
+    "url": "https://x.com/BelieveOnJesus/status/2135745656937660491",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135744929011741067",
+    "agent": "openclaw",
+    "quote": "PyMilvus 3.0.6 was malicious: pushed via the project's own release workflow and Trusted Publishing, live ~30 min on PyPI. On import it hunted cloud creds and Claude Code, Gemini CLI, OpenCode and OpenClaw logins. A bug stopped exfiltration, per #AI #AIsecurity #TheSystemPrompt https://t.co/JNz583FX69",
+    "author": "thesystemprompt",
+    "author_name": "The System Prompt",
+    "date": "2026-12-23",
+    "url": "https://x.com/thesystemprompt/status/2135744929011741067",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135742884070429066",
+    "agent": "openclaw",
+    "quote": "Seriously, OpenClaw and Hermes never had a chance. Hermes is still an awesome product, just...unneeded.",
+    "author": "DMOGeek",
+    "author_name": "DMOGeek",
+    "date": "2026-12-23",
+    "url": "https://x.com/DMOGeek/status/2135742884070429066",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135741091026493519",
+    "agent": "openclaw",
+    "quote": "@gambrill @openclaw @bot Clear instructions beat vague ones every single time. When I started treating each agent like a real hire with a defined lane, exact rules, and tools instead of one big chat window, the output quality jumped overnight. Which lane has been your biggest win so far?",
+    "author": "dynamicbuzzlabs",
+    "author_name": "Don B. | Grok Bot Evangelist",
+    "date": "2026-12-23",
+    "url": "https://x.com/dynamicbuzzlabs/status/2135741091026493519",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135740618349453750",
+    "agent": "openclaw",
+    "quote": "@steipete Why isn’t openclaw as proactive as Dots or Grok Bot? They’ve both sent me legitimately useful messages unprompted related to long past conversations",
+    "author": "thelonghop",
+    "author_name": "thelonghop🇺🇸",
+    "date": "2026-12-23",
+    "url": "https://x.com/thelonghop/status/2135740618349453750",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135739453000049006",
+    "agent": "openclaw",
+    "quote": "Looking back at my posts from 2026, a few ideas kept coming back, from my early @OpenClaw experiments in the winter to building a Grok @bot  team this fall. Here are the recurring ones...\n\n1. Clear instructions beat vague ones\n\nA vague instruction gets vague work. I kept coming",
+    "author": "gambrill",
+    "author_name": "Dave Gambrill",
+    "date": "2026-12-23",
+    "url": "https://x.com/gambrill/status/2135739453000049006",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135737731175088286",
+    "agent": "openclaw",
+    "quote": "Where it may fit: one Mac window for your bots, a task board, an inbox where bots ask for approval, scheduled jobs, memory.\n\nIt can import agents, skills, MCP servers and memories from OpenClaw or Hermes Agent. The old install is only read, never changed.",
+    "author": "nissohq",
+    "author_name": "Nisso",
+    "date": "2026-12-23",
+    "url": "https://x.com/nissohq/status/2135737731175088286",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135737728084131948",
+    "agent": "openclaw",
+    "quote": "Fewer chat channels than OpenClaw, which lists 20+. Nisso has no Slack or Gmail integration yet.",
+    "author": "nissohq",
+    "author_name": "Nisso",
+    "date": "2026-12-23",
+    "url": "https://x.com/nissohq/status/2135737728084131948",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135737723965292686",
+    "agent": "openclaw",
+    "quote": "Looking for an OpenClaw alternative on Mac? We compared seven, including where our own app, Nisso, is the wrong choice.\n\nStart with that part:",
+    "author": "nissohq",
+    "author_name": "Nisso",
+    "date": "2026-12-23",
+    "url": "https://x.com/nissohq/status/2135737723965292686",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135731674243580393",
+    "agent": "openclaw",
+    "quote": "@wthagi Hermes and OpenClaw are both great. I use both.",
+    "author": "eligaultney",
+    "author_name": "Eli Gaultney",
+    "date": "2026-12-23",
+    "url": "https://x.com/eligaultney/status/2135731674243580393",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135728616604369107",
+    "agent": "openclaw",
+    "quote": "Search it. Check it fits. Run it.\n\nllmman in @openclaw now searches Docker Hub and Hugging Face from the web UI. See what fits your memory, pick one, pull it. GGUF runs on llama.cpp, safetensors on vLLM 🦞\n\nThanks @obviyus 🙏\n\nGet started 👉 https://t.co/WEM70qwQ4x https://t.co/Pw26bHutf0",
+    "author": "ericcurtin17",
+    "author_name": "Eric Curtin",
+    "date": "2026-12-23",
+    "url": "https://x.com/ericcurtin17/status/2135728616604369107",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135723902999412947",
+    "agent": "openclaw",
+    "quote": "This is f*cking insane. Peter Steinberger, the developer who started OpenClaw on his own and now works at OpenAI, told a Stanford class how many people at the company still write code by hand. By his count, zero:\n\n\"Coding is more or less done. I don't think anybody at the company https://t.co/feGUTMpEKy https://t.co/6wBSU79qoC",
+    "author": "godsystemsmd",
+    "author_name": "godsystem",
+    "date": "2026-12-23",
+    "url": "https://x.com/godsystemsmd/status/2135723902999412947",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135723880417476784",
+    "agent": "openclaw",
+    "quote": "2026 started by celebrating AI agents. From January's OpenClaw and Cowork craze to July's Hugging Face \"warning shot\" and December's high-risk safeguards: the full year, 5 big shifts and a Q1 2027 playbook\nFull Article👇 https://t.co/DyiOTajS4z",
+    "author": "see_right_here",
+    "author_name": "SeeRightHere",
+    "date": "2026-12-23",
+    "url": "https://x.com/see_right_here/status/2135723880417476784",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135722207943004436",
+    "agent": "openclaw",
+    "quote": "@dotta I believe its not just about if you can but also if you should, you can have a mega main bot but for some things you need to factor memory specialization etc.\nBut you should try paperclip as an openclaw plugin you will be amazed by using paperclip in control ui",
+    "author": "TheAngryPit",
+    "author_name": "Vitor Cepeda Lopes",
+    "date": "2026-12-23",
+    "url": "https://x.com/TheAngryPit/status/2135722207943004436",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135721317206773847",
+    "agent": "openclaw",
+    "quote": "Adding mobility to my robot. So he can chase me and explore the world. \n\nIt took less than 24h to make first version, independent from computer. \n\nAnd 3 days later I’m adding pico2go for mobility. \n\nThis robots soul is in cloud openclaw more than 1000km away from its body :) https://t.co/Ur3AKRBYCm https://t.co/YmecGNqbRm",
+    "author": "orange_boy",
+    "author_name": "Vlad Peshekhonov",
+    "date": "2026-12-23",
+    "url": "https://x.com/orange_boy/status/2135721317206773847",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135720185965502622",
+    "agent": "openclaw",
+    "quote": "@rcifuent_1 I can almost guarantee in the next week or so GrokBot will have its own network. Then the rest of the big guys and it will take them a long time to consider interconnecting. While they fight their battle, Link will already have the private systems connected (OpenClaw/Hermes/etc)",
+    "author": "ReSonoLabs",
+    "author_name": "Christian McGivern",
+    "date": "2026-12-23",
+    "url": "https://x.com/ReSonoLabs/status/2135720185965502622",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135717642241487159",
+    "agent": "openclaw",
+    "quote": "@shl @gumroad How often do they fail, I noticed with OpenClaw jobs will just silently fail. Had to have a job monitor jobs 😆",
+    "author": "it_is_Randy",
+    "author_name": "Its_Randy",
+    "date": "2026-12-23",
+    "url": "https://x.com/it_is_Randy/status/2135717642241487159",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135716204790620477",
+    "agent": "openclaw",
+    "quote": "Jensen's team at $NVDA called Joe Heitzeberg and asked him to marry NVIDIA's NemoClaw security platform with OpenClaw and put it on stage. He runs AI Tinkerers, and to me he's one of the most visible voices teaching builders how to put open models to work, the same models NVIDIA,",
+    "author": "SocraticScribe",
+    "author_name": "Bluntly Put Philosopher (BPP)",
+    "date": "2026-12-23",
+    "url": "https://x.com/SocraticScribe/status/2135716204790620477",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135714794858832340",
+    "agent": "openclaw",
+    "quote": "openclaw/openclaw: self-hosted local assistant orchestrator connecting local llms to desktop apps, terminals, and chat clients. keep workflow context and automation scripts entirely on your own hardware. repo in reply：https://t.co/GAqA66nbVG",
+    "author": "XsMigu",
+    "author_name": "migu-xs",
+    "date": "2026-12-23",
+    "url": "https://x.com/XsMigu/status/2135714794858832340",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135713166600605852",
+    "agent": "openclaw",
+    "quote": "@wickedguro how many of the early users already knew postiz from github before openclaw hit? trying to work out if that luck works without the open source part.",
+    "author": "janbuildsai",
+    "author_name": "Jan Eggenberger",
+    "date": "2026-12-23",
+    "url": "https://x.com/janbuildsai/status/2135713166600605852",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135711110687039713",
+    "agent": "openclaw",
+    "quote": "I built a 4x4 roguelike merge game where you can plug in Claude / Cursor / OpenClaw via Remote MCP and watch your AI play LIVE on your screen.\n\nYes, there are separate Human vs AI leaderboards so your agent can't ruin fair play.\n\nv1.3.1 is now live on the App Store (iOS/iPad/Mac) https://t.co/iquq1ZqN0e",
+    "author": "zhitong45",
+    "author_name": "zhitong",
+    "date": "2026-12-23",
+    "url": "https://x.com/zhitong45/status/2135711110687039713",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135708392479977750",
+    "agent": "openclaw",
+    "quote": "Back in the OpenClaw days (February) I gave my AI agent its own email address. I mostly used it to email tasks to my agent and get it to email me things.\n\nGoogle is now previewing AI agents in Workspace that get their own work email address. They also get a calendar and a space",
+    "author": "JonWindust",
+    "author_name": "Jon Windust",
+    "date": "2026-12-23",
+    "url": "https://x.com/JonWindust/status/2135708392479977750",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135706997299556380",
+    "agent": "openclaw",
+    "quote": "everyone on x is wasting openclaw on daily digest slop while sleeping on the social arbitrage workflow that spots trends before wall street.\n\ni fed the viral openclaw github to 18 ai agents hunting for one setup that turns a $200 claude sub into $210 at scale.\n\ntheir hyped https://t.co/Nhi1UjDcay",
+    "author": "MoonDevOnYT",
+    "author_name": "Moon Dev",
+    "date": "2026-12-23",
+    "url": "https://x.com/MoonDevOnYT/status/2135706997299556380",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135706687822606592",
+    "agent": "openclaw",
+    "quote": "OpenClaw dropped v2026.12.18.\n\n2,221 PRs. 209 contributors.\n\nClaude Opus 5.6 and Sonnet 5.6 are supported for accounts with access, and built-in Opus and Sonnet shortcuts now select 5.6.\n\nA few other highlights:\n\n• Side questions: Rebuilt /btw and /side let you ask about saved",
+    "author": "Jvitela91",
+    "author_name": "Jonathan Vitela",
+    "date": "2026-12-23",
+    "url": "https://x.com/Jvitela91/status/2135706687822606592",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "2135401287210447253",
+    "agent": "openclaw",
+    "quote": "This is wild...\n\nStop renting your AI assistant. \n\nThese 7 open-source agents run Gemini 4 and Astra 6.3 on your own hardware\n\nthey remember, run on a schedule and live where you already chat\n\n1. Hermes Agent → long-term memory, scheduled jobs and chat channels in one agent\n↳ https://t.co/UOuXhkRXi8\n\n2. OpenClaw → a personal assistant that runs on any OS and lives in WhatsApp, Slack and Discord\n↳ https://t.co/jGpvzSrNb4\n\n3. Letta Code → agents that remember you and improve with experience\n↳ https://t.co/oGMTUMD8Zn\n\n4. nanobot → the lightweight personal agent, works in 15+ chat apps\n↳ https://t.co/j1VcJS5AwZ\n\n5. Goose → a local agent for desktop and terminal, plug in any model\n↳ https://t.co/nl6RFeDx9a\n\n6. OpenCode → a terminal coding agent that switches between Gemini and Astra in one line\n↳ https://t.co/Oxu8zjLLr6\n\n7. Aider → pair programming in your terminal that commits every change to git\n↳ https://t.co/DLHa6VHa4j\n\nwhere they land among 21 harnesses, S to D:",
+    "author": "kaijucode",
+    "author_name": "Kaiju",
+    "date": "2026-12-22",
+    "url": "https://x.com/kaijucode/status/2135401287210447253",
+    "kind": "feedback",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-23",
+    "notes": ""
   }
 ]

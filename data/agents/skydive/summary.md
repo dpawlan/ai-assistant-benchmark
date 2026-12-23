@@ -19,3 +19,12 @@ _Updated 2026-12-21 vault scan (+3 rows)._
 - Mac X button only minimizes; pause-at-50% and post-limit credit metering complaints.
 
 **Feedback rows:** 102 (as of 2026-12-21)
+
+_Updated 2026-12-23 vault scan (+18 rows)._
+
+**New this scan:**
+- Usage backlash: 5 hours of Skydive burns a Business Premium allotment; Plus gets one free hour a week while rivals double holiday limits; limits compared to phone-plan minutes.
+- Shared allowance with ChatGPT Work and Codex, background listening counts; Mousekeeper menu-bar alternative built to cope; DeskDive free open-source clone.
+- Windows rollout and voice desktop control coverage; demo driving a Bobcat T76 via screen feeds; availability troubleshooting posts.
+
+**Feedback rows:** 120 (as of 2026-12-23)

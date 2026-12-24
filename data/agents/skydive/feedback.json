@@ -2789,5 +2789,53 @@
     "source": "x",
     "collected_at": "2026-12-23",
     "notes": ""
+  },
+  {
+    "id": "2136108506063216707",
+    "agent": "skydive",
+    "quote": "An open-weight Qwen4-35B-A3B just recorded a faster desktop reaction time than OpenAI’s Skydive, without any additional model training or weight modifications.\n\nUsing CMU’s open-source FlashCUA stack, Qwen4 achieved an average reaction time of 219 milliseconds, compared with 504 milliseconds for Skydive in the same Aim Trainer evaluation.\n\nThat’s approximately 2.3 times faster.\n\nEven more interesting, Qwen4 reached a generation speed of 1,019 tokens per second while running on a single GPU.\n\nThis result is a strong demonstration of what systems engineering can achieve when the model, inference engine, and computer-use interface are optimised together.\n\nNo new training. Just better inference engineering.\n\nThe team didn’t create a specialised Qwen4 checkpoint or use additional post-training to improve its computer-use behaviour.\n\nInstead, they focused on making the existing model execute faster.\n\nThe implementation combines several optimisations:\n\n1. NVFP4 routed experts\n\nQwen4 is a Mixture-of-Experts model, meaning only a subset of its experts is activated for each token.\n\nThe FlashCUA implementation uses NVFP4 quantisation for routed experts, reportedly reducing the expert weights loaded per token from approximately 6GB with BF16 to 3.7GB.\n\nThis reduces memory traffic and makes it easier to execute the model efficiently.\n\n2. Persistent megakernels\n\nThe system uses custom persistent megakernels to reduce execution overhead and keep GPU resources busy.\n\nInstead of repeatedly launching numerous smaller operations, the implementation combines more of the inference workload into highly optimised GPU execution.\n\nThis can reduce kernel-launch overhead and improve hardware utilisation.\n\n3. MTP speculative decoding\n\nMulti-Token Prediction (MTP) is also used to accelerate generation.\n\nRather than generating every token through a completely independent decoding step, the system proposes multiple tokens and verifies them.\n\nWhen the proposals are accepted, it can generate several tokens with fewer sequential decoding steps.\n\nCombined with the other optimisations, this helps push Qwen4 to 1,019 tokens per second.\n\nThe RIL command format is another important detail\n\nOne of the less obvious optimisations is how the agent communicates its actions.\n\nTraditional computer-use agents often produce verbose structured commands, such as XML, which can consume around 50 tokens for an individual action.\n\nFlashCUA introduces a compact RIL command syntax that requires fewer than 10 tokens.\n\nThat is a substantial reduction in the amount of text the model needs to generate for each reaction.\n\nFor a computer-use agent, this matters because the model isn’t simply writing an answer. It needs to repeatedly observe the screen, decide what to do, and issue actions.\n\nReducing command length means less generation work and potentially faster interaction cycles.\n\nThe advantage compounds across workflows involving many mouse movements, clicks, and keyboard actions.\n\nThe reaction-time benchmark\n\nIn the Aim Trainer evaluation, the team tested 30 targets with zero pipelining.\n\nThe reported results were:\n\nQwen4-35B-A3B: 1,019 tokens/s and 219ms average reaction time.\nOpenAI Skydive: 504ms average reaction time.\n\nQwen4 completed the reaction cycle in less than half the time.\n\nThe zero-pipelining detail is important because it means the result isn’t relying on overlapping multiple actions to hide latency.\n\nHowever, reaction speed is only one part of computer-use performance. It doesn’t automatically establish that Qwen4 is more reliable or capable across complex desktop workflows.\n\nDeepSeek also shows promising results on OSWorld\n\nThe FlashCUA results include another interesting comparison.\n\nOn OSWorld-50, DeepSeek-V4.1-Flash reportedly reached 87.6% success, matching Skydive’s default performance while taking a median of 7.83 seconds per task compared with 13.4 seconds.\n\nThat’s a meaningful difference in task completion time.",
+    "author": "Oluwaphilemon1",
+    "author_name": "FHILY👑",
+    "date": "2026-12-24",
+    "url": "https://x.com/Oluwaphilemon1/status/2136108506063216707",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "2136106786478317997",
+    "agent": "skydive",
+    "quote": "Qwen4-35B-A3B Reaches 1,019 Tokens per Second and Beats OpenAI Skydive on Computer-Use Reaction Time\n\nA new computer-use performance evaluation from Carnegie Mellon University's (CMU) open-source FlashCUA project demonstrates how far systems engineering can push locally deployed AI models.\n\nIn the reported Aim Trainer evaluation, Qwen4-35B-A3B achieved 1,019 tokens per second and an average reaction time of 219 milliseconds, outperforming OpenAI's Skydive, which recorded an average reaction time of 504 milliseconds under the same setup.\n\nThe most interesting part is that Qwen4 achieved this result without additional model training or weight modifications.\n\nInstead, the performance improvements came from a combination of specialised inference kernels, quantisation, speculative decoding, and a more compact command representation for computer interaction.\n\nThe result suggests that optimising the complete inference and interaction pipeline can be just as important as improving the underlying model's weights.\n\nQwen4 Delivers 219ms Reactions on Aim Trainer\n\nThe evaluation used Aim Trainer, a computer-use task in which an AI system must recognise targets on the screen and respond through desktop interactions.\n\nAccording to the reported results, Qwen4-35B-A3B was the fastest model tested for desktop reactions.\n\nIts performance included:\n\n- Generation throughput: 1,019 tokens per second.\n- Average reaction time: 219 milliseconds.\n- Evaluation size: 30 targets.\n- Pipelining: Disabled, meaning the result was measured without overlapping reactions through pipelined execution.\n\nOpenAI Skydive recorded an average reaction time of 504 milliseconds in the same reported setup.\n\nThat makes Qwen4 approximately 2.3 times faster in reaction time.\n\nThis distinction is important because computer-use performance is not determined solely by how quickly a model generates tokens. The complete process involves interpreting the screen, deciding what to do, generating an action, and executing it through the interaction system.\n\nA model can have high token throughput but still respond slowly if its tool interface or action-execution pipeline introduces additional delays.\n\nThe FlashCUA approach attempts to reduce these overheads throughout the system.\n\nNo Additional Training or Weight Tuning\n\nOne of the most significant aspects of the result is that Qwen4-35B-A3B reportedly achieved the improvement without additional training, fine-tuning, or changes to its model weights.\n\nThe optimisation focused entirely on the systems layer.\n\nThis means the researchers worked on how the model is loaded, how its computations are executed, how tokens are generated, and how computer-use commands are represented.\n\nThe distinction matters because improving an AI model's capabilities normally involves additional training data, fine-tuning, reinforcement learning, or specialised post-training.\n\nFlashCUA demonstrates another route: take an existing open-weight model and optimise its execution environment to make it respond faster.\n\nThe underlying model remains unchanged, but the surrounding infrastructure makes better use of the available hardware.\n\nHow FlashCUA Achieves 1,019 Tokens per Second\n\nThe reported performance comes from several complementary optimisations.\n\n1. NVFP4 Quantisation for Routed Experts\n\nThe system uses NVFP4 quantisation for the model's routed expert weights.\n\nQwen4-35B-A3B uses a Mixture-of-Experts architecture, meaning only selected experts are activated for each token rather than executing the entire expert network.\n\nAccording to the announcement, the NVFP4 configuration loads approximately 3.7GB of weights per token, compared with around 6GB when using BF16.\n\nThis reduces the amount of weight data that must be accessed during inference.\n\nLower memory traffic can be particularly important for large MoE models because expert-weight movement can become a significant performance bottleneck.",
+    "author": "lemonDefi1",
+    "author_name": "lemon👑",
+    "date": "2026-12-24",
+    "url": "https://x.com/lemonDefi1/status/2136106786478317997",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "2136105556087869574",
+    "agent": "skydive",
+    "quote": "NVIDIA is going after the same problem OpenAI is working on\n\nMaking AI agents use your computer instead of just talking to you\n\nNVIDIA NOCA vs OpenAI Skydive\n\nNOCA is interesting because it's open source. You can bring your own model and run agents inside isolated virtual machines\n\nSkydive takes a different approach, focusing on computer interaction and getting tasks done through your desktop\n\nboth point towards something important\n\nwe might not need to open 10 apps, click through 50 screens and repeat the same workflows anymore\n\nAn AI agent could do most of that work\n\nWe're getting closer to computers that don't just respond to commands. They actually execute them",
+    "author": "GauravGoyalAI",
+    "author_name": "Gaurav Goyal",
+    "date": "2026-12-24",
+    "url": "https://x.com/GauravGoyalAI/status/2136105556087869574",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-24",
+    "notes": ""
   }
 ]

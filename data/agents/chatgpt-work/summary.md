@@ -382,3 +382,10 @@ _Updated 2026-12-23 vault scan (+19 rows)._
 - Use cases: daily task planning replacing Notion; local shop owner building a web app; Socratic Tutor skill; Looker metrics in the Data agent; Sharity plugin.
 
 **Feedback rows:** 299 (as of 2026-12-23)
+
+_Updated 2026-12-24 vault scan (+1 rows)._
+
+**New this scan:**
+- Long use case: car voice call to ChatGPT Dots while a Mac mini DSH agent reads files, runs commands, updates Obsidian, and places a real pizza order via a private MCP bridge.
+
+**Feedback rows:** 300 (as of 2026-12-24)

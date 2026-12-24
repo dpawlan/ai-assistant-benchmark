@@ -734,3 +734,11 @@ _Updated 2026-12-23 vault scan (+32 rows)._
 - Praise for daily use and Nous support; skill-safety caution citing JFrog LeaderboardCoup; coding still behind Claude for software-factory use; one long-time Hermes user moved main agent to Grok Bot.
 
 **Feedback rows:** 704 (as of 2026-12-23)
+
+_Updated 2026-12-24 vault scan (+2 rows)._
+
+**New this scan:**
+- Use case: voice-note grocery agent with ASR aliases (vault/world → Wolt).
+- Feedback: desktop install popup for new-user manuals and community guides.
+
+**Feedback rows:** 706 (as of 2026-12-24)

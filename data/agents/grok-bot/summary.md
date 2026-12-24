@@ -940,3 +940,12 @@ _Updated 2026-12-23 vault scan (+33 rows)._
 - Comparisons and questions: single super agent vs multi-agent; usage running out then filling gaps with ChatGPT Work; tool count vs routing accuracy.
 
 **Feedback rows:** 2114 (as of 2026-12-23)
+
+_Updated 2026-12-24 vault scan (+9 rows)._
+
+**New this scan:**
+- Use cases: Video Studio bot orchestration; one-click showtimes/tickets; first-principles investment plans from notes; nightly saved-articles → epub → Kindle.
+- Feature asks: native Tesla drive-trip analysis; notification tones when a grokbot has an update.
+- Praise for people cooking with Grok Bot; complaint about unsolicited Grok Bot DMs; one user says Muse is more useful than Grok Bot.
+
+**Feedback rows:** 2123 (as of 2026-12-24)

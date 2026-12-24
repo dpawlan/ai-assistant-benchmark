@@ -821,3 +821,12 @@ _Updated 2026-12-23 vault scan (+24 rows)._
 - Praise: best free-tier agent, fastest of four free agents on one task, handled a rejected delay claim and won a refund; Bengali cartoon video workflow.
 
 **Feedback rows:** 794 (as of 2026-12-23)
+
+_Updated 2026-12-24 vault scan (+6 rows)._
+
+**New this scan:**
+- Use cases: movie seats, food cart, and job applications with a payment approval stop; praise as an S-tier free personal agent and for unprompted personalized design.
+- Comparisons: Muse preferred over Grok Bot; long Muse + ChatGPT free-vs-Pro / privacy / loop-risk questions.
+- Complaint refusing Muse over Meta distrust.
+
+**Feedback rows:** 800 (as of 2026-12-24)

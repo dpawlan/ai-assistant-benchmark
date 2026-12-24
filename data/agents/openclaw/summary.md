@@ -597,3 +597,11 @@ _Updated 2026-12-23 vault scan (+27 rows)._
 - Use cases: robot body driven by cloud OpenClaw; Remote MCP game play; social arbitrage workflows; Nisso and other Mac alternatives compared; NVIDIA NemoClaw tie-up mention.
 
 **Feedback rows:** 440 (as of 2026-12-23)
+
+_Updated 2026-12-24 vault scan (+4 rows)._
+
+**New this scan:**
+- Use cases: WhatsApp-forwarded saved posts → Claude project fit with ask-before-change; household mail/bank decision agent blocked by NVIDIA OpenShell until phone sign-on.
+- Praise for named OpenClaw agents and help despite spend.
+
+**Feedback rows:** 444 (as of 2026-12-24)

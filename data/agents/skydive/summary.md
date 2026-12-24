@@ -28,3 +28,11 @@ _Updated 2026-12-23 vault scan (+18 rows)._
 - Windows rollout and voice desktop control coverage; demo driving a Bobcat T76 via screen feeds; availability troubleshooting posts.
 
 **Feedback rows:** 120 (as of 2026-12-23)
+
+_Updated 2026-12-24 vault scan (+3 rows)._
+
+**New this scan:**
+- FlashCUA / Qwen4-35B-A3B Aim Trainer claims (~219ms) vs Skydive (~504ms); systems-engineering framing over weight tuning.
+- NVIDIA NOCA (open-source, BYO model in VMs) compared with Skydive desktop computer-use.
+
+**Feedback rows:** 123 (as of 2026-12-24)

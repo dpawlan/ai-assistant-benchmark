@@ -501,3 +501,10 @@ _Updated 2026-12-23 vault scan (+9 rows)._
 - Comparisons with ira, Muse and others; request for open benchmarks of personal agents.
 
 **Feedback rows:** 422 (as of 2026-12-23)
+
+_Updated 2026-12-24 vault scan (+2 rows)._
+
+**New this scan:**
+- Praise calling Instinct the personal agent; iMessage Instinct love and welcome for Grok on iMessage.
+
+**Feedback rows:** 424 (as of 2026-12-24)

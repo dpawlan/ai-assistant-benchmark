@@ -742,3 +742,12 @@ _Updated 2026-12-24 vault scan (+2 rows)._
 - Feedback: desktop install popup for new-user manuals and community guides.
 
 **Feedback rows:** 706 (as of 2026-12-24)
+
+_Updated 2026-12-25 vault scan (+26 rows)._
+
+**New this scan:**
+- Praise for Hermes mobile/pocket setups, duo & studio combos, and never-disappointed picks; Qwen 3.5 9b local agent and overnight Mac batch jobs.
+- Use cases: IaC security guidance, Hermes orchestration + Mistral Vibe + OpenCode crew, multi-round image/video model skills, Connected plugin.
+- Comparisons with Grok Bot (harness vs self-improve), Muse free-tier wins, OpenClaw→Hermes improvements; complaints on monthly limits, GOG weekly expiry, GH-skill login friction, and “slopfest” pushback.
+
+**Feedback rows:** 732 (as of 2026-12-25)

@@ -508,3 +508,12 @@ _Updated 2026-12-24 vault scan (+2 rows)._
 - Praise calling Instinct the personal agent; iMessage Instinct love and welcome for Grok on iMessage.
 
 **Feedback rows:** 424 (as of 2026-12-24)
+
+_Updated 2026-12-25 vault scan (+3 rows)._
+
+**New this scan:**
+- Complaint: iMessage-forced Instinct misses messages and feels slow vs Muse.
+- Use case: two months of text-first briefs/edits/tests/blog/listings with agent checkbacks.
+- Comparison note on personal-agent shopping latency without cache optimization.
+
+**Feedback rows:** 427 (as of 2026-12-25)

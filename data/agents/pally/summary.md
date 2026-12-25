@@ -37,3 +37,10 @@ _Updated 2026-12-23 vault scan (+1 rows)._
 - Five straight days of changelog entries Dec 18–22; Dec 21 hotel and rental car payments only after approval-page confirmation.
 
 **Feedback rows:** 111 (as of 2026-12-23)
+
+_Updated 2026-12-25 vault scan (+1 rows)._
+
+**New this scan:**
+- Praise: hotel concierge and personal assistant failed a London find; @Pally delivered.
+
+**Feedback rows:** 112 (as of 2026-12-25)

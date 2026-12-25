@@ -389,3 +389,11 @@ _Updated 2026-12-24 vault scan (+1 rows)._
 - Long use case: car voice call to ChatGPT Dots while a Mac mini DSH agent reads files, runs commands, updates Obsidian, and places a real pizza order via a private MCP bridge.
 
 **Feedback rows:** 300 (as of 2026-12-24)
+
+_Updated 2026-12-25 vault scan (+2 rows)._
+
+**New this scan:**
+- Praise naming ChatGPT Work as a 2026 favorite for launching projects, refining websites, and cold emails.
+- Feedback ask: keep Mac computer-use going from phone when leaving the house.
+
+**Feedback rows:** 302 (as of 2026-12-25)

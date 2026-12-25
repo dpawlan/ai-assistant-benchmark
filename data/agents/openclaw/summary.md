@@ -605,3 +605,12 @@ _Updated 2026-12-24 vault scan (+4 rows)._
 - Praise for named OpenClaw agents and help despite spend.
 
 **Feedback rows:** 444 (as of 2026-12-24)
+
+_Updated 2026-12-25 vault scan (+16 rows)._
+
+**New this scan:**
+- Year-end praise and gratitude for OpenClaw maintainers; “don’t sleep on” rapid improvement; Mac mini Telegram ops (email/calendar/files/group chats overnight).
+- Complaints: Google API cuts hurting email ops agents; “product of last century” RIP notes; some call Hermes+OpenClaw unusable.
+- Comparisons with Hermes self-improvement, Grok Bot harness convenience, and Muse free-tier preference.
+
+**Feedback rows:** 460 (as of 2026-12-25)

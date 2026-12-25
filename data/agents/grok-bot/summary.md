@@ -949,3 +949,12 @@ _Updated 2026-12-24 vault scan (+9 rows)._
 - Praise for people cooking with Grok Bot; complaint about unsolicited Grok Bot DMs; one user says Muse is more useful than Grok Bot.
 
 **Feedback rows:** 2123 (as of 2026-12-24)
+
+_Updated 2026-12-25 vault scan (+14 rows)._
+
+**New this scan:**
+- Praise for helpful/guessing behavior, zip-from-bot-computer delivery, and cancelling Claude Pro for Grok Bot + Grok Build.
+- Complaints: Dec 18 censorship without notes; Cursor/Grok Bot usage hitting weekly limits by day 3; Grok Build vs expected Grok Bot access mismatch.
+- Comparisons: Muse-as-one-person vs Grok Bot-as-team; Hermes v1.1 debate (cloud team vs self-hosted); Muse preferred over Grok Bot/OpenClaw/Hermes/Dot on free plan.
+
+**Feedback rows:** 2137 (as of 2026-12-25)

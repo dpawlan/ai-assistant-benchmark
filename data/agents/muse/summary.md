@@ -830,3 +830,12 @@ _Updated 2026-12-24 vault scan (+6 rows)._
 - Complaint refusing Muse over Meta distrust.
 
 **Feedback rows:** 800 (as of 2026-12-24)
+
+_Updated 2026-12-25 vault scan (+10 rows)._
+
+**New this scan:**
+- Use cases: browser search/automation tinkering; always-on driving assistant paired with local Hermes overnight jobs.
+- Comparisons: Muse-as-singular-agent vs Grok Bot team; free tier hard to ignore in crowded Claude Duet/Dots/Hermes field; Muse beats Grok Bot/OpenClaw/Hermes/Dot for some free-plan users.
+- Complaints: token-upgrade / unconfirmed massage booking; Meta winning over Instinct via iMessage friction.
+
+**Feedback rows:** 810 (as of 2026-12-25)

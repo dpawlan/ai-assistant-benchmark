@@ -36,3 +36,11 @@ _Updated 2026-12-24 vault scan (+3 rows)._
 - NVIDIA NOCA (open-source, BYO model in VMs) compared with Skydive desktop computer-use.
 
 **Feedback rows:** 123 (as of 2026-12-24)
+
+_Updated 2026-12-25 vault scan (+4 rows)._
+
+**New this scan:**
+- Use cases: Christmas Eve multi-project keep-going while away; Linux port of older AI experiment pieces; voice-steering pro editors while keeping taste/pacing.
+- Complaint that synchronous computer-use demands full attention on one agent vs async expectations.
+
+**Feedback rows:** 127 (as of 2026-12-25)

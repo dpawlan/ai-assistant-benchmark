@@ -751,3 +751,12 @@ _Updated 2026-12-25 vault scan (+26 rows)._
 - Comparisons with Grok Bot (harness vs self-improve), Muse free-tier wins, OpenClaw→Hermes improvements; complaints on monthly limits, GOG weekly expiry, GH-skill login friction, and “slopfest” pushback.
 
 **Feedback rows:** 732 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+63 rows)._
+
+**New this scan:**
+- Use cases: company-context Omarchy laptop; Hermes Mobile neon sandboxes; rooted phone USB security updates; NFT personality agents; Telegram/Slack multi-agent; Steam Frame YubiKey AR routing; cron website monitors with zero LLM calls on unchanged output; Mac+Tailscale+Hermes Mobile field reports; on-phone Android agents; Garak red-team in flight; OpenClaw→Hermes Cortana migration.
+- Praise: model-picker apps, Bloodbot rebuild, slides with full app context, local uncensored Qwen stacks, multi-box Mac mini/Studio fleets without usage caps.
+- Comparisons with Claude/Dots spyware framing, Grok Bot return-to-fleet notes, and open-source frontier pushback; light complaints on model-research UX and Gemini refusing Hermes memory routing.
+
+**Feedback rows:** 795 (as of 2026-12-28)

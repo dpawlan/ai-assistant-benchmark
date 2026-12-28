@@ -397,3 +397,12 @@ _Updated 2026-12-25 vault scan (+2 rows)._
 - Feedback ask: keep Mac computer-use going from phone when leaving the house.
 
 **Feedback rows:** 302 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+14 rows)._
+
+**New this scan:**
+- Comparisons: side-by-side with Grok Bot/Muse; Dots called smarter than Grok Bot; Dots > Muse for some; T3 Code personal-agent wiring via Dot.
+- Complaints: cloud computer failures and restarts; chat visibility / task-delegation gaps; Skydive sharing ChatGPT Work/Codex quota; overnight firewall/cert bot mishaps; export-sales coordination loss across specialist bots.
+- Praise: AutoCAD workflows, diagram→system builds while away, one-shot motion design.
+
+**Feedback rows:** 316 (as of 2026-12-28)

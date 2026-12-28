@@ -614,3 +614,13 @@ _Updated 2026-12-25 vault scan (+16 rows)._
 - Comparisons with Hermes self-improvement, Grok Bot harness convenience, and Muse free-tier preference.
 
 **Feedback rows:** 460 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+31 rows)._
+
+**New this scan:**
+- Use cases: local DeepSeek/Qwen Mac Studio powering Hermes+OpenClaw; GitHub primer pipelines; market monitor with no order authority; headless Mac mini + Grok Bot + Tailscale stacks; orchestrator + unlimited subagents.
+- Praise for life-changing setups, self-repairing automations v2026.12.21 wrapped cards, “send any link to my agent,” and open-source frontier pushback.
+- Complaints/bugs: spend/API wipe notes; captcha friction on returns; one-time reminders firing hours early/late.
+- Comparisons with Hermes (switch back to OpenClaw), harness bake-offs vs mini-swe-agent, Grok Bot offloading, and model-limit orchestration aging out.
+
+**Feedback rows:** 491 (as of 2026-12-28)

@@ -5027,5 +5027,229 @@
     "source": "x",
     "collected_at": "2026-12-25",
     "notes": ""
+  },
+  {
+    "id": "2137556677948010786",
+    "agent": "chatgpt-work",
+    "quote": "I've been running Grok Bot, ChatGPT Dots, and Meta Muse side by side across real daily workflows, for both personal and business use.\n\nMost takes on X are based on launch demos rather than actually living in them. None of the three is perfect, and each one fails in a completely different way.\n\nGrok Bot\n\n- Easiest to get working. It has by far the most integrations out of the box and can spin up missing ones on the fly using API keys or MCPs.\n- Only one of the three with webhook support, plus easy Tailscale support out of the box.\n- Slack is built in on the Teams plan, and relatively quick to set up for free on the personal plan via a Cloudflare Worker.\n- Native access to X, which can be a huge advantage depending on your use case.\n- Slow, and usage is painfully tight compared to the other two.\n- Despite the recent update, it's still the least proactive - outside of regular routines you still have to prompt it to be helpful (Muse is slightly better here, and Dots is miles ahead).\n- Multi-bot sounds cool, and watching bots message each other is neat, but it feels unnecessary and wastes tokens in an already usage-constrained setup.\n\nChatGPT Dots\n\n- Clearly the most proactive and smartest of the three.\n- Seems independent of the normal usage limit - it kept working even after I hit my cap.\n- Native Slack integration as a bot itself. No workarounds needed.\n- Anything custom - like wiring up an API connection or using Tailscale - requires Codex cloud environments, which are both slow and costly. No webhook support either.\n- Needs a lot of pushing before it coughs up creative workarounds when it hits a limitation.\n\nMeta Muse\n\n- Super fast, and usage is never an issue, even on the free plan.\n- Best form factor by far: a single bot with side chats when you want to keep something contained to one topic or just need mental separation.\n- Spaces is the cleanest setup for small pages you want produced or to keep track of things (Grok Bot and Dots both have versions of this, just harder to access).\n- Easy Tailscale support, and genuinely good at coming up with ways around its own limits - for example, no native Slack bot or webhooks, so it can hack together a Slack workaround using a socket listener on its own VM.\n- The free plan runs on Muse Spark rather than the much stronger Muse Wonder model on paid plans. Spark is quick, not very smart, so be prepared to double-check its work early on.\n\nHow I'd pick:\n\n- Muse for speed, form factor, Spaces, and zero usage anxiety (just pay for Wonder if you care about accuracy).\n- Dots for proactivity, intelligence, and native Slack without custom API work - plus it comes free if you already have a ChatGPT subscription.\n- Grok Bot for deep integrations, custom APIs/MCPs, webhooks, and native X access - if you can live with the speed and usage limits.\n\nWhich one has actually stuck for you?",
+    "author": "behrendtio",
+    "author_name": "Mario Behrendt | Co-Founder of Wolven",
+    "date": "2026-12-28",
+    "url": "https://x.com/behrendtio/status/2137556677948010786",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137556024542556340",
+    "agent": "chatgpt-work",
+    "quote": "do you guys use any AI agents?\nI tried Grok Bot, Muse, ChatGPT Dots, but all of them feel kinda useless tbh.",
+    "author": "chasethepackets",
+    "author_name": "dominic",
+    "date": "2026-12-28",
+    "url": "https://x.com/chasethepackets/status/2137556024542556340",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137555232015921414",
+    "agent": "chatgpt-work",
+    "quote": "Should you use ChatGPT Dots, Claude Duet, Grok Bot, or Meta Muse...?\n\nHonestly, if you're a normie you can do 95% of all your tasks in the cheapest one: Meta Muse.\n\nIf you're building AAA games, you don't want a personal agent layer, as they tend to ship out nerfed prompts. Stick",
+    "author": "colateralai",
+    "author_name": "CoLateral",
+    "date": "2026-12-28",
+    "url": "https://x.com/colateralai/status/2137555232015921414",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137553807307350318",
+    "agent": "chatgpt-work",
+    "quote": "T3 Code could come out on top if they nail a Personal Agent layer.\n\nI've been connecting my subscriptions (ChatGPT, Claude, and Gemini) to ChatGPT Dot and Meta Muse's personal computers.\n\nIt works, but it's painfully slow, and these agents tend to send watered-down prompts to",
+    "author": "nvandewetering",
+    "author_name": "Nic Vandewetering",
+    "date": "2026-12-28",
+    "url": "https://x.com/nvandewetering/status/2137553807307350318",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137552773373632661",
+    "agent": "chatgpt-work",
+    "quote": "@soroush_srd @trexu_hossein سرعتش به این حد نیست, ولی امتحان کنید. واقعا داره عالی کار می‌کنه در اتوکد. مخصوصا با chatgpt dot",
+    "author": "Essentialist_X",
+    "author_name": "The Essentialist",
+    "date": "2026-12-28",
+    "url": "https://x.com/Essentialist_X/status/2137552773373632661",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137547973403807856",
+    "agent": "chatgpt-work",
+    "quote": "@elonmusk seriously, have been waiting for 4.8 or really 4.9 update. Chatgpt dots is much smarter than Grok bot currently. 🚨urgently need an upgrade to intelligence of Grok bots!",
+    "author": "ilya_sb1",
+    "author_name": "Ilya Rzhevskiy | AI & Data",
+    "date": "2026-12-28",
+    "url": "https://x.com/ilya_sb1/status/2137547973403807856",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137539747262222703",
+    "agent": "chatgpt-work",
+    "quote": "One of the most frustrating @ChatGPT Dots experience is the cloud computer fails time and time again, restarting sometimes helps but not even then. Dot is really amazing at providing interesting researched idea but garbage at using cloud computer. @OpenAI how many more tickets https://t.co/GndVypdcDi",
+    "author": "xdannys9",
+    "author_name": "Dan",
+    "date": "2026-12-28",
+    "url": "https://x.com/xdannys9/status/2137539747262222703",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137526412592480693",
+    "agent": "chatgpt-work",
+    "quote": "ChatGPT Dots are seriously underrated.\n\nDots > Meta Muse, but I haven't tried Grok bot yet. Is it any good?",
+    "author": "MiniF1ni",
+    "author_name": "Arnav",
+    "date": "2026-12-28",
+    "url": "https://x.com/MiniF1ni/status/2137526412592480693",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137522705767256172",
+    "agent": "chatgpt-work",
+    "quote": "Compare this to @ChatGPT Dots where the Dot frequently tells me \"sorry I can't see that chat, can you please paste the link in?\" and the task delegations are a hot mess.",
+    "author": "g_alantok",
+    "author_name": "gayatri",
+    "date": "2026-12-28",
+    "url": "https://x.com/g_alantok/status/2137522705767256172",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137519262222745757",
+    "agent": "chatgpt-work",
+    "quote": "Skydive burns through ChatGPT limits fast. It shares one pool with Codex and ChatGPT Work.\n\nUsing only Skydive, a week's allowance lasts about 5 hours on Pro 100, 10 on Pro 200, 25 on Pro 500 (OpenAI's numbers).\n\nGive it the clicking. Do the writing in normal chat. https://t.co/36ci9AySPd",
+    "author": "Nabeel27837094",
+    "author_name": "Nabeel Raja",
+    "date": "2026-12-28",
+    "url": "https://x.com/Nabeel27837094/status/2137519262222745757",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137488741086199922",
+    "agent": "chatgpt-work",
+    "quote": "I drew a diagram (not this one 🙈) of how I wanted the system to work and explained it to my ChatGPT Dot for about 30 minutes. By the time I was back from dinner with friends, the bulk of the implementation was in place. https://t.co/bHbtfIkFYE",
+    "author": "meetdanielme",
+    "author_name": "Daniel Marcinkowski",
+    "date": "2026-12-28",
+    "url": "https://x.com/meetdanielme/status/2137488741086199922",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137481742562865632",
+    "agent": "chatgpt-work",
+    "quote": "@furkancavlakcom Grok Bot ve ChatGPT Dots ile ihracat satış sistemi kurmayı denedim. Sorun zekâ değil, koordinasyon. Uzman botlara görev aktarılırken bilgi kayboluyor, sonuçlar tek yerde toplanmıyor. Sürekli müdahale etmek gerekiyorsa otomasyonun ne anlamı kalıyor? Bunu çözebilen var mı?",
+    "author": "tylerksk",
+    "author_name": "gökhan yıldız",
+    "date": "2026-12-28",
+    "url": "https://x.com/tylerksk/status/2137481742562865632",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137479995060895794",
+    "agent": "chatgpt-work",
+    "quote": "chatgpt dot one shotted this motion design https://t.co/YkOBPwATH2 https://t.co/gcpZUd1QI8",
+    "author": "noironx",
+    "author_name": "Noir",
+    "date": "2026-12-28",
+    "url": "https://x.com/noironx/status/2137479995060895794",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137468271440056780",
+    "agent": "chatgpt-work",
+    "quote": "@mikesulsenti I had my ChatGPT Dot steer opus while I was asleep.\nSimple task, change the certs of my home firewall, access points and so on, also setup an automation for that.\n\nWell, I woke up to a redirected 4.8 that did some retarded shit in the browser for hours.",
+    "author": "CtrlAltDisagree",
+    "author_name": "CtrlAltDisagree",
+    "date": "2026-12-28",
+    "url": "https://x.com/CtrlAltDisagree/status/2137468271440056780",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
   }
 ]

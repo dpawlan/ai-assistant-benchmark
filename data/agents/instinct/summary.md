@@ -517,3 +517,11 @@ _Updated 2026-12-25 vault scan (+3 rows)._
 - Comparison note on personal-agent shopping latency without cache optimization.
 
 **Feedback rows:** 427 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+2 rows)._
+
+**New this scan:**
+- Praise for a cheesy year-end letter with a personal touch.
+- Bug: Instinct-sent email invisible in Muse Mail across rival agents.
+
+**Feedback rows:** 429 (as of 2026-12-28)

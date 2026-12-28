@@ -74,7 +74,7 @@
 
 .aw .aw-landing h1{font-size:clamp(42px,5vw,66px);text-wrap:balance}
 .aw-six-recap :is(.aw-vcard,.aw-visual-cover){position:relative}
-.aw-six-recap .aw-kicker,.aw-six-recap .aw-visual-meta{padding-right:82px;text-transform:uppercase;line-height:1.5;min-height:20px}
+.aw-six-recap .aw-kicker,.aw-six-recap .aw-visual-meta{padding-right:122px;text-transform:uppercase;line-height:1.5;min-height:20px}
 .aw-six-recap h1.aw-person{font-size:clamp(30px,4.5vw,54px);letter-spacing:-.04em;overflow-wrap:anywhere}
 .aw-six-recap .aw-person img{flex-shrink:0}
 .aw-visual-cover .aw-card-brand{margin-top:28px}
@@ -83,7 +83,7 @@
 .aw-corner{position:absolute;right:20px;top:20px;display:flex}
 .aw .aw-corner :is(button,a){display:grid;place-items:center;color:inherit;width:40px;height:40px;padding:0;border:none;border-radius:50%;background:transparent}
 .aw .aw-corner :is(button,a):hover{background:#8882}
-.aw .aw-six-recap .aw-notice{position:absolute;top:12px;bottom:auto;background:#17201b;color:white;width:max-content;max-width:94%;font-size:13px}
+.aw .aw-six-recap .aw-notice{position:absolute;top:auto;bottom:12px;pointer-events:none;background:#17201b;color:white;width:max-content;max-width:94%;font-size:13px}
 .aw-six-recap .aw-vtasks:has(+ :not(.aw-moment-obsession)),.aw-six-recap .aw-vtasks:last-child,.aw-six-recap .aw-moment-obsession:not(.aw-vtasks + *){grid-column:1/-1}
 .aw-finale{display:grid;justify-items:center;margin:48px auto 0;gap:22px;width:min(100%,480px)}
 .aw-poster{container-type:inline-size;width:100%;min-width:0;background:var(--blue);color:white;border-radius:22px;overflow:hidden}
@@ -100,7 +100,16 @@
 .aw-poster-credit{justify-content:center}
 .aw-summary-buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .aw .aw-summary-buttons :is(button,a){display:inline-flex;align-items:center;padding:13px 18px;font-size:14px;font-weight:600;border-radius:12px;border:1px solid #ddd;line-height:1.4}
-.aw .aw-summary-buttons button{background:var(--blue);border-color:var(--blue);color:white}
+.aw .aw-summary-buttons button:first-child{background:var(--blue);border-color:var(--blue);color:white}
 .aw .aw-own{display:block;text-align:center;margin:20px auto;font-size:14px}
 .aw-finale{position:relative;grid-template-columns:minmax(0,1fr)}
-@media(max-width:600px){.aw-corner{top:13px;right:12px}.aw .aw-summary-buttons :is(button,a){padding:12px;font-size:13px}.aw-six-recap .aw-kicker{max-width:100%}.aw-finale{margin-top:32px}}
+@media(max-width:600px){.aw-corner{top:13px;right:12px}.aw .aw-summary-buttons :is(button,a){padding:12px 8px;font-size:13px}.aw-summary-buttons{gap:6px}.aw-six-recap .aw-kicker{max-width:100%}.aw-finale{margin-top:32px}}
+
+.aw-verdict{display:flex;align-items:center;gap:4%;background:#fffcf8;color:#171918;width:100%;padding:12px 4%;border-radius:18px;container-type:inline-size}
+.aw-robot{position:relative;overflow:hidden;flex:0 0 min(38%,190px);aspect-ratio:550/424;filter:contrast(1.12);mix-blend-mode:multiply}
+.aw-robot img{position:absolute;display:block}
+.aw-verdict span{display:block;font-size:clamp(9px,2.7cqw,12px);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.aw-verdict strong{display:block;font-size:clamp(21px,8.2cqw,58px);line-height:1.03;letter-spacing:-.055em;margin-top:.15em}
+.aw-poster-body .aw-verdict{padding:2cqw 3cqw;border-radius:3cqw}
+.aw-poster-body .aw-verdict strong{font-size:8cqw}
+.aw-poster-body .aw-verdict span{font-size:3cqw}

@@ -54,16 +54,20 @@ export default function CardShare({ title, text, agent, summary=false }: { summa
     } finally { setBusy(false); }
   }
 
-  function share(event: MouseEvent<HTMLAnchorElement>) {
+  async function copyImage(event: MouseEvent<HTMLButtonElement | HTMLAnchorElement>) {
     const section = event.currentTarget.closest('section');
     if (!section) return;
-    // Keep the direct X link working even when image clipboard access is unavailable.
-    if (navigator.clipboard?.write && typeof ClipboardItem !== 'undefined') {
-      void navigator.clipboard.write([new ClipboardItem({ 'image/png': cardImage(section) })])
-        .then(() => setStatus('Card copied. Paste it into your X post.'))
-        .catch(() => setStatus('Use the download button to attach this card to your X post.'));
-    } else {
-      setStatus('Use the download button to attach this card to your X post.');
+    const forX = event.currentTarget instanceof HTMLAnchorElement;
+    try {
+      // Start the clipboard write during the click, while the PNG is rendering.
+      if (!navigator.clipboard?.write || typeof ClipboardItem === 'undefined') {
+        setStatus('Image copying is unavailable. Use Download instead.');
+        return;
+      }
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': cardImage(section) })]);
+      setStatus(forX ? 'Card copied. Paste it into your X post.' : 'Image copied.');
+    } catch {
+      setStatus('Couldn’t copy the image. Use Download instead.');
     }
   }
 
@@ -75,12 +79,18 @@ export default function CardShare({ title, text, agent, summary=false }: { summa
     </div>}
     <div className={summary?'aw-summary-buttons':'aw-corner'} data-card-actions="">
       <button onClick={download} disabled={busy} aria-label={`Download ${title} image`} title="Download image">
-        {summary ? (busy?'Saving…':'Download summary ↓') : <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>}
+        {summary ? (busy?'Saving…':'Download ↓') : <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>}
       </button>
-      <a href={wrappedXLink(text)} target="_blank" rel="noopener noreferrer" onClick={share} aria-label={`Share ${title} on X`} title="Share on X">
+      <button type="button" onClick={copyImage} aria-label={`Copy ${title} image`} title="Copy image">
+        {summary ? 'Copy image' : <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <rect x="8" y="8" width="13" height="13" rx="2"/>
+          <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/>
+        </svg>}
+      </button>
+      <a href={wrappedXLink(text)} target="_blank" rel="noopener noreferrer" onClick={copyImage} aria-label={`Share ${title} on X`} title="Share on X">
         {summary ? 'Share on X ↗' : <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.7L11 15 4.9 22H1.8l7.8-8.9L1.4 2h6.9l4.8 6.4L18.9 2ZM17.8 20h1.8L7.3 3.9h-2L17.8 20Z"/></svg>}
       </a>
     </div>
-    {status && <button data-card-actions="" className="aw-notice" role="status" onClick={()=>setStatus('')}>{status} ×</button>}
+    {status && <span data-card-actions="" className="aw-notice" role="status">{status}</span>}
   </>;
 }

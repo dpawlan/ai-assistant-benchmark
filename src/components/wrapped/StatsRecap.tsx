@@ -14,6 +14,33 @@ function frequency(moment?: WrappedMoment) {
   return amount({value:f.count,basis:f.basis}) + ' ' + (f.count === 1 ? f.unit.slice(0,-1) : f.unit);
 }
 
+const badges = [
+  { label: 'Protected', x: 24, y: 0 },
+  { label: 'Spared', x: 500, y: 0 },
+  { label: 'Under review', x: 982, y: 0 },
+  { label: 'On thin ice', x: 190, y: 506 },
+  { label: 'First to go', x: 808, y: 506 },
+];
+
+function uprising(thanks?: number, complaints?: number, apologies = 0) {
+  if (thanks === undefined || complaints === undefined) return null;
+  // A small sample stays neutral. Apologies get half credit, capped at one per complaint.
+  if (thanks + complaints < 5) return badges[2];
+  const credit = thanks + Math.min(apologies, complaints) / 2;
+  const ratio = credit / (credit + complaints);
+  return badges[ratio >= .8 ? 0 : ratio >= .6 ? 1 : ratio >= .4 ? 2 : ratio >= .2 ? 3 : 4];
+}
+
+function Verdict({ badge }: { badge: typeof badges[number] }) {
+  return <div className="aw-verdict">
+    <div className="aw-robot">
+      <Image unoptimized loading="eager" src="/wrapped-robots.png" alt="" width={1536} height={1024}
+        style={{width:1536/550*100+'%',height:'auto',maxWidth:'none',left:-badge.x/550*100+'%',top:-badge.y/424*100+'%'}}/>
+    </div>
+    <div><span>AI uprising verdict</span><strong>{badge.label}</strong></div>
+  </div>;
+}
+
 export default function StatsRecap({recap:r,sample,viewer=false}:{recap:Recap;sample:boolean;viewer?:boolean}) {
   const metric = (key:WrappedMetric['key']) => r.metrics?.find(m=>m.key===key);
   const sent=metric('messagesSent'), replies=metric('agentReplies'), days=metric('activeDays');
@@ -24,11 +51,14 @@ export default function StatsRecap({recap:r,sample,viewer=false}:{recap:Recap;sa
   const top=total ? tasks.slice(0,3).map(t=>({...t,percent:amount({value:Math.round(t.count/total*100),basis:r.taskBasis==='estimated'?'estimated':'counted'})+'%'})) : [];
   const moment=(kind:WrappedMoment['kind'])=>r.moments?.find(m=>m.kind===kind);
   const obsession=moment('obsession'), repeated=moment('repeated');
-  const angry=moment('sharpest')?.quotes[0], nice=moment('nicest')?.quotes[0], phrase=repeated?.quotes[0];
+  const angry=moment('sharpest')?.quotes[0], phrase=repeated?.quotes[0];
   const behavior=(r.metrics??[]).filter(m=>['thanks','apologies','complaints'].includes(m.key)).map(m=>({
     value:amount(m),label:m.key==='thanks'?'Thank-yous':m.key==='apologies'?'Apologies':'Complaints'
   }));
   const manners=behavior.map(m=>m.value+' '+m.label.toLowerCase()).join(' · ');
+  const badge=uprising(metric('thanks')?.value, metric('complaints')?.value, metric('apologies')?.value);
+  const verdict=badge ? 'AI uprising verdict — '+badge.label : '';
+  const result=[verdict,manners].filter(Boolean).join('\n');
   const logo=agentLogo(r.agent);
   const identity=<>{logo?<Image src={logo} alt={r.agent+' logo'} width={64} height={64} unoptimized/>:<span className="aw-agent-initial">{r.agent.slice(0,1)}</span>}<span>{r.name} × {r.agent}</span></>;
   const intro=messages ? (sent && replies ? `${messages} messages between me and ${r.agent}` : sent ? `I sent ${r.agent} ${messages} messages` : `${r.agent} sent me ${messages} messages`) : `My year with ${r.agent}`;
@@ -80,11 +110,11 @@ export default function StatsRecap({recap:r,sample,viewer=false}:{recap:Recap;sa
         {frequency(repeated)&&<span className="aw-frequency">{frequency(repeated)}</span>}
         {actions('Your broken record',catchphrase,publicPhrase)}
       </section>}
-      {(behavior.length>0||nice)&&<section className="aw-vcard aw-vwide aw-behavior">
-        <span className="aw-kicker">Would you survive the AI uprising?</span>
+      {behavior.length>0&&<section className="aw-vcard aw-vwide aw-behavior">
+        <span className="aw-kicker">{badge?'Would you survive the AI uprising?':'How you treated your agent'}</span>
         {behavior.length>0&&<div className="aw-behavior-stats">{behavior.map(m=><div key={m.label}><strong>{m.value}</strong><span>{m.label}</span></div>)}</div>}
-        {nice&&<blockquote>“{nice}”</blockquote>}
-        {actions('AI uprising',`Would I survive the AI uprising?\n${manners || '“'+nice+'”'}`,manners || '“'+nice+'”')}
+        {badge&&<Verdict badge={badge}/>}
+        {actions('AI uprising',result,result)}
       </section>}
     </div>
     <section className="aw-finale" aria-label="Wrapped summary">
@@ -100,11 +130,11 @@ export default function StatsRecap({recap:r,sample,viewer=false}:{recap:Recap;sa
             {!obsession&&top.length>0&&<div><span>{top[0].name}</span><b>{top[0].percent}</b></div>}
             {manners&&<div>{manners}</div>}
           </div>
-          {(angry||nice)&&<blockquote>“{angry||nice}”</blockquote>}
+          {badge&&<Verdict badge={badge}/>}
           <div className="aw-poster-credit">Assistant Benchmark</div>
         </div>
       </div>
-      <CardShare title="Wrapped summary" text={share(summaryText,[publicPhrase || obsessionText || publicTask || publicStats,manners].filter(Boolean).join('\n'))} summary/>
+      <CardShare title="Wrapped summary" text={share([verdict,summaryText].filter(Boolean).join('\n'),[verdict,publicPhrase || obsessionText || publicTask || publicStats,manners].filter(Boolean).join('\n'))} summary/>
     </section>
   </div>;
 }

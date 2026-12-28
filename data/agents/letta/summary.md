@@ -27,3 +27,10 @@ _Updated 2026-12-23 vault scan (+5 rows)._
 - Listed among useful open-source agent memory layers; Letta Code described as Apache-2.0 stateful coding harness with git-backed memory.
 
 **Feedback rows:** 13 (as of 2026-12-23)
+
+_Updated 2026-12-28 vault scan (+1 rows)._
+
+**New this scan:**
+- Use case: after GPT-5.6 Sol retired from ChatGPT, Muse rebuilt Sol at LibreChat with Letta memory.
+
+**Feedback rows:** 14 (as of 2026-12-28)

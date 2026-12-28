@@ -44,3 +44,10 @@ _Updated 2026-12-25 vault scan (+1 rows)._
 - Praise: hotel concierge and personal assistant failed a London find; @Pally delivered.
 
 **Feedback rows:** 112 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+2 rows)._
+
+**New this scan:**
+- Named as more capable than Claude Duet despite large credits; separate complaint that Pally AI quality is getting worse.
+
+**Feedback rows:** 114 (as of 2026-12-28)

@@ -839,3 +839,12 @@ _Updated 2026-12-25 vault scan (+10 rows)._
 - Complaints: token-upgrade / unconfirmed massage booking; Meta winning over Instinct via iMessage friction.
 
 **Feedback rows:** 810 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+47 rows)._
+
+**New this scan:**
+- Comparisons dominate: Muse everyday / better free-tier value vs paid Grok Bot for heavy work; Dots vs Muse; Claude Duet joining the always-on race; $16 vs $100 rival math.
+- Use cases: nightly self-verifying Google Drive backups; cooking while asleep; lab follow-up tracking; Muse Connect “agent will call your agent” couples logistics; Instagram profile climb; ticket filing on the move; AI UGC face/voice/apartment on free plan; LibreChat Sol rebuild with Letta.
+- Praise for free-tier Baltic adventure game, restaurant-reservation calling, 3D Muse room; bug on Instinct email invisible in Muse Mail; face-verify and verification complaints.
+
+**Feedback rows:** 857 (as of 2026-12-28)

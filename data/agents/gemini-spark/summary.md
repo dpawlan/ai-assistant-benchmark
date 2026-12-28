@@ -310,3 +310,10 @@ _Updated 2026-12-23 vault scan (+2 rows)._
 - Named in daily-driver personal agent polls alongside Muse, Instinct, ChatGPT dots and Grok Bot.
 
 **Feedback rows:** 108 (as of 2026-12-23)
+
+_Updated 2026-12-28 vault scan (+1 rows)._
+
+**New this scan:**
+- Named in the always-on personal assistant race alongside Claude Duet, Grok Bot, Muse, and Dots.
+
+**Feedback rows:** 109 (as of 2026-12-28)

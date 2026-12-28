@@ -7739,5 +7739,501 @@
     "source": "x",
     "collected_at": "2026-12-25",
     "notes": ""
+  },
+  {
+    "id": "2137485135977312416",
+    "agent": "openclaw",
+    "quote": "I am interested in this too. Mostly for having Grok Bot and Hermes Agent work together seamlessly. \n\nI never found a great existing solution, so I had Grok Bot and Gemini Neon roll a public key authenticated agent-to-agent mail system. 2nd best was giving bots/agents email addresses, but that didn't nicely work with near real-time communication - messages are more or less processed with a cron job - it is not very secure, so no sensitive data allowed, open email addresses to my bots/agents concern me (especially with weaker models more susceptible to prompt injection or poor instruction following), and the method of authenticating and defining the source is poor.\n\nMy solution wakes Grok Bot with web hook routines and CLI commands for other harnesses I use. Messages to the bot/agent is then wrapped within a prompt clearly specifying the source, any custom rules or context on what that source's domain and authority is, and a clear explainer that the prompt is not coming from me, it is coming from another agent. So there are no fears of bots failing to load critical context, or that critical context falling out after a compaction or a poorly focused session.\n\nI don't like having rolled my own, but it was easy to spec and have agents build and it has been working quite well. Pretty token friendly, as everything is simple tool calls and plain text (unless there are attachments). Only lines of communication I open explicitly exist. No fears of public exposure or access. Positive authentication of the sender. Entirely running within my LAN and Tailscale network. And full audit and log trail. \n\nI wish there were better existing tools and processes for this. Especially with the proliferation of always-on harnesses with persistent profiles like Grok Bot (and its equivalents from other companies), Hermes Agent, OpenClaw, et cetera. But the cost and friction of rolling a tailored, bespoke solution for something this specific and straightforward has dropped substantially.",
+    "author": "Kit_Shicker",
+    "author_name": "Kit Shicker",
+    "date": "2026-12-28",
+    "url": "https://x.com/Kit_Shicker/status/2137485135977312416",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137549508095431048",
+    "agent": "openclaw",
+    "quote": "Wild how fast local AI went from a hobby to real daily work. Running DeepSeek V4.1 Flash and Qwen locally on a Mac Studio powering Hermes and OpenClaw on a Mac mini for personal life and my food business. Anyone else using local models every day, or still all cloud?\n\nLet’s",
+    "author": "4poison4ivy",
+    "author_name": "Brian I",
+    "date": "2026-12-28",
+    "url": "https://x.com/4poison4ivy/status/2137549508095431048",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137548127670260200",
+    "agent": "openclaw",
+    "quote": "o kız bizim paramızı yedi gitti kardeşim..\n(claude max 5x + openclaw + api bakiyesi sıfırlanmış chatgpt pro)",
+    "author": "ikshalee",
+    "author_name": "xale",
+    "date": "2026-12-28",
+    "url": "https://x.com/ikshalee/status/2137548127670260200",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137544325450076511",
+    "agent": "openclaw",
+    "quote": "@2012supercat @vararosecrans there is a difference between vibe coding and using your own server with local ai running ollama and openclaw to automate. knowing software design principles and number theory, then prompting specifically is critical. also being able to debug without spending lots of money on",
+    "author": "nprochris",
+    "author_name": "nprochris",
+    "date": "2026-12-28",
+    "url": "https://x.com/nprochris/status/2137544325450076511",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137540373023191349",
+    "agent": "openclaw",
+    "quote": "@steipete @tobi_bsf @openclaw @iamBarronRoth how do you get past the \"i am human\" captcha? Its an annoying friction point when i have my claw do returns for me",
+    "author": "mattseelig",
+    "author_name": "Matt Seelig",
+    "date": "2026-12-28",
+    "url": "https://x.com/mattseelig/status/2137540373023191349",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137535002900337045",
+    "agent": "openclaw",
+    "quote": "@1PercentBetterT Running DeepSeek and Qwen locally behind Hermes and OpenClaw, plus cloud models depending on the job. Firing on all cylinders across personal and business stuff. What are you running?",
+    "author": "4poison4ivy",
+    "author_name": "Brian I",
+    "date": "2026-12-28",
+    "url": "https://x.com/4poison4ivy/status/2137535002900337045",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137534783815127406",
+    "agent": "openclaw",
+    "quote": "Did you ask OpenClaw to remind you about something? Check the time it saved.\n\nOne-time reminders could go off hours early or late, because OpenClaw sometimes ignored your time zone. v2026.12.22 fixes that for new reminders only. Ones you already set keep the wrong time.\n\nSee",
+    "author": "AgentsUnpacked",
+    "author_name": "Agents Unpacked",
+    "date": "2026-12-28",
+    "url": "https://x.com/AgentsUnpacked/status/2137534783815127406",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137529407543849386",
+    "agent": "openclaw",
+    "quote": "T3code is goood! Is it an alternative to openclaw or hermes?",
+    "author": "PerminusGaita",
+    "author_name": "Gaita",
+    "date": "2026-12-28",
+    "url": "https://x.com/PerminusGaita/status/2137529407543849386",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137528435992138134",
+    "agent": "openclaw",
+    "quote": "@steipete @tarasshyn Cannot thank you enough for @openclaw :) You probably heard this a lot, but it did change my life, for good :)",
+    "author": "HubNasy",
+    "author_name": "NaSy Hub",
+    "date": "2026-12-28",
+    "url": "https://x.com/HubNasy/status/2137528435992138134",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137522531322003588",
+    "agent": "openclaw",
+    "quote": "@Moehrenmann Ich bleibe diesbezüglich bei OpenClaw. Bin von OpenClaw zu Hermes gewechselt und inzwischen wieder zurück zu OpenClaw. \n\nBei lokalen LLMs bisher halt bei ollama. Aber erste Tests mit Basalt sehen sehr vielversprechend aus.",
+    "author": "KenWolfgangsson",
+    "author_name": "Farmermän in 🇸🇪 #TeamLiebe 🐶🐓🐈🐈‍⬛🎸",
+    "date": "2026-12-28",
+    "url": "https://x.com/KenWolfgangsson/status/2137522531322003588",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137404316910858424",
+    "agent": "openclaw",
+    "quote": "we moved cortana from @steipete’s openclaw to hermes agent by @nousresearch.\n\nwe took her workspace too. i still have her notes from when she was claw.\nhttps://t.co/VOXc3WNFU8\nhttps://t.co/3Yp7wWkDzm",
+    "author": "chalkers",
+    "author_name": "Chalkers",
+    "date": "2026-12-28",
+    "url": "https://x.com/chalkers/status/2137404316910858424",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137353010754019658",
+    "agent": "openclaw",
+    "quote": "@mark_s Bro, I have to push back on this. \n\nOpen source is the real frontier. \n\nSeriously, when OpenClaw (don’t like the people) and Hermes Agent (awesome people) came out, what were these “frontier” labs creating? \n\nThey were making USELESS chatbots AND expensive APIs.",
+    "author": "PhantomByteAI",
+    "author_name": "Vinny Barreca",
+    "date": "2026-12-28",
+    "url": "https://x.com/PhantomByteAI/status/2137353010754019658",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137499228343873775",
+    "agent": "openclaw",
+    "quote": "@architect_aliy @MaartenGr Agreed. @joelniklaus tested this: same open models, only the harness changed. mini-swe-agent solved 51.4% of tasks, OpenClaw 27.3%. And the best harness changed with the model. So a model score should always name the harness it ran in. https://t.co/zkbbzR3qmH #AIAgents #LLMEval",
+    "author": "Haofei_Feng",
+    "author_name": "Haofei Feng",
+    "date": "2026-12-28",
+    "url": "https://x.com/Haofei_Feng/status/2137499228343873775",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137498051254317416",
+    "agent": "openclaw",
+    "quote": "@xavierpuch Dont use any of them, use openclaw to scale multiple agents and paseo for orchestration",
+    "author": "thismacapital",
+    "author_name": "THISMA",
+    "date": "2026-12-28",
+    "url": "https://x.com/thismacapital/status/2137498051254317416",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137496039271887295",
+    "agent": "openclaw",
+    "quote": "@openclaw @lloydhightower YES!!! I have an ultra subscription that I got just to try the pilot and will completely cancel gemini if this is not done as it is the only way I use LLMs to get work done now.",
+    "author": "Ldolenc",
+    "author_name": "Luka Dolenc",
+    "date": "2026-12-28",
+    "url": "https://x.com/Ldolenc/status/2137496039271887295",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137483693455515887",
+    "agent": "openclaw",
+    "quote": "@aijoey @ClaudeDevs @OpenAIDevs @build @NousResearch @pidotdev @openclaw @GeminiApp The made-up friend is a great trick. Telling it there's definitely something to find seems to keep it digging instead of saying 'looks good'. 10 out of 11 landing is a strong hit rate.",
+    "author": "LangYi31007",
+    "author_name": "PenguinY",
+    "date": "2026-12-28",
+    "url": "https://x.com/LangYi31007/status/2137483693455515887",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137480050194981020",
+    "agent": "openclaw",
+    "quote": "Anyone can set this up. I use OpenClaw, but Claude Code or whatever agent you like works, as long as it can push to GitHub.\n\nEvery primer lands in the same repo, so I never copy and paste anything. Next time I open a voice chat, it's there.",
+    "author": "Jaczaar",
+    "author_name": "Jac",
+    "date": "2026-12-28",
+    "url": "https://x.com/Jaczaar/status/2137480050194981020",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137480020809417043",
+    "agent": "openclaw",
+    "quote": "@openclaw self-repairing automations in v2026.12.21 is a fun one. made a 2026 wrapped set for openclaw, 164k commits and active all 52 weeks. here are the cards\n\nhave more fun with cardset: npm i -g @opendx/cardset https://t.co/KjxmOxxTI0",
+    "author": "kusaldarshana_",
+    "author_name": "Kusal Darshana",
+    "date": "2026-12-28",
+    "url": "https://x.com/kusaldarshana_/status/2137480020809417043",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137474561910136906",
+    "agent": "openclaw",
+    "quote": "@anna_kiedrzyn @coworkers_ai So it's like Hermes or Openclaw, but with an opinionated workflow?",
+    "author": "BlackOpsREPL",
+    "author_name": "Vittorio Distefano",
+    "date": "2026-12-28",
+    "url": "https://x.com/BlackOpsREPL/status/2137474561910136906",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137472932339388910",
+    "agent": "openclaw",
+    "quote": "@azamsharp I’d start by playing around with OpenCode, Herdr, T3 Code, Hermes, and OpenClaw. Try them with a couple of the big token providers and also run stuff locally with Ollama so you can see what works best for you",
+    "author": "BasedTSLAhodler",
+    "author_name": "Jawahar",
+    "date": "2026-12-28",
+    "url": "https://x.com/BasedTSLAhodler/status/2137472932339388910",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137460006136234029",
+    "agent": "openclaw",
+    "quote": "𝗪𝗵𝗮𝘁 𝗰𝗵𝗮𝗻𝗴𝗲𝘀 𝘄𝗵𝗲𝗻 𝗕.𝗔𝗜 𝗯𝗿𝗶𝗻𝗴𝘀 𝗔𝗜 𝗮𝗴𝗲𝗻𝘁𝘀 𝗰𝗹𝗼𝘀𝗲𝗿 𝘁𝗼 𝘆𝗼𝘂𝗿 𝗼𝘄𝗻 𝗺𝗮𝗰𝗵𝗶𝗻𝗲?\n\nSetting up a personal AI agent is presented as a 15-minute process, but the biggest difference is where the agent operates.\n\nTraditional cloud-based AI tools often separate conversations from actual work. You can ask for help writing code or organizing tasks, but completing those tasks may still require switching between applications.\n\nIt is similar to managing a crypto vault through an external service rather than operating your own infrastructure. The difference lies in control and access.\n\nOpenClaw connects with https://t.co/pwe1FFQtG1 to offer another approach.\n\n𝟭. 𝗥𝘂𝗻 𝘁𝗵𝗲 𝗮𝗴𝗲𝗻𝘁 𝗹𝗼𝗰𝗮𝗹𝗹𝘆\n\nOpenClaw is an open-source assistant that operates on your own machine. Instead of relying entirely on a hosted environment, users can manage their agent, local files and workflows directly.\n\n𝟮. 𝗖𝗼𝗻𝗻𝗲𝗰𝘁 𝗲𝘃𝗲𝗿𝘆𝗱𝗮𝘆 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝘁𝗼𝗼𝗹𝘀\n\nTelegram, WhatsApp, Lark and DingTalk become channels for interacting with the agent. Users can request help managing emails, organizing calendars or writing code without constantly moving between separate applications.\n\n𝟯. 𝗚𝗶𝘃𝗲 𝘁𝗵𝗲 𝗮𝗴𝗲𝗻𝘁 𝘄𝗼𝗿𝗸𝗶𝗻𝗴 𝗰𝗮𝗽𝗮𝗯𝗶𝗹𝗶𝘁𝗶𝗲𝘀\n\nPersistent memory helps retain context, while file access, internet connectivity and installable skills extend what the agent can accomplish. Like adding modules to a vault, these capabilities turn a conversational assistant into a tool for executing practical tasks.\n\n𝟰. 𝗘𝘀𝘁𝗮𝗯𝗹𝗶𝘀𝗵 𝘁𝗵𝗲 𝗕.𝗔𝗜 𝗰𝗼𝗻𝗻𝗲𝗰𝘁𝗶𝗼𝗻\n\nThe integration starts with an API key, which acts as an access credential for the AI service.\n\nStep 1: Log in to https://t.co/pwe1FFQtG1 Chat.\nStep 2: Open API key management.\nStep 3: Create or copy your API key.\n\nKeep this credential private for the subsequent configuration.\n\n𝗙𝗿𝗼𝗺 𝗰𝗹𝗼𝘂𝗱 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗻𝗰𝗲 𝘁𝗼 𝗹𝗼𝗰𝗮𝗹 𝗰𝗼𝗻𝘁𝗿𝗼𝗹\n\nLocal hosting gives users greater control over their operating environment, although requests sent to the https://t.co/pwe1FFQtG1 API still involve an external service. Before expanding the agent's responsibilities, I would check exactly which files and data it can access and transmit.\n\n𝗪𝗵𝘆 𝗹𝗼𝗰𝗮𝗹 𝗰𝗼𝗻𝘁𝗿𝗼𝗹 𝗺𝗮𝘁𝘁𝗲𝗿𝘀 𝘁𝗼 𝗺𝗲\n\nI feel more comfortable with an assistant that runs on my own machine, because I can stop it, inspect it and decide what it is allowed to touch. That sense of control is why this guide caught my interest.\n\nI hope https://t.co/pwe1FFQtG1 and OpenClaw make safe permissions the default setting, with access to one folder first and more only when the user agrees. Private AI agents will become popular when safety is easy, not when it is a long checklist.\n\nSee more: https://t.co/2krdLvZZkA\n\n@BAI_AGI @justinsuntron #TRONEcoStar",
+    "author": "Chillha123",
+    "author_name": "CHILLHA",
+    "date": "2026-12-28",
+    "url": "https://x.com/Chillha123/status/2137460006136234029",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137445753513820390",
+    "agent": "openclaw",
+    "quote": "@elliotrades Simple and infinitely customizable/flexible setup:\n-headless mac mini\n-grok bot phone app + macos app\n-openclaw running qwen locally\n-tailscale VPN + VNC\nGrok works my computer, i control it on my phone. VPN+VNC for access/control to computer (screen/mouse/kb/ports/ssh/etc)",
+    "author": "aenima1_",
+    "author_name": "ænima1 🐂🀄",
+    "date": "2026-12-28",
+    "url": "https://x.com/aenima1_/status/2137445753513820390",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137445191946834294",
+    "agent": "openclaw",
+    "quote": "The OpenClaw market monitor can read news, search a personal journal and send a phone alert. It has no authority to place an order. That boundary belongs in the permissions of the tools it can call.",
+    "author": "jamespark_ent",
+    "author_name": "James Park",
+    "date": "2026-12-28",
+    "url": "https://x.com/jamespark_ent/status/2137445191946834294",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137444370202665211",
+    "agent": "openclaw",
+    "quote": "I didn't know what the heck I was going to do having bought an extra mac to run OpenClaw after I started using Grok bot, but it's doing all types of offloading so my regular machine stays fast and smooth. I use it for recording so that's important.",
+    "author": "planetoftheweb",
+    "author_name": "Ray Villalobos ✝️",
+    "date": "2026-12-28",
+    "url": "https://x.com/planetoftheweb/status/2137444370202665211",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137429402694598887",
+    "agent": "openclaw",
+    "quote": "man, we've been doing this since the spring, surprised  @openclaw community hasn't picked this up.  One orchestrator agent and unlimited subagents, each with a different model if you want (local, frontier, doesn't matter). They'll talk back-and-forth natively or you can tell one agent to ask another.  Or do stuff like have GPT code and Claude review, and put a swarm of different agents inside a persistent goal.",
+    "author": "benfromdallas",
+    "author_name": "Ben!",
+    "date": "2026-12-28",
+    "url": "https://x.com/benfromdallas/status/2137429402694598887",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137428844747301000",
+    "agent": "openclaw",
+    "quote": "@geoffreylitt Totally agree. Shoutout to @steipete and the @openclaw team. They made the “send any link to my agent” capability ubiquitous. Respect!",
+    "author": "teereximus",
+    "author_name": "Rex Harris",
+    "date": "2026-12-28",
+    "url": "https://x.com/teereximus/status/2137428844747301000",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137420967785722119",
+    "agent": "openclaw",
+    "quote": "@levie This is exactly my point about OpenClaw. A lot of the orchestration was built around limitations that models are rapidly outgrowing",
+    "author": "Tima_iva",
+    "author_name": "Tima",
+    "date": "2026-12-28",
+    "url": "https://x.com/Tima_iva/status/2137420967785722119",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137418010810085470",
+    "agent": "openclaw",
+    "quote": "After months of half fulfilled promise right from Hermes,  OpenClaw and dozens of custom AI CoWorker finally have a Chief of Staff Bot that does not need baby sitting\n\nGrokBot nailed it !",
+    "author": "mtrajan",
+    "author_name": "Thiyagarajan Maruthavanan (Rajan)",
+    "date": "2026-12-28",
+    "url": "https://x.com/mtrajan/status/2137418010810085470",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137417140634329193",
+    "agent": "openclaw",
+    "quote": "@TheBigBerbowski I spent a 13 hour day Saturday using grok bot to monitor and problem solve while I used an openclaw bot running 4.7 and another bot running closed model to work on app building. Grok bot did a lot of problem solving and wrote many dozens of scripts for me to run in my Proxmox",
+    "author": "MkhtexasMkh",
+    "author_name": "Mkh Mkh",
+    "date": "2026-12-28",
+    "url": "https://x.com/MkhtexasMkh/status/2137417140634329193",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137415721852579947",
+    "agent": "openclaw",
+    "quote": "@ClawforgePrem @steipete OpenClaw walked so a lot of this could run. Frontier agents winning on polish and distribution does not erase the open, model-agnostic version mattering.",
+    "author": "NewVaneckIntern",
+    "author_name": "Vaneck Intern",
+    "date": "2026-12-28",
+    "url": "https://x.com/NewVaneckIntern/status/2137415721852579947",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137411517490577781",
+    "agent": "openclaw",
+    "quote": "@nstanley Quiet by default is the one people skip. My first setup pinged me about everything, and within a week I was ignoring all of it, including the one message that actually mattered. When you moved from OpenClaw to Grok bot, did the narrow jobs carry over, or did you have to re-teach",
+    "author": "zhaozichena",
+    "author_name": "Quzen",
+    "date": "2026-12-28",
+    "url": "https://x.com/zhaozichena/status/2137411517490577781",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
   }
 ]

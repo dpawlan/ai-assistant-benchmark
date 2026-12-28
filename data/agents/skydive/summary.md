@@ -44,3 +44,11 @@ _Updated 2026-12-25 vault scan (+4 rows)._
 - Complaint that synchronous computer-use demands full attention on one agent vs async expectations.
 
 **Feedback rows:** 127 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+2 rows)._
+
+**New this scan:**
+- Complaint: shared ChatGPT Work/Codex pool burns a Pro week’s allowance in ~5 hours on Skydive alone.
+- Comparison framing Skydive with Gemini Agent and Adobe on embedded agents vs chat.
+
+**Feedback rows:** 129 (as of 2026-12-28)

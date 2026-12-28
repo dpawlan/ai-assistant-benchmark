@@ -958,3 +958,13 @@ _Updated 2026-12-25 vault scan (+14 rows)._
 - Comparisons: Muse-as-one-person vs Grok Bot-as-team; Hermes v1.1 debate (cloud team vs self-hosted); Muse preferred over Grok Bot/OpenClaw/Hermes/Dot on free plan.
 
 **Feedback rows:** 2137 (as of 2026-12-25)
+
+_Updated 2026-12-28 vault scan (+109 rows)._
+
+**New this scan:**
+- Use cases: Recipes dinner bot; single-job ops fleets (chief of staff / CTO→Grok Build); Amazon invoice/reimbursement chasing; medical-bill vs insurance checks; Tesla trip notes; X-list builders; foreign-language utility portals; 13–25 bot teams; ZenNotes/MCP stacks with Hermes/OpenClaw.
+- Praise: gym call checks, SEO cold-email bots, property-manager admin, Tel Aviv apartment shutoff catch, course-video rendering recovery.
+- Complaints/bugs: usage burn / $30 tier steepness; surprise plan cancels and double charges; vault password lock-in; gambling-project refusals; X-block capability gaps; coordination loss across specialist bots.
+- Comparisons: Muse everyday / Grok Bot heavy; Dots smarter pending 4.8/4.9; free Muse vs paid Grok Bot; Hermes/OpenClaw/Dot bake-offs.
+
+**Feedback rows:** 2246 (as of 2026-12-28)

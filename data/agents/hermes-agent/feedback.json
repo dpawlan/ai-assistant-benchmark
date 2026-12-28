@@ -12304,5 +12304,1013 @@
     "source": "x",
     "collected_at": "2026-12-25",
     "notes": ""
+  },
+  {
+    "id": "2137556093618233444",
+    "agent": "hermes-agent",
+    "quote": "The other half of the setup is a Hermes agent on an Omarchy laptop that maintains our company context.\n\nCodex, Claude, and my own agents all read it through one MCP server, while each keeps its own task memory. Writing up how I built it soon.",
+    "author": "ron_potok",
+    "author_name": "Ron Potok",
+    "date": "2026-12-28",
+    "url": "https://x.com/ron_potok/status/2137556093618233444",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137553914677645461",
+    "agent": "hermes-agent",
+    "quote": "It isn't Hermes. Don't let the model (any model, but especially not OpenAI) do math - you can ask your Hermes agent to always use code to do math (even simple additions). For good measure, use Jev to always direct such requests to code/deterministic workflows. Maybe add a QA step to make sure the result came from code, not LLM.",
+    "author": "saptarshinath",
+    "author_name": "Saps",
+    "date": "2026-12-28",
+    "url": "https://x.com/saptarshinath/status/2137553914677645461",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137551322991956354",
+    "agent": "hermes-agent",
+    "quote": "oh-my-hermes labs!!!\n\n- omh: coding harness & memory for hermes-agent\n- omh desktop: desktop app for omh (tomorrow)\n- omher: bot/terminal desktop app\n- mobile: (ios/android omher-app)\n\ni love using hermes agent for engineering works\n\nif u same check it out now:\nhttps://t.co/hHLFa6JDDS",
+    "author": "rlaope",
+    "author_name": "HOPE.",
+    "date": "2026-12-28",
+    "url": "https://x.com/rlaope/status/2137551322991956354",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137549139122507819",
+    "agent": "hermes-agent",
+    "quote": "you can turn 1 prompt in Hermes Mobile into an interactive neon particle and gravity sandbox right inside the chat.\n\nhow to do it in 3 steps:\n\n1. open any chat in Hermes Mobile\n\n2. ask your Hermes Agent for a single-file inline HTML neon particle and gravity sandbox with Sand, Water, Fire, Black Hole, and Clear modes plus a live particle count\n\n3. drag your thumb to pour glowing streams and tap Black Hole to drop gravity wells that pull particles into orbit\n\neverything runs straight inside the conversation.",
+    "author": "witcheer",
+    "author_name": "witcheer",
+    "date": "2026-12-28",
+    "url": "https://x.com/witcheer/status/2137549139122507819",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137548521704440123",
+    "agent": "hermes-agent",
+    "quote": "@YesSuhBossman 38 profiles with watchers and a critic is a proper org chart. I make Ares, an independent, free and open-source app for Hermes Agent. You can filter its Kanban board by profile or assignee and read a worker's log from your phone.",
+    "author": "mrru5s3ll",
+    "author_name": "MrRuSs3LL",
+    "date": "2026-12-28",
+    "url": "https://x.com/mrru5s3ll/status/2137548521704440123",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137545916982665367",
+    "agent": "hermes-agent",
+    "quote": "I had my AI build an app where my main Hermes agent lives and in there I can select any model I want from the model picker in the chat box. \n\nI also had it add a mastermind / council option so they can all work on a specific task together. \n\nIt also built an agent hub, so they can pass messages and task back and forth individually. \n\nMy Hermes agent lives in the app, and codex and my dot, Claude and duet, grok bot and a couple other ai tools can message my Hermes agent and it can message them. \n\nThat way they all share the same knowledge base and have the same context which gives them persistent context with total recall. \n\nIf I cancel an account or it gets banned, it doesn’t impact my business at all, my data and context is never at the mercy of another companies platform. \n\nIt’s a game changer.",
+    "author": "MattCMilne",
+    "author_name": "Matt C. Milne",
+    "date": "2026-12-28",
+    "url": "https://x.com/MattCMilne/status/2137545916982665367",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137540455495569686",
+    "agent": "hermes-agent",
+    "quote": "Getting my Hermes Agent to run all the security updates on my rooted Moto G phone using USB in developer mode.  I've been watching some of the chain of thought and I'm glad I can automate it.  It sounds like it would have not been an easy process at all.  I'm using Magisk, so each update potentially overwrites Magisk on each update.  So it is a case of applying the update, patching Magisk again and then rebooting.",
+    "author": "FluxVoyager",
+    "author_name": "FluxVoyager",
+    "date": "2026-12-28",
+    "url": "https://x.com/FluxVoyager/status/2137540455495569686",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137536830308229241",
+    "agent": "hermes-agent",
+    "quote": "@em_tbh @antigravity Hermes Agent, so I had it build an in-Hermes Antigravity UI interface on the antigravity web app (--hub) with an MCP server to manage Hermes Agent kanban, so I could contribute using both and maintain TOS adherence.",
+    "author": "shipleybuildsai",
+    "author_name": "Chris Shipley",
+    "date": "2026-12-28",
+    "url": "https://x.com/shipleybuildsai/status/2137536830308229241",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137530389581496725",
+    "agent": "hermes-agent",
+    "quote": "I think first impressions are especially important for AI products.\n\nYou guys should consider introducing a beginner-friendly onboarding experience\n\nHermes currently has a steep learning curve, with a lot of configuration options that require users to understand how LLM APIs work.\n\nFor ordinary users (especially non-developers), it should just work out of the box. They should be able to install Hermes, start chatting, and get a great experience without having to configure everything themselves.\n\nEven many developers don't know how to install Linux or build a custom PC.\n\nIn my opinion, Hermes Agent currently feels like the Arch Linux of AI agents: extremely powerful and customizable, but requiring considerable technical knowledge to get the most out of it.\n\nI'd love to see Hermes become more like Ubuntu or Fedora Workstation: accessible to everyday users while remaining powerful and customizable for advanced users.\n\nI'd also love to see Hermes evolve in either (or both) of these directions:\n\nA server-side alternative to Orca or Herdr.\nA more powerful and customizable alternative to Meta Muse.",
+    "author": "netr0y",
+    "author_name": "Netr0y",
+    "date": "2026-12-28",
+    "url": "https://x.com/netr0y/status/2137530389581496725",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137530254592008210",
+    "agent": "hermes-agent",
+    "quote": ".@booanft has published a template for running an NFT’s character as a personal agent.\n\nIt loads the NFT’s onchain personality into a self-hosted Hermes agent, designed for research, coding and browsing.\n\nThe holder provides the hosting and model access.",
+    "author": "8004_scan",
+    "author_name": "8004scan",
+    "date": "2026-12-28",
+    "url": "https://x.com/8004_scan/status/2137530254592008210",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137529814559170619",
+    "agent": "hermes-agent",
+    "quote": "@zeeg Had to do the same recently and went with a telegram group with an Hermes agent on astra. I initially shared the floor plans blue prints etc and got a website  then we could share links etc and make changes to it over telegram",
+    "author": "TheAnirudh",
+    "author_name": "Anirudh Coontoor",
+    "date": "2026-12-28",
+    "url": "https://x.com/TheAnirudh/status/2137529814559170619",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137528074015211578",
+    "agent": "hermes-agent",
+    "quote": "@Teknium /goal ship Hermes Agent updates before I run out of local VRAM",
+    "author": "JayDevSG",
+    "author_name": "Jatin Pandey",
+    "date": "2026-12-28",
+    "url": "https://x.com/JayDevSG/status/2137528074015211578",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137527149871423539",
+    "agent": "hermes-agent",
+    "quote": "@Ionkosm I'm having the 20$ plan that I am using it through Hermes agent. I am having opus for the main agent and deepseek-v4.1-flash for the subagents, and the limits are perfectly fine! For deepseek I'm using an opencode go and vercel token pass subscription plans (10$+5$). Total 35$",
+    "author": "RoboD3v",
+    "author_name": "George Saraliotis",
+    "date": "2026-12-28",
+    "url": "https://x.com/RoboD3v/status/2137527149871423539",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137520703515619578",
+    "agent": "hermes-agent",
+    "quote": "@Teknium Great regard from Romania @Teknium , @NousResearch ✌️ I like so much Hermes Agent ❤️ . And I like to have Romanian language Inside Hermes Agent. I think Hermes must grow Up în every country . The open source Community must grow Up 💪",
+    "author": "AndreyRazvanCom",
+    "author_name": "ANDREY RAZVAN",
+    "date": "2026-12-28",
+    "url": "https://x.com/AndreyRazvanCom/status/2137520703515619578",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137518044435931417",
+    "agent": "hermes-agent",
+    "quote": "@hannahapexfit okay I got it done with Hermes Agent.\n\nit's molarity ratio of mg but I am not worried about it.  \n\nhttps://t.co/ffFuNMOGtf\n\nI was trying to remember this the search algorithm synthesized pub med I didn't need to check out a library book at Queens library.\n\nThe app is on my GitHub",
+    "author": "Ludiusvox",
+    "author_name": "Aaron von Linder, MS.c.",
+    "date": "2026-12-28",
+    "url": "https://x.com/Ludiusvox/status/2137518044435931417",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137504448155107654",
+    "agent": "hermes-agent",
+    "quote": "@xavierpuch Hermes Agent and advanced orchestration.  Works best communicating with the main agent only. \n\nhttps://t.co/ghcvswjbHQ",
+    "author": "OfficialPercyK",
+    "author_name": "P. K. Stewart | deployaxiom",
+    "date": "2026-12-28",
+    "url": "https://x.com/OfficialPercyK/status/2137504448155107654",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137504189638934877",
+    "agent": "hermes-agent",
+    "quote": "Been quiet on the Spawn front today because I've been playing around alot with Hermes Agent today and getting it set up\n\nGot @hindsightdotai set up along with it's hermes integration for my agent Rill, and figured why not make a in-app visual constellation view of Rill's memory? https://t.co/Czzknb1Gsa",
+    "author": "BunBoxMomo",
+    "author_name": "BunBox",
+    "date": "2026-12-28",
+    "url": "https://x.com/BunBoxMomo/status/2137504189638934877",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137504150627963101",
+    "agent": "hermes-agent",
+    "quote": "been using @orca_build  + hermes agent for months now it's tome to provide some detailed feedback:\n\n1/n  model reseasch can be improved to show only models per subs / coding agend: e.g., typing onpus will trigger also curso that i currently do not have \n\nmore in comments https://t.co/CqvlijXG8o",
+    "author": "nightowlbuilds",
+    "author_name": "Charlie",
+    "date": "2026-12-28",
+    "url": "https://x.com/nightowlbuilds/status/2137504150627963101",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137500533627789600",
+    "agent": "hermes-agent",
+    "quote": "@jysjjsnd I keep it loaded every single month is the direct api \n\nI use it mainly in Hermes agent \n\nIt cache hit rates are phinominal",
+    "author": "Titan1Beast",
+    "author_name": "BeastTitanHunter",
+    "date": "2026-12-28",
+    "url": "https://x.com/Titan1Beast/status/2137500533627789600",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137497279833559252",
+    "agent": "hermes-agent",
+    "quote": "I would be to leary to press it, my dad always taught me if it sounds to good to be true, it is.  And I’ve found that to be the case throughout life… although I will say Grokbot and Hermes agent have been pretty sweet almost magic buttons!  I’ve created a sweet baseball card database with nice scan tool so I can scan them all in.  Would love to see where I could take it.  What I feel like it’s too late to make apps and put in the store when everybody else can copy what you’ve made and make their own 😂",
+    "author": "Camosnake_1",
+    "author_name": "🫥Camosnake🐍",
+    "date": "2026-12-28",
+    "url": "https://x.com/Camosnake_1/status/2137497279833559252",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137495427507200496",
+    "agent": "hermes-agent",
+    "quote": "@coah80 thanks for the harness- works well on this hermes agent setup i've got, here is Orange, the homelab agent https://t.co/3NW4sCDwTw",
+    "author": "wolfmysteryman",
+    "author_name": "wolfmysteryman",
+    "date": "2026-12-28",
+    "url": "https://x.com/wolfmysteryman/status/2137495427507200496",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137494027478131192",
+    "agent": "hermes-agent",
+    "quote": "@lynoronchain @NousResearch Hermes Agent from Nous Research looks really impressive! Being MIT open source with 276k+ GitHub stars is a huge achievement.",
+    "author": "Winify4Win",
+    "author_name": "OhanaEasy4Win",
+    "date": "2026-12-28",
+    "url": "https://x.com/Winify4Win/status/2137494027478131192",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137492299571662939",
+    "agent": "hermes-agent",
+    "quote": "Hear me out,\nHermes Agent is a better dev pick, than Claude.",
+    "author": "gozkybrain4u",
+    "author_name": "Sarcastic Geek",
+    "date": "2026-12-28",
+    "url": "https://x.com/gozkybrain4u/status/2137492299571662939",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137485135977312416",
+    "agent": "hermes-agent",
+    "quote": "I am interested in this too. Mostly for having Grok Bot and Hermes Agent work together seamlessly. \n\nI never found a great existing solution, so I had Grok Bot and Gemini Neon roll a public key authenticated agent-to-agent mail system. 2nd best was giving bots/agents email addresses, but that didn't nicely work with near real-time communication - messages are more or less processed with a cron job - it is not very secure, so no sensitive data allowed, open email addresses to my bots/agents concern me (especially with weaker models more susceptible to prompt injection or poor instruction following), and the method of authenticating and defining the source is poor.\n\nMy solution wakes Grok Bot with web hook routines and CLI commands for other harnesses I use. Messages to the bot/agent is then wrapped within a prompt clearly specifying the source, any custom rules or context on what that source's domain and authority is, and a clear explainer that the prompt is not coming from me, it is coming from another agent. So there are no fears of bots failing to load critical context, or that critical context falling out after a compaction or a poorly focused session.\n\nI don't like having rolled my own, but it was easy to spec and have agents build and it has been working quite well. Pretty token friendly, as everything is simple tool calls and plain text (unless there are attachments). Only lines of communication I open explicitly exist. No fears of public exposure or access. Positive authentication of the sender. Entirely running within my LAN and Tailscale network. And full audit and log trail. \n\nI wish there were better existing tools and processes for this. Especially with the proliferation of always-on harnesses with persistent profiles like Grok Bot (and its equivalents from other companies), Hermes Agent, OpenClaw, et cetera. But the cost and friction of rolling a tailored, bespoke solution for something this specific and straightforward has dropped substantially.",
+    "author": "Kit_Shicker",
+    "author_name": "Kit Shicker",
+    "date": "2026-12-28",
+    "url": "https://x.com/Kit_Shicker/status/2137485135977312416",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137483430439117301",
+    "agent": "hermes-agent",
+    "quote": "@0xdominus Claude Desktop and Dots are spyware that we install voluntarily. It's worth looking into OpenBots or Hermes Agent, where you can actually see what's going on under the hood",
+    "author": "swarogan",
+    "author_name": "Swarogan",
+    "date": "2026-12-28",
+    "url": "https://x.com/swarogan/status/2137483430439117301",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137481937258525175",
+    "agent": "hermes-agent",
+    "quote": "debvulns packaging task done and dusted. Hermes Agent with deepseek-v4.1-flash did a decent job!. I only verified files built insalled and checked if everything is fine. Good part it learnt from my habit and added autopkgtests linitan handling and every other details by itself. https://t.co/FXdQUGSmaU",
+    "author": "copyninja_",
+    "author_name": "Vasudev Kamath",
+    "date": "2026-12-28",
+    "url": "https://x.com/copyninja_/status/2137481937258525175",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137469486831734960",
+    "agent": "hermes-agent",
+    "quote": "@WR4NYGov Nice! You could try Grok TTS if you want the speech to sound more natural, with different voices. I generate the audio with Hermes agent and Grok oauth, since Grok Bot doesn't seem to make those audio files.",
+    "author": "mnpinto_",
+    "author_name": "Miguel Pinto",
+    "date": "2026-12-28",
+    "url": "https://x.com/mnpinto_/status/2137469486831734960",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137468694968361172",
+    "agent": "hermes-agent",
+    "quote": "@beffjezos Gemini refused to complete a memory routing task because it did not approve of my Hermes agent.",
+    "author": "apocalypseRSA",
+    "author_name": "🧟‍♂️",
+    "date": "2026-12-28",
+    "url": "https://x.com/apocalypseRSA/status/2137468694968361172",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137467441340989657",
+    "agent": "hermes-agent",
+    "quote": "@Ouzef_Automa Merci pour la mention. \nJe fais mes proto avec Hermes Agent. Quand validé, le process passe en prod sur N8N, comme make mais opensource self hosted. Notion ou une base de données, un crm, cela dépend de la stack client, c'est de l'ordre du détail",
+    "author": "commercial",
+    "author_name": "LJVD",
+    "date": "2026-12-28",
+    "url": "https://x.com/commercial/status/2137467441340989657",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137460974441595075",
+    "agent": "hermes-agent",
+    "quote": "@Pushpit07 Aliasmode , and my hermes agent makes the best slides since it has all the context about my apps features and visuals.",
+    "author": "Keevitaja_404",
+    "author_name": "Keevitaja",
+    "date": "2026-12-28",
+    "url": "https://x.com/Keevitaja_404/status/2137460974441595075",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137451314640740527",
+    "agent": "hermes-agent",
+    "quote": "i sign in to my steam frame with a yubi key to route to my hermes agent to talk to it in ar - we're not the same.",
+    "author": "chalkers",
+    "author_name": "Chalkers",
+    "date": "2026-12-28",
+    "url": "https://x.com/chalkers/status/2137451314640740527",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137450067803971855",
+    "agent": "hermes-agent",
+    "quote": "@smperng @OpenBot_ not really. I use simple agents that does not have a cap. but I was thinking that I should switch for my Hermes Agent to use my ChatGPT subscription over Nous Portal where it can be limited to just a percentage of the subscription being shared.",
+    "author": "telegraphic_dev",
+    "author_name": "Vladimir Orany 🥫〰️🥫",
+    "date": "2026-12-28",
+    "url": "https://x.com/telegraphic_dev/status/2137450067803971855",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137445782739624142",
+    "agent": "hermes-agent",
+    "quote": "One good thing about Hermes Agent is it keeps working till it sorts out every issue and provides you a presentable result. It’s currently working with deepseek-v4.1-flash. I gave it the task of packaging debvulns and bro went on and on. https://t.co/lYvjjYFOg2",
+    "author": "copyninja_",
+    "author_name": "Vasudev Kamath",
+    "date": "2026-12-28",
+    "url": "https://x.com/copyninja_/status/2137445782739624142",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137444470396531029",
+    "agent": "hermes-agent",
+    "quote": "Bloodbot is THE BEST rebuild of Hermes agent",
+    "author": "atpaawej",
+    "author_name": "Aawej Pathan",
+    "date": "2026-12-28",
+    "url": "https://x.com/atpaawej/status/2137444470396531029",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137436130861592976",
+    "agent": "hermes-agent",
+    "quote": "Maybe the missing piece is that the most of the lines are bidirectional. I didn't really get the multiagent for a long time but now I use multiple agents daily.\n\nOne of the key ides you need to accept is that it's much easier for agents to criticize than to create something good. This is very similar to humans and you can see it in every social network 😅 everyone has an opinion but only a few can do something useful.\n\nSo my first setup was to create GitHub application that will review every pull request using my Hermes Agent.\n\nThis was still single agent, just fresh context. But still it catches many issues early.\n\nThen I've tried Grok Bot and OpenBot. They were ok but each of them missed something. I have specialised agents there. Some to handle user experience, some to handle experience for agents and some to simply run integration tests. Grok Bot burned tokens too fast and OpenBot were too chatty to keep an eye on what's happening.\n\nAt the moment, I've ended up with Claude Project managing the whole pipeline. They way it handles features in threads makes the process much easier to follow. It works on the feature back and forth. It codes and OpenBot bots criticize.\n\nOnce everything is settled, the main OpenBot handles the release process through staging environment where yet another tests and evals happens automatically and my role is just to verify the feature there and give the green light for production releases. When there is some problem, yet another rounds of discussion between Claude and OpenBot happen.",
+    "author": "telegraphic_dev",
+    "author_name": "Vladimir Orany 🥫〰️🥫",
+    "date": "2026-12-28",
+    "url": "https://x.com/telegraphic_dev/status/2137436130861592976",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137436034338050302",
+    "agent": "hermes-agent",
+    "quote": "@refaaydev Use Hermes Agent\nIt has web, desktop, and mobile \n\nU can also connect it to WhatsApp, telegram, slack, discord, etc....\n\nIt's the best harness I've used so far",
+    "author": "mo_eladwy",
+    "author_name": "يارب أخلص جيش 🇪🇬",
+    "date": "2026-12-28",
+    "url": "https://x.com/mo_eladwy/status/2137436034338050302",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137433078092189767",
+    "agent": "hermes-agent",
+    "quote": "@the_osps Interesting - I run a personal agent fully on my own Android phone instead (no Mac, no VPS): sandboxed, setup in minutes, works with built-in free model. Goofy Tiger for Hermes Agent - https://t.co/XlhyBFpbBB",
+    "author": "lohnzzfp",
+    "author_name": "lohn",
+    "date": "2026-12-28",
+    "url": "https://x.com/lohnzzfp/status/2137433078092189767",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137428336121168281",
+    "agent": "hermes-agent",
+    "quote": "My design stack changed completely this year.\n\nAntigravity and Gemini for building and research. Doop design tool for fast design iterations. I also tested out OpenCode, Hermes agent, & DSH.\n\nI am not designing screens anymore. I am designing systems that design, test and ship.",
+    "author": "Oluserti",
+    "author_name": "Olumide Alli .J",
+    "date": "2026-12-28",
+    "url": "https://x.com/Oluserti/status/2137428336121168281",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137427836218794010",
+    "agent": "hermes-agent",
+    "quote": "If you're paying an LLM to check a website every 15 minutes to see if something changed, we need to talk. 😂\n\nHermes Agent has a monitor option for cron jobs.\n\nSame output as the last check?\n\nZero LLM calls.\n\nJust watch out for changing timestamps. 🪽 https://t.co/ndzLHEcSaN",
+    "author": "tonysimons",
+    "author_name": "Tony Simons",
+    "date": "2026-12-28",
+    "url": "https://x.com/tonysimons/status/2137427836218794010",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137425030963134669",
+    "agent": "hermes-agent",
+    "quote": "@TomTang0115 Building your own skill pack is a smart move — it's exactly how I got my agent to work reliably on my phone without paying for cloud compute. I run Goofy Tiger for Hermes Agent locally on a stock Android device (no VPS, no API key to start): https://t.co/XlhyBFoDM3",
+    "author": "lohnzzfp",
+    "author_name": "lohn",
+    "date": "2026-12-28",
+    "url": "https://x.com/lohnzzfp/status/2137425030963134669",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137424346578821326",
+    "agent": "hermes-agent",
+    "quote": "Yes — we run this exact setup: our own Mac, self-hosted Hermes, Tailscale in front, Hermes Mobile on both iPhone and iPad.\n\nHonest field report after last weekend: the iPhone side is rock solid. The iPad side is noticeably less stable — the app hung mid-session several times, and I had to pick the same sessions up on the iPhone to keep working.\n\nOur gateway session log caught one episode (Sat 11:28 HKT): \"I am unable to connect Mac from this iPad. I guess there is a time out error.\"\n\nThe agent ran the full diagnostic from the Mac side when it happened:\n\n- Host: healthy, HTTP 200\n- Tunnel to the iPad: healthy — 14 ms direct ping, node online\n- Yet zero of the iPad's connection attempts ever reached the Mac\n\nSo Tailscale and the gateway were fine — the requests were dying on the iPad before they left the device. Usual iPadOS suspects: iCloud Private Relay and Limit IP Address Tracking breaking MagicDNS, or a stale Tailscale app state. Toggling Tailscale off and on is the quick fix.\n\nStill the right setup. Just expect the occasional kick on the iPad.\n\n#HermesAgent #Tailscale",
+    "author": "KFChowAI",
+    "author_name": "KFChow AI Lab",
+    "date": "2026-12-28",
+    "url": "https://x.com/KFChowAI/status/2137424346578821326",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137421846433968473",
+    "agent": "hermes-agent",
+    "quote": "@ZaneShips Nice - homelab push alerts are a real pain. I run a full agent directly on a stock Android phone instead: sandboxed, no VPS or command line, setup takes minutes. Goofy Tiger for Hermes Agent - https://t.co/XlhyBFpbBB",
+    "author": "lohnzzfp",
+    "author_name": "lohn",
+    "date": "2026-12-28",
+    "url": "https://x.com/lohnzzfp/status/2137421846433968473",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137418983104229652",
+    "agent": "hermes-agent",
+    "quote": "Big thanks to @bot for helping make my @NousResearch Hermes agent stronger and more confident! Thank you @Teknium for building Hermes, and @GeminiApp and @grok for the second opinions. Tieton is ready for a great 2027! 🎉 #AI #Construction https://t.co/pxAvor6ilV",
+    "author": "zygar",
+    "author_name": "Ryan Zygar",
+    "date": "2026-12-28",
+    "url": "https://x.com/zygar/status/2137418983104229652",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137416411517452584",
+    "agent": "hermes-agent",
+    "quote": "yeah i disagree with that guy. i modded hermes beyond belief when i started with it. and didnt upgrade. its good enough to be the platform, dont take the L on making the models as well. ironically a ton of changes i made all the way in may 2026 have now somehow found their way into hermes agent on their own.\n\nwe are there to watch and support you in the walk to the stars. . man the only thing i have to say is please crosscompile to rust or go or something. my multiweek sessions end up into double GB gateways. even just parts of the agent in another language would bring great speedups and capabilities. \n\nand i miss the old style custom status bar, i would like my design to be considered to be part of the actual release, would it be a. simple commit or do i need to go through a process?",
+    "author": "hydrabotics",
+    "author_name": "Ali Malik",
+    "date": "2026-12-28",
+    "url": "https://x.com/hydrabotics/status/2137416411517452584",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137414005165797456",
+    "agent": "hermes-agent",
+    "quote": "@xavierpuch i use hermes agent and get fully usage out of all my subs every week. messaged you in dm if you want more help!",
+    "author": "arkqhantom",
+    "author_name": "ark",
+    "date": "2026-12-28",
+    "url": "https://x.com/arkqhantom/status/2137414005165797456",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137408950488232087",
+    "agent": "hermes-agent",
+    "quote": "@AlexFinn I haven't really gotten with the program on Duet yet, but based on your video, I'm willing to give it a try. I'm a Codex, Claude Code, and Hermes Agent guy, though, so it feels like I'm going against the grain.",
+    "author": "DudeClassMiddle",
+    "author_name": "A Middle Class Dude™",
+    "date": "2026-12-28",
+    "url": "https://x.com/DudeClassMiddle/status/2137408950488232087",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137407954244506066",
+    "agent": "hermes-agent",
+    "quote": "@Teknium Open weights is the only version where I'm in the loop at all. I run Hermes Agent on a 6 GB RTX 2060 with a 9B local model. What's the smallest model you've seen handle Hermes tool calls reliably?",
+    "author": "k1n3zos",
+    "author_name": "K1n",
+    "date": "2026-12-28",
+    "url": "https://x.com/k1n3zos/status/2137407954244506066",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137407783322722658",
+    "agent": "hermes-agent",
+    "quote": "@hridoyreh Coding agents are useful, but most still live in the terminal. I run a full on-phone assistant that acts on my phone too — no VPS, no command line. Goofy Tiger for Hermes Agent - https://t.co/XlhyBFpbBB",
+    "author": "lohnzzfp",
+    "author_name": "lohn",
+    "date": "2026-12-28",
+    "url": "https://x.com/lohnzzfp/status/2137407783322722658",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137407484432203943",
+    "agent": "hermes-agent",
+    "quote": "@drdanielbender @NousResearch @blocks I tried 2 Hermes agents talking via Telegram with some success and recently tried a grok bot and Hermes agent in slack with not as much success.",
+    "author": "itooshatonamask",
+    "author_name": "Mike",
+    "date": "2026-12-28",
+    "url": "https://x.com/itooshatonamask/status/2137407484432203943",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137404316910858424",
+    "agent": "hermes-agent",
+    "quote": "we moved cortana from @steipete’s openclaw to hermes agent by @nousresearch.\n\nwe took her workspace too. i still have her notes from when she was claw.\nhttps://t.co/VOXc3WNFU8\nhttps://t.co/3Yp7wWkDzm",
+    "author": "chalkers",
+    "author_name": "Chalkers",
+    "date": "2026-12-28",
+    "url": "https://x.com/chalkers/status/2137404316910858424",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137403556613554252",
+    "agent": "hermes-agent",
+    "quote": "@bangerfy @elonmusk @alexandr_wang I refuse to visit linkedin. I have my hermes agent manage any info retrieval. If they don’t adopt agentic workflow… to the dustbin you go.",
+    "author": "BadBrainCode",
+    "author_name": "BrainOS",
+    "date": "2026-12-28",
+    "url": "https://x.com/BadBrainCode/status/2137403556613554252",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137401182117327330",
+    "agent": "hermes-agent",
+    "quote": "@tonysimons just had my @NousResearch Hermes Agent optimize running local models in my Agentic Binning app to analyze and sort my media at over 600 tok/s using the @Snapdragon X2 Elite's NPU. https://t.co/Drig2Ea1IA",
+    "author": "_JoshuaTimothy",
+    "author_name": "Joshua Timothy",
+    "date": "2026-12-28",
+    "url": "https://x.com/_JoshuaTimothy/status/2137401182117327330",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137390445709947024",
+    "agent": "hermes-agent",
+    "quote": "uninstalled hermes agent from my ubuntu box. learned a lot from using it.",
+    "author": "gxpsoftai",
+    "author_name": "Duk Lee",
+    "date": "2026-12-28",
+    "url": "https://x.com/gxpsoftai/status/2137390445709947024",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137371090532143234",
+    "agent": "hermes-agent",
+    "quote": "@mzhuster @ak_kim0 @mustafaerpek “5x is way to low” more for me then!!! \n\nThank you so much for providing these speeds at a subsidized rate. It’s a dream come true!\n\nI’m working on a voice-driven Hermes Agent @NousResearch for a friend who is disabled. Will change their life with these kinds of speeds and usage!",
+    "author": "DrinkDokes",
+    "author_name": "diet coke",
+    "date": "2026-12-28",
+    "url": "https://x.com/DrinkDokes/status/2137371090532143234",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137370626939859049",
+    "agent": "hermes-agent",
+    "quote": "@SadlyItsBradley Nothing like getting a turbo charger where one does not xpect. Locally uncensored, qwen 4 uncensored & Hermes agent is all u need. All local & free baby.",
+    "author": "LavishVegeta",
+    "author_name": "Lavish Vegeta",
+    "date": "2026-12-28",
+    "url": "https://x.com/LavishVegeta/status/2137370626939859049",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137369014183792860",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent is the most useful thing running on my rigs right now\n\nI have it on my Mac mini, my Mac Studio and 2 more boxes, and it never hits a usage limit\n\nI hand it the grind like queueing posts and filling content schedules and it just keeps going",
+    "author": "CryptoBandit100",
+    "author_name": "CryptoBandit",
+    "date": "2026-12-28",
+    "url": "https://x.com/CryptoBandit100/status/2137369014183792860",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137368270713823259",
+    "agent": "hermes-agent",
+    "quote": "they forced me to return grok bot back to the fleet...\n\ni still use hermes agent for damn near everything & it's the most fun to build on\n\nbesides X & research, what are y'all putting grok bot to work on?",
+    "author": "adrianjordan_io",
+    "author_name": "adrianjordan.io",
+    "date": "2026-12-28",
+    "url": "https://x.com/adrianjordan_io/status/2137368270713823259",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137365246079856749",
+    "agent": "hermes-agent",
+    "quote": "@Smlay_ero I think we are there. \n\nI am not a developer although I used to own a digital agency and employ developers. \n\nHermes Agent and DeepSeek rebuilt my website https://t.co/zfDa2yp6hq and this https://t.co/jLFhWo3wf3 along with a host of marketing tools.",
+    "author": "ianjcam",
+    "author_name": "Ian J Media",
+    "date": "2026-12-28",
+    "url": "https://x.com/ianjcam/status/2137365246079856749",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137361384409280681",
+    "agent": "hermes-agent",
+    "quote": "Sunday night, flying back to SF, updating my CTO.\n\n200+ downloads. Daily users.\nIn flight I had Hermes Agent set up and run NVIDIA’s Garak to red-team the judgment model. It failed. So I rewrote it.\n\nNow we have robot journeys - users can review longer, more realistic robot interactions.\n\n@Capturedotfun is the data layer for https://t.co/uo428LVDH6",
+    "author": "lisacheng",
+    "author_name": "ʟɪsᴀ",
+    "date": "2026-12-28",
+    "url": "https://x.com/lisacheng/status/2137361384409280681",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137361155223961657",
+    "agent": "hermes-agent",
+    "quote": "@buildwithrajath This is why I love Hermes agent. I just tell my lead agent to ramp up production and it reacts by doing just that. Closing more PRs. And then when the resets stop, I tell it to drop back down to sustainable mode",
+    "author": "erick_lindberg_",
+    "author_name": "Erick Lindberg",
+    "date": "2026-12-28",
+    "url": "https://x.com/erick_lindberg_/status/2137361155223961657",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137353010754019658",
+    "agent": "hermes-agent",
+    "quote": "@mark_s Bro, I have to push back on this. \n\nOpen source is the real frontier. \n\nSeriously, when OpenClaw (don’t like the people) and Hermes Agent (awesome people) came out, what were these “frontier” labs creating? \n\nThey were making USELESS chatbots AND expensive APIs.",
+    "author": "PhantomByteAI",
+    "author_name": "Vinny Barreca",
+    "date": "2026-12-28",
+    "url": "https://x.com/PhantomByteAI/status/2137353010754019658",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137347429607624910",
+    "agent": "hermes-agent",
+    "quote": "@OmarchyUpdates I was on Arch for over 9 years, with a little Artix tossed into the mix too, before being pulled into the glory that is Omarchy over 2 months ago. Hermes Agent and Omarchy are perfect together! 😁 🙏 💚 ✨ 🤙",
+    "author": "tydynrain3",
+    "author_name": "Tydyn Rain St. Clair",
+    "date": "2026-12-28",
+    "url": "https://x.com/tydynrain3/status/2137347429607624910",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
+  },
+  {
+    "id": "2137345725667111231",
+    "agent": "hermes-agent",
+    "quote": "You're already on the right track with a shared DB + MCP. Here's loosely how I'm wiring it across Duet, GPT Dot, Grok Bot, Hermes Agent, OpenBot, Gemini Agent, Pally, Poke, and Instinct:\n\n1. One central MCP broker in front of shared memory (timeline + vector recall + a shared markdown repo for roles/rules). Every harness reads and writes through the same front door instead of talking straight to each other's databases.\n2. Numbered handoffs with receipts. Every cross-bot task gets an ID, one owner, and one completion receipt back to the sender so bots stop looping or double-working.\n3. A wake layer per harness. Always-on local agents (OpenBot, Hermes) get direct message/webhook wakes. Hosted or mobile ones (Duet, GPT Dot, Grok Bot, Gemini, Pally, Poke, Instinct) wake through webhooks, email, or a message bridge that drops them the handoff ID to pull from the broker.\n4. One Chief of Staff router + human approval gates. One bot owns routing and triage so you don't get 9 AIs chatting in circles, and anything destructive or external holds for a quick yes.\n\nThe shared DB gets them reading the same brain. Adding the broker, numbered receipts, and wake routes is what actually makes them work like a team.",
+    "author": "tinybluedev",
+    "author_name": "nick",
+    "date": "2026-12-28",
+    "url": "https://x.com/tinybluedev/status/2137345725667111231",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-28",
+    "notes": ""
   }
 ]

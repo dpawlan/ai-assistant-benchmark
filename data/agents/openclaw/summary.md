@@ -624,3 +624,13 @@ _Updated 2026-12-28 vault scan (+31 rows)._
 - Comparisons with Hermes (switch back to OpenClaw), harness bake-offs vs mini-swe-agent, Grok Bot offloading, and model-limit orchestration aging out.
 
 **Feedback rows:** 491 (as of 2026-12-28)
+
+_Updated 2026-12-29 vault scan (+38 rows)._
+
+**New this scan:**
+- Use cases: Agent WeChat Rust bridges; year-one Clawdbot→OpenClaw origin stories; `openclaw models status` recovery tips; PostTab MCP social wiring without OAuth proxies.
+- Praise: v2026.12.23 interrupt-friendly replies; Qwen4/LM Studio speedups; lasting stickiness vs Muse/Dots/Duet/Grok Bots.
+- Complaints/bugs: setup tax; group-chat prompt injection without allowlists; maintenance burden; gateway startup skipping recurring tasks (fixed in 2026.12.22); memory pressure under tool spam.
+- Comparisons: Hermes as open-source heir; Grok Bot winning non-coders; Claude Code guardrail trust moves.
+
+**Feedback rows:** 529 (as of 2026-12-29)

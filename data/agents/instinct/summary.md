@@ -525,3 +525,12 @@ _Updated 2026-12-28 vault scan (+2 rows)._
 - Bug: Instinct-sent email invisible in Muse Mail across rival agents.
 
 **Feedback rows:** 429 (as of 2026-12-28)
+
+_Updated 2026-12-29 vault scan (+9 rows)._
+
+**New this scan:**
+- Complaints: Claude-like service refusals; WhatsApp desktop removed → usage collapse; agent lockout story that led to joining a YC startup; free-tier pairing friction notes.
+- Use cases: messaging-only in-flight WiFi via texting Instinct; security/utility tradeoff comfort over months.
+- Comparisons: delegation-first with Town/Muse; one Hermes+local-27B migration off Instinct; light praise for scientist WhatsApp demos.
+
+**Feedback rows:** 438 (as of 2026-12-29)

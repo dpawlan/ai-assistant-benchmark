@@ -760,3 +760,13 @@ _Updated 2026-12-28 vault scan (+63 rows)._
 - Comparisons with Claude/Dots spyware framing, Grok Bot return-to-fleet notes, and open-source frontier pushback; light complaints on model-research UX and Gemini refusing Hermes memory routing.
 
 **Feedback rows:** 795 (as of 2026-12-28)
+
+_Updated 2026-12-29 vault scan (+48 rows)._
+
+**New this scan:**
+- Use cases: Gentoo/Qwen local stacks; personality simulation; rfriends3 control; lead/automation for IRL businesses; Mixture-of-Agents across CLI/TUI/Desktop/messaging; local-model migration off OpenAI/Anthropic.
+- Praise: 1.1 Python plugin SDK + multi-step computer control; skills that survive LLM switches; Nous Portal model hopping.
+- Bugs/complaints: full conversation re-sent to OpenAI on every tool call; prompt-cache misses; setup-time vs use friction; some migrations to Muse or other agents.
+- Comparisons: OpenClaw’s open-source heir; non-coder preference for Grok Bot; Claude-tax / Declaude memes.
+
+**Feedback rows:** 843 (as of 2026-12-29)

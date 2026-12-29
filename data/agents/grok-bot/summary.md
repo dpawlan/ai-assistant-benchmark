@@ -968,3 +968,13 @@ _Updated 2026-12-28 vault scan (+109 rows)._
 - Comparisons: Muse everyday / Grok Bot heavy; Dots smarter pending 4.8/4.9; free Muse vs paid Grok Bot; Hermes/OpenClaw/Dot bake-offs.
 
 **Feedback rows:** 2246 (as of 2026-12-28)
+
+_Updated 2026-12-29 vault scan (+89 rows)._
+
+**New this scan:**
+- Use cases: 17–20 bot fleets (chief of staff / PR / grow ops); Luma→LinkedIn event funnels; weekly usage-audit bots; shared Google Drive with Muse/ChatGPT; self-improving bot memory prompts.
+- Praise: bookmark feature; harness explainability scores; AI trading-team architectures; non-coder wins vs OpenClaw/Hermes.
+- Complaints/bugs: Dec 28 outage (~5h); SuperGrok+Bot shared weekly burn; rule-in-memory ignored for quiet-inbox drops; dictation failures; iPhone notification→wrong chat; sticky DMs.
+- Comparisons: delegation-first (Town/Instinct/Muse) vs team bots; Telegram peaking on OpenClaw/Hermes then Grok Bot; bake-offs with Dots/Gemini Tasks.
+
+**Feedback rows:** 2335 (as of 2026-12-29)

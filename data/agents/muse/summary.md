@@ -848,3 +848,12 @@ _Updated 2026-12-28 vault scan (+47 rows)._
 - Praise for free-tier Baltic adventure game, restaurant-reservation calling, 3D Muse room; bug on Instinct email invisible in Muse Mail; face-verify and verification complaints.
 
 **Feedback rows:** 857 (as of 2026-12-28)
+
+_Updated 2026-12-29 vault scan (+40 rows)._
+
+**New this scan:**
+- Comparisons dominate: Muse in the Duet/Dots/Grok Bot field; Hermes→Muse switches to avoid always-on PCs; sales bake-offs vs Duet/Dots/Grok; free-tier vs paid Grok Bot value.
+- Use cases: AI-employee fleets with ChatGPT/Grok Bot; shared Google Drive / Second Brain memory; morning spam/radio/deadline routines; prepare-schedule-audit with humans keeping pricing/refunds.
+- Praise for finishing instructed work; complaints calling free Muse “4/10” and hard free-tier pairing reality checks.
+
+**Feedback rows:** 897 (as of 2026-12-29)

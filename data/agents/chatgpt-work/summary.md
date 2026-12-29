@@ -406,3 +406,12 @@ _Updated 2026-12-28 vault scan (+14 rows)._
 - Praise: AutoCAD workflows, diagram→system builds while away, one-shot motion design.
 
 **Feedback rows:** 316 (as of 2026-12-28)
+
+_Updated 2026-12-29 vault scan (+30 rows)._
+
+**New this scan:**
+- Comparisons: four-way sales tests with Duet/Muse/Grok; subscription-audit stacks vs Muse Power; Grok Bot “money to burn” vs Dots/Muse value; Astra vs weaker Dots model quality.
+- Use cases: Second Brain shared memory; research-plan handoffs Work↔dot; job-apply agents; site ad ops with separate Dots quota; shift-handover voice notes.
+- Complaints: free/Go engagement near zero; paid Dots still needing a human assistant; Plus paywall surprises; one praise for Astra 6.3 medium limits.
+
+**Feedback rows:** 346 (as of 2026-12-29)

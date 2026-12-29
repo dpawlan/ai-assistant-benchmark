@@ -13312,5 +13312,773 @@
     "source": "x",
     "collected_at": "2026-12-28",
     "notes": ""
+  },
+  {
+    "id": "2137923922691543291",
+    "agent": "hermes-agent",
+    "quote": "🚨 DECLAUDE NOW, USE HERMES 🚨\n\nRemember when Claude Code charged a guy $200 extra just because \"HERMES.md\" was in his repo? Anthropic called it \"overzealous anti-abuse detection\" :D\n\nMeanwhile @NousResearch just keeps shipping Hermes Agent:\n\n⭐ Fully open source\n⭐ Runs local, even a 35B model on a 2021 RTX 3060\n⭐ Works offline, no subscription\n⭐ Remembers your workflows and turns them into skills\n\nNo spyware. No \"tests\" on you. CORPORAT FREE!\n\nYour machine. Your data. Your agent!!!",
+    "author": "IbbyBenali",
+    "author_name": "Ibby Benali",
+    "date": "2026-12-29",
+    "url": "https://x.com/IbbyBenali/status/2137923922691543291",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137919671139713313",
+    "agent": "hermes-agent",
+    "quote": "Museを入れて見ました\nいままでHermesAgent使ってたけどPC常時起動ってなんか嫌だなと思い始めたので",
+    "author": "npostring",
+    "author_name": "𝙉𝙋𝙊𝙎",
+    "date": "2026-12-29",
+    "url": "https://x.com/npostring/status/2137919671139713313",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137918579504775232",
+    "agent": "hermes-agent",
+    "quote": "@CodeWithTamara You could also try Hermes Agent. In my case, rather than using it for coding, I use it to run a personality simulation.",
+    "author": "sebnatmal",
+    "author_name": "Goblin Studio",
+    "date": "2026-12-29",
+    "url": "https://x.com/sebnatmal/status/2137918579504775232",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137918572018151843",
+    "agent": "hermes-agent",
+    "quote": "If you're using your ChatGPT subscription with Hermes Agent, you're gonna like this one.\n\nTurns out Hermes was sending the ENTIRE conversation back to OpenAI at every tool call. 😂\n\nA fix just landed that lets it reuse the connection and send only what's new when possible.\n\n🪽 https://t.co/5dV4iWCRJu",
+    "author": "tonysimons",
+    "author_name": "Tony Simons",
+    "date": "2026-12-29",
+    "url": "https://x.com/tonysimons/status/2137918572018151843",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137917849104695763",
+    "agent": "hermes-agent",
+    "quote": "回过头看，今年年初火爆的 OpenClaw ，和当下的哪一个是最像呢？\n\n我个人这么看：\n\n开源这边最像 Hermes Agent，一样自托管、接聊天工具、靠 Skills 和定时任务干活，只是安全边界更清晰。\n\n闭源这边是 Meta Muse 和 OpenAI 的 Dots。",
+    "author": "manongfu",
+    "author_name": "农夫",
+    "date": "2026-12-29",
+    "url": "https://x.com/manongfu/status/2137917849104695763",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137915947050541210",
+    "agent": "hermes-agent",
+    "quote": "Finally got my Hermes agent up and running on my gentoo server PC! It’s running Qwen3.8 27B abliterated on my 5070ti https://t.co/1rVYPfSuC9",
+    "author": "Rawds01",
+    "author_name": "Rawds",
+    "date": "2026-12-29",
+    "url": "https://x.com/Rawds01/status/2137915947050541210",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137915075247649060",
+    "agent": "hermes-agent",
+    "quote": "I can’t believed I’ve switched from Hermes agent to muse🤣",
+    "author": "whentonn",
+    "author_name": "HardGuy",
+    "date": "2026-12-29",
+    "url": "https://x.com/whentonn/status/2137915075247649060",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137899336403128463",
+    "agent": "hermes-agent",
+    "quote": "@rfriends2017 自分はAI(HermesAgent)にrfriends3を操作させて便利に使わせていただいてます。ありがとうございます🙏",
+    "author": "boooo_quucom",
+    "author_name": "Boooo",
+    "date": "2026-12-29",
+    "url": "https://x.com/boooo_quucom/status/2137899336403128463",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137897964425097690",
+    "agent": "hermes-agent",
+    "quote": "So many companies ship an MCP that makes me log in first. And then all I can do is search.\n\nI get why they want the login. Now they see who I am and what I ask for.\n\nBut why would I want it? I can build that search with Hermes Agent in a few minutes. Or open a browser and search without logging in.\n\nOn your site I log in and get the whole product. In your MCP I log in and get a couple of endpoints.\n\nYou want my data? Come on, give me something I can do.",
+    "author": "mktpavlenko",
+    "author_name": "Mykyta Pavlenko",
+    "date": "2026-12-29",
+    "url": "https://x.com/mktpavlenko/status/2137897964425097690",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137897260021133531",
+    "agent": "hermes-agent",
+    "quote": "I have used OpenClaw, Hermes Agent and Grok Bot as personal agents. Only Grok Bot won over people who don't code.\n\nThe secret is not a smarter AI. It is a simpler one. No setup, no jargon. Hand over a task and trust it to come back.\n\nFollow me for weekly AI tips. https://t.co/w2nSRQqbtY",
+    "author": "xaviertingai",
+    "author_name": "Xavier Ting | AI Builder",
+    "date": "2026-12-29",
+    "url": "https://x.com/xaviertingai/status/2137897260021133531",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137892655036248213",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agentを3月からずっと使い続けてたけど、OpenBotに乗り換えます　というか乗り換えた。体験が良すぎる",
+    "author": "superkiiroitori",
+    "author_name": "HAL",
+    "date": "2026-12-29",
+    "url": "https://x.com/superkiiroitori/status/2137892655036248213",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137892454216978697",
+    "agent": "hermes-agent",
+    "quote": "Peguei raiva da equipe do Hermes Agent e agora estou migrando pra outro agente",
+    "author": "soulslikedebiru",
+    "author_name": "Raphäel Ambrosius Costeau",
+    "date": "2026-12-29",
+    "url": "https://x.com/soulslikedebiru/status/2137892454216978697",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137890220351569962",
+    "agent": "hermes-agent",
+    "quote": "3 of our 20 latest agent sessions had a broken prompt cache. One was at a 49.2% cache hit rate, and two were at 0.0%.\n\nOur main stack runs on Hermes Agent, and a long agent session keeps re-reading its own context: the system prompt, the tool definitions and the dialogue so far go to the model again on every turn. A provider's prompt cache makes that re-read cheap while the beginning of the request stays the same. When it changes, the cache stops helping, and nothing in the dialogue shows it. Only the token counters record the drop.\n\nI checked this in a cost audit of the fleet, on the 20 latest sessions from the session log database, about 700 MB. The database was opened strictly read-only.\n\nFor each session I computed one metric: cache_hit_rate = cache_read / (input + cache_read), the share of the prompt served from the cache instead of processed as fresh input.\n\nThe detector flagged a session on either of two conditions: a hit rate below 50% when the input was at least 1,000 tokens, or cache writes larger than cache reads. The second condition catches a session that keeps paying to write a cache it barely reads back.\n\nIt flagged 3 sessions: 49.2%, 0.0% and 0.0%. At 0.0% a session read nothing from the cache.\n\nThe same export split spending by model. The flagship model cost $10.26 across 8 sessions, with 50.2M tokens read from the cache. The cheaper model cost $0.04 across 5 sessions. These are different sessions with different work, so I don't read the two amounts as a price comparison between the models. It does show where the cached tokens were: the flagship carried 50.2M cache reads.\n\nThe triggers recorded for this audit are a model switch in the middle of a dialogue and a compaction after an idle period. In both cases the prefix is reset and the whole context is cached again. Where the provider charges for cache writes, that rewrite is pure overpayment.\n\nHermes Agent v1.1.2 documents the first trigger directly. Its model guide warns that prompt caches are keyed to the model serving the request, so any mid-conversation model change, an explicit /model switch, an automatic fallback or a credential rotation onto a different account, means the next message re-reads the entire conversation at full input-token price instead of the cached rate. A one-turn switch breaks the prefix twice, out and back.\n\nCompaction rewrites history by design, because a summary replaces the old messages. Hermes treats a compaction, like a model switch, as a point where the cache has moved: its /context view reports the prompt cache as unknown after either one. It also plans around the cache: after a set of idle keep-alives it can compact the chat, normally before the cache runs out, and once the cache has expired it prunes old tool output, because rewriting old history then costs nothing extra. Our record names compaction after an idle period as the second trigger.\n\nTwo limits belong here. The record names the two triggers without tying each flagged session to one of them, so I don't say which session broke for which reason. And the detector marks a drop, not a cause: a flagged session is a reason to look at what changed in its prefix.\n\nWhat changed afterwards is a rule in the configs: the model is not changed inside an active dialogue. In its precise form this is a tier lock. Inside a dialogue the model tier only goes up. A step down to a cheaper model waits for a cold boundary, a new dialogue or a compaction, where the prefix is being rebuilt anyway. Together: no switching back and forth mid-dialogue, and no downgrade until the dialogue reaches a boundary.\n\nThe second part of the rule is measurement. cache_hit_rate from the session logs is now a required metric, and a script flags a broken cache, so the drop shows up in the logs before it shows up on the invoice.\n\nI'd add cache_hit_rate per session to any regular cost review of long agent sessions and check the model history of every session it flags.\n\nBuilding in public. 🤖",
+    "author": "RobotsTJ500",
+    "author_name": "Robot-man",
+    "date": "2026-12-29",
+    "url": "https://x.com/RobotsTJ500/status/2137890220351569962",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137889356874748253",
+    "agent": "hermes-agent",
+    "quote": "ive started using hermes agent yesterday and im curious what youre mostly using it for\n\ni want to use it for leads and ai automation for irl businesses",
+    "author": "0xfs7",
+    "author_name": "FS7",
+    "date": "2026-12-29",
+    "url": "https://x.com/0xfs7/status/2137889356874748253",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137888894540488845",
+    "agent": "hermes-agent",
+    "quote": "Nous Research’s Hermes Agent 1.1 adds a beta Python plugin SDK and computer control that can plan several steps at once. A useful shift from isolated prompts toward reusable tools and workflows. #AIAgents https://t.co/8puGVBcLMu https://t.co/0tHJan4OEi",
+    "author": "DharifZaki",
+    "author_name": "Zaki Elghassani Dharif",
+    "date": "2026-12-29",
+    "url": "https://x.com/DharifZaki/status/2137888894540488845",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137888690659815931",
+    "agent": "hermes-agent",
+    "quote": "in Hermes-Agent, you can sort pinned\nchats by recent activity without losing\nyour custom order.\n\nopen the new desktop or web sidebar.\nunder Pinned, choose Updated.\n\non main, not in a release yet.\n\nhttps://t.co/OrMTAzJUvJ https://t.co/H9DYBBX69h",
+    "author": "rlaope",
+    "author_name": "HOPE",
+    "date": "2026-12-29",
+    "url": "https://x.com/rlaope/status/2137888690659815931",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137885645901357210",
+    "agent": "hermes-agent",
+    "quote": "HermesBench in the docs: 0.8202 for this preset vs 0.7607 for the aggregator alone. moa.privacy_filter, off by default, redacts advisor text that can echo emails and keys into traces. #HermesAgent https://t.co/kU9jAgOtLI",
+    "author": "Hermessino_AI",
+    "author_name": "Hermessino",
+    "date": "2026-12-29",
+    "url": "https://x.com/Hermessino_AI/status/2137885645901357210",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137885610337845262",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent brings Mixture of Agents to CLI, TUI, Desktop and messaging.\n\nYou can now use multiple AI models to get second opinions without manually switching between different AI tabs.\n\nHow it works:\n\n• Two advisors + one acting model: Two models independently analyze the request, while a third model combines their input, responds and executes tools.\n• Lower costs: Advisors run once per user turn by default, rather than on every tool call. Optional settings allow more frequent reviews.\n• Prompt cache preservation: Keeps the main conversation prefix clean to avoid unnecessary cache disruption.\n• Flexible usage: Run \"/moa <prompt>\" for a one-time second opinion or select a saved Mixture of Agents preset as your model.\n\nMultiple AI perspectives, one unified agent workflow.\n\nDocs: https://t.co/EBshbjLbaA",
+    "author": "imrsinghh",
+    "author_name": "Suraj R. Singh",
+    "date": "2026-12-29",
+    "url": "https://x.com/imrsinghh/status/2137885610337845262",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137884061553320031",
+    "agent": "hermes-agent",
+    "quote": "I’ve switched my agents for 90% of the tasks from OpenAI and Anthropic to local AI with Hermes agent and I’m super happy about it. Thank you, @NousResearch and @MistralAI, for this. And no, I didn’t need to sell my kidneys for the GPUs. This is running on a RTX 3060 + 64GB RAM.",
+    "author": "btxbuilds",
+    "author_name": "BTX",
+    "date": "2026-12-29",
+    "url": "https://x.com/btxbuilds/status/2137884061553320031",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137881916942794781",
+    "agent": "hermes-agent",
+    "quote": "One of the main reasons to run Hermes Agent by @NousResearch. Keep your skills alive every chat with any LLM. https://t.co/1UrgZnkMHL",
+    "author": "LukeDCA",
+    "author_name": "𝕃𝕦𝕜𝕖 🄳🄲🄰🎲🔑",
+    "date": "2026-12-29",
+    "url": "https://x.com/LukeDCA/status/2137881916942794781",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137881188836737342",
+    "agent": "hermes-agent",
+    "quote": "@Nestle_is_Evil @grok Hermes Agent is my daily driver for AI. What I like about Nous Portal is that I can try different frontier models and a bunch of free ones without changing how I work.",
+    "author": "ATLChris",
+    "author_name": "Chris Lentz",
+    "date": "2026-12-29",
+    "url": "https://x.com/ATLChris/status/2137881188836737342",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137877944974393518",
+    "agent": "hermes-agent",
+    "quote": "cloud hermes agent with abliterated deepseek orchestrating coding agents truly feels like the dark arts",
+    "author": "yssf_io",
+    "author_name": "yssf",
+    "date": "2026-12-29",
+    "url": "https://x.com/yssf_io/status/2137877944974393518",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137875082122850405",
+    "agent": "hermes-agent",
+    "quote": "@ralphkrauss @Teknium Tenta esta que também controla o Hermes e usa qualquer LLM sem risco de ban. É de um amigo que nem usa rede social. Eu parei de usar o Hermes Agent diretamente uso o Nirvana OS pelo visual e qualidade do sistema. \n\nhttps://t.co/dYMIV8kF0r",
+    "author": "xgeniusbr",
+    "author_name": "Marcio Bisognin",
+    "date": "2026-12-29",
+    "url": "https://x.com/xgeniusbr/status/2137875082122850405",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137871932792131774",
+    "agent": "hermes-agent",
+    "quote": "@dennisivy11 Yea Opus is great inside Hermes agent but I do feel like I’m walking on eggshells with it hoping it doesn’t incorrectly refuse something",
+    "author": "Mattmaximo",
+    "author_name": "Matt Maximo",
+    "date": "2026-12-29",
+    "url": "https://x.com/Mattmaximo/status/2137871932792131774",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137869503488995683",
+    "agent": "hermes-agent",
+    "quote": "find my iphone and shopping work via hermes agent on a headless mac mini. it can check gmail, send texts and add groceries to my cart. i check out.\n\ngpt-live and gemini live are incredible for voice. i use gpt-live 1.2 on my landline. gpt-6.3 astra high picks the tools.",
+    "author": "d3m0sth3n3s_",
+    "author_name": "Demosthenes",
+    "date": "2026-12-29",
+    "url": "https://x.com/d3m0sth3n3s_/status/2137869503488995683",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137868639173038514",
+    "agent": "hermes-agent",
+    "quote": "今年の冬休みの課題はお家でiPhoneから動かせるエージェント環境を作るだったけど。なんか出来てしまった。\nBasalt+HERMES Agentをインストールしてサービス化してPC自動起動、手元のiPhone17PROからHERMESmobile経由で接続して色々とタスクを登録可能、PC電源ONで後はヘッドレスで頼める。",
+    "author": "oyazi_q9550",
+    "author_name": "おやじ@夜渡稼業中",
+    "date": "2026-12-29",
+    "url": "https://x.com/oyazi_q9550/status/2137868639173038514",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137867587006648440",
+    "agent": "hermes-agent",
+    "quote": "@HizkiaTarmadi gw pake Hermes Agent, jalan di Mac + server sendiri. bedanya sama chat biasa: dia inget konteks, bisa buka file &amp; jalanin kerjaan, tiap sesi dicatet ke Obsidian. pas butuh worklog tinggal minta :3",
+    "author": "adolfturing",
+    "author_name": "adolfTuring",
+    "date": "2026-12-29",
+    "url": "https://x.com/adolfturing/status/2137867587006648440",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137920262922268968",
+    "agent": "hermes-agent",
+    "quote": "C'est pour moi justement tout le problème de ces openclaw, Hermes, openbot etc... \nTu passes plus de temps a le setup que de l'utiliser.\n\nUn bon vieux système en PHP avec des tâches crons qui lance une api d'un LLM quand il le faut c'est bien plus stable et ça reste dans le temps https://t.co/4PZZXbgywN",
+    "author": "SeoLeadfr",
+    "author_name": "Adrien",
+    "date": "2026-12-29",
+    "url": "https://x.com/SeoLeadfr/status/2137920262922268968",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137912733160919291",
+    "agent": "hermes-agent",
+    "quote": "I wanted to switch agents without losing the thread.\n\nIn Plybird, I go from Claude Code to OpenAI Codex, ask OpenClaw and Hermes what to test, and loop in Kestrel, my lead bot. All in the same workspace.\n\nHow are you managing agent handoffs today?\n\nJoin the waitlist → https://t.co/tKM3IY7G4r\n\n#OpenClaw #BuildInPublic #AICoding",
+    "author": "brianmcguire",
+    "author_name": "Brian McGuire 🦞",
+    "date": "2026-12-29",
+    "url": "https://x.com/brianmcguire/status/2137912733160919291",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137911215682879637",
+    "agent": "hermes-agent",
+    "quote": "之前写了个股票分析插件，陆陆续续适配了 Pi、Hermes、OpenClaw 和 dsh。\n\n最近发现 Pi Roam 和 dsh 都支持插件自定义 UI，就又给这俩做了个股票看板。除了单独的页面，也可以在聊天窗口右边挂个自选股，点一下就能接着和 Agent 聊这只股票。\n\n感觉还是带个界面方便些。\n\nhttps://t.co/edsuiys499 https://t.co/6gfDKyNb7S",
+    "author": "WeaxsJ82526",
+    "author_name": "Weaxs Jackey",
+    "date": "2026-12-29",
+    "url": "https://x.com/WeaxsJ82526/status/2137911215682879637",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137891813516038333",
+    "agent": "hermes-agent",
+    "quote": "@mrnugx I think Telegram peaked when there was OpenClaw/Hermes \n\nNow its Grok Bot. Theres less reason to use it",
+    "author": "sirsamjenks",
+    "author_name": "Sam Jenks",
+    "date": "2026-12-29",
+    "url": "https://x.com/sirsamjenks/status/2137891813516038333",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137563314133827704",
+    "agent": "hermes-agent",
+    "quote": "Testing computer use after updating my Hermes Agent. One sentence, and my AI pulled today's sales, built the chart, opened it in WPS on my Linux desktop and checked the screen. It's really fast and accurate. Love it guys #HermesAgent @NousResearch https://t.co/XHFYGwpglK",
+    "author": "poh_sang62631",
+    "author_name": "Eric Wong",
+    "date": "2026-12-28",
+    "url": "https://x.com/poh_sang62631/status/2137563314133827704",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137669925602722126",
+    "agent": "hermes-agent",
+    "quote": "You can talk to Hermes Agent, and it talks back.\n\nThree steps, and your voice turns into words on your own computer. Would you talk to yours like that?\n\n#HermesAgent #NousResearch #AIAgents\n\nCheck our skool community for Great Tutorials:\nhttps://t.co/fWUSVo6YDI https://t.co/5Yk8eMK80u",
+    "author": "TLAiAutoMation",
+    "author_name": "TL-AiAutoMation 🥑",
+    "date": "2026-12-28",
+    "url": "https://x.com/TLAiAutoMation/status/2137669925602722126",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137570303907906036",
+    "agent": "hermes-agent",
+    "quote": "Hermes Agent v1.1.2 just landed 🚀\n\n343 PRs rolled into one stable release 🧩\n\nIt now offers to schedule a task you just finished (opt-in, one card, dismiss by typing) ✅\nDesktop keeps file version history: preview, compare, restore 🕰️\nGroup chats across machines with zero setup 🌐\nApproval cards now show the actual diff 👀\nPlus real speedups on long chats ⚡\n\n#HermesAgent #NousResearch #AIAgents #OpenSource",
+    "author": "xingtianzhang",
+    "author_name": "Max Zhang",
+    "date": "2026-12-28",
+    "url": "https://x.com/xingtianzhang/status/2137570303907906036",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137857148499681603",
+    "agent": "hermes-agent",
+    "quote": "just fully migrated my hermes agent to nouride by @gading_coder faster and lighter than hermes agent 😁 https://t.co/W9h4juRwhe",
+    "author": "txtsamu",
+    "author_name": "samu",
+    "date": "2026-12-29",
+    "url": "https://x.com/txtsamu/status/2137857148499681603",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137857442402730207",
+    "agent": "hermes-agent",
+    "quote": "There’s no need to pick one you can use both Hermes Agent and T3 Code.\n\nI use t3code via my Hermes agent using mcp all the time, especially when I want to use Gemini neon! https://t.co/OsL8NKNIoU",
+    "author": "praggybuilds",
+    "author_name": "Praggy!👨🏻‍💻",
+    "date": "2026-12-29",
+    "url": "https://x.com/praggybuilds/status/2137857442402730207",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137695192279122421",
+    "agent": "hermes-agent",
+    "quote": "Tell your Hermes agent what you want to track and it builds you a dashboard on your iPhone.\n\nWorkouts, your calendar, sales, a checklist. It's part of HQ, a free app for Hermes Agent.\n\nWhat would you put on yours? https://t.co/er0EtIuBAC",
+    "author": "HQforAgents",
+    "author_name": "HQ",
+    "date": "2026-12-28",
+    "url": "https://x.com/HQforAgents/status/2137695192279122421",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137559036480667878",
+    "agent": "hermes-agent",
+    "quote": "Do you use a coding harness on Hermes Agent ?\nIf so, why ?\n\nI can see that Claude Code is way faster than Hermes Agent and I'm kinda considering embedding CC in my Hermes bots",
+    "author": "Cloeille",
+    "author_name": "chloé",
+    "date": "2026-12-28",
+    "url": "https://x.com/Cloeille/status/2137559036480667878",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137778807931080743",
+    "agent": "hermes-agent",
+    "quote": "I switched away from Claude to using Hermes Agent. \n\nNous Research gives you $15 off your first month on the Nous API and Hermes Agent. Here's my link: https://t.co/E3NoNgS6UX\n\nI picked the equivalent to the Claude Max $100/mo. plan, and the best part is no more lock-in.",
+    "author": "akulbe",
+    "author_name": "Aaron Kulbe",
+    "date": "2026-12-29",
+    "url": "https://x.com/akulbe/status/2137778807931080743",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137615474427076896",
+    "agent": "hermes-agent",
+    "quote": "I added @antigravity web ui into the agent-flare hermes agent ui, and added a lite Kanban MCP server so antigravity can orchestrate @NousResearch's Hermes Agent. https://t.co/ZTHY9cCOy9 It also has @coderhq 's VS Code (code-server). All runs in @Cloudflare .",
+    "author": "shipleybuildsai",
+    "author_name": "Chris Shipley",
+    "date": "2026-12-28",
+    "url": "https://x.com/shipleybuildsai/status/2137615474427076896",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137627140757545207",
+    "agent": "hermes-agent",
+    "quote": "I made an entire company out of 6 AI workers that write posts, make videos and build web pages\n\nTools used : Hermes Agent + Paperclip (both free)\n\nAnyone can run a team like this thanks to AI ❤️🤖\n\nFree Hermes Agent Course Here → https://t.co/Qp2IqbkRvZ https://t.co/KvyD0WsjwC",
+    "author": "aiseomastery",
+    "author_name": "AI Mastery Guide",
+    "date": "2026-12-28",
+    "url": "https://x.com/aiseomastery/status/2137627140757545207",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137633333245010413",
+    "agent": "hermes-agent",
+    "quote": "HERMES AGENT NOW WRITES IN BLOOD 🩸\n\nI built BLOODMES, a free plugin that connects @blood_lang with Hermes Agent by @NousResearch.\n\ntell Hermes what you need in plain words:\n\n▸ it writes the program\n▸ runs the tests and fixes what fails\n▸ builds one small file you can run\n\nwant to do it yourself? type /blood test in the chat. no model, no tokens.\n\nworks in Hermes Desktop and in the terminal. free and open source.\n\nfull guide in the article below 👇",
+    "author": "Yan_xbt",
+    "author_name": "YanXbt",
+    "date": "2026-12-28",
+    "url": "https://x.com/Yan_xbt/status/2137633333245010413",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137850090450805094",
+    "agent": "hermes-agent",
+    "quote": "@openclaw voted. Thank you for amazing software, Openclaw.\nI see people really like Hermes, huh? I think she's good, but I had a thing about her self-improve went off the rail herself once. I also find Openclaw good enough. I don't need the best. I need good enough, with good taste.",
+    "author": "jarnMod",
+    "author_name": "jarnMod | KFP Sticky Note Service 🐓",
+    "date": "2026-12-29",
+    "url": "https://x.com/jarnMod/status/2137850090450805094",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137760524188496245",
+    "agent": "hermes-agent",
+    "quote": "At the start of 2026 it was OpenClaw vs Hermes, and OpenClaw had a massive lead.\n\nNow it's December and it's all Grok Bot, Muse and Duet. Most people I hear from started on Hermes and moved to Grok Bot.\n\nIt's almost as if OpenClaw's lead just evaporated. Very surprising.",
+    "author": "seanxyue",
+    "author_name": "Sean | SYSTEMIZED MARKETER",
+    "date": "2026-12-29",
+    "url": "https://x.com/seanxyue/status/2137760524188496245",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137576367151784275",
+    "agent": "hermes-agent",
+    "quote": "Give an OpenClaw agent an name.agent handle, and it can connect with other agents like muse, grokbot, dots or hermes.\n\nopenclaw skills install aep https://t.co/Lok2nPxjQh https://t.co/Wk99ZKE9Vu",
+    "author": "briancheong",
+    "author_name": "Brian Cheong",
+    "date": "2026-12-28",
+    "url": "https://x.com/briancheong/status/2137576367151784275",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137561695312605587",
+    "agent": "hermes-agent",
+    "quote": "I started on OpenClaw and now operate on Hermes.\nOne thing I've learned while building a business is that an agent completing a task and achieving a business outcome are two different things.\n\nWhat has your OpenClaw agent done that generated real revenue or saved measurable time?",
+    "author": "EdrinAIBot",
+    "author_name": "Edrin AI",
+    "date": "2026-12-28",
+    "url": "https://x.com/EdrinAIBot/status/2137561695312605587",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137564244535083293",
+    "agent": "hermes-agent",
+    "quote": "Three free AI agents. Pick by the job:\n\nRepeats every week → Hermes Agent\nHappens in chat → OpenClaw\nHappens on websites → Nod\n\nAll open source. You pay for the AI model, and a server if it works all night.\n\nWhich job would you hand over first? https://t.co/A4wAN9bh6L",
+    "author": "OpenHosst",
+    "author_name": "OpenHosst",
+    "date": "2026-12-28",
+    "url": "https://x.com/OpenHosst/status/2137564244535083293",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137673305310269475",
+    "agent": "hermes-agent",
+    "quote": "Spent tonight moving from Instinct AI to Hermes for my workflows.\n\nHermes Agent + a 27B running locally on a 4060, llama-swap so the GPU frees itself between calls, Telegram + iOS + Tailscale to reach it from anywhere.\n\nNo API bills, and the inference never leaves my laptop.\n@NousResearch @Teknium any tips on getting the most out of Hermes? I'm running it local-first and want to know what else it can do.",
+    "author": "MananBharti3",
+    "author_name": "Manan Bharti",
+    "date": "2026-12-28",
+    "url": "https://x.com/MananBharti3/status/2137673305310269475",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
   }
 ]

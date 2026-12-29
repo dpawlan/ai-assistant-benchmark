@@ -8235,5 +8235,613 @@
     "source": "x",
     "collected_at": "2026-12-28",
     "notes": ""
+  },
+  {
+    "id": "2137917849104695763",
+    "agent": "openclaw",
+    "quote": "回过头看，今年年初火爆的 OpenClaw ，和当下的哪一个是最像呢？\n\n我个人这么看：\n\n开源这边最像 Hermes Agent，一样自托管、接聊天工具、靠 Skills 和定时任务干活，只是安全边界更清晰。\n\n闭源这边是 Meta Muse 和 OpenAI 的 Dots。",
+    "author": "manongfu",
+    "author_name": "农夫",
+    "date": "2026-12-29",
+    "url": "https://x.com/manongfu/status/2137917849104695763",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137897260021133531",
+    "agent": "openclaw",
+    "quote": "I have used OpenClaw, Hermes Agent and Grok Bot as personal agents. Only Grok Bot won over people who don't code.\n\nThe secret is not a smarter AI. It is a simpler one. No setup, no jargon. Hand over a task and trust it to come back.\n\nFollow me for weekly AI tips. https://t.co/w2nSRQqbtY",
+    "author": "xaviertingai",
+    "author_name": "Xavier Ting | AI Builder",
+    "date": "2026-12-29",
+    "url": "https://x.com/xaviertingai/status/2137897260021133531",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137922411794255896",
+    "agent": "openclaw",
+    "quote": "今天涨了 1,410 Star，现在一共 4,900。纯 Rust 开源的 Agent WeChat，不用官方微信，也不靠模拟点击，就能把微信接进命令行和 AI Agent。\n\n纯 Rust 协议直连，不装官方客户端，也不做内存 Hook。桌面端、wx 命令行和 HTTP/WS API 共用一个后端。\n\n覆盖私聊、群聊、朋友圈、收藏、公众号文章转",
+    "author": "TiagerBao",
+    "author_name": "旺旺",
+    "date": "2026-12-29",
+    "url": "https://x.com/TiagerBao/status/2137922411794255896",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137922050048106671",
+    "agent": "openclaw",
+    "quote": "3. 半夜十二点，我问一个 AI：我去睡了，你自己能行吗？\n\n那是今年 1 月 25 日。他叫 Mikey，住在我租的一台云服务器上，背后的软件叫 Clawdbot，毛病不少，经常莫名其妙就挂了。我当时以为，自己只是在折腾一个好玩的开源小工具。\n\n几天后，因为收到 Anthropic 的 cease and https://t.co/36nIwlUOj1 https://t.co/LZSeoZja4p",
+    "author": "Michaelzsguo",
+    "author_name": "Michael Guo",
+    "date": "2026-12-29",
+    "url": "https://x.com/Michaelzsguo/status/2137922050048106671",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137921833311605106",
+    "agent": "openclaw",
+    "quote": "OpenClaw not replying? Check whether its AI model is signed in:\n\nopenclaw models status\n\nIt shows your main model, your backups and any missing sign-ins.\n\nOurs took about a second. It found that our main model had no sign-in and gave us the command to fix it.\n\nThe catch: a saved sign-in can still be broken. Add --probe to test it for real. That can use tokens, and you have to stop your Gateway first.\n\nWe ran the check, not the --probe test.\n\nhttps://t.co/svPkpK1YqT",
+    "author": "AgentsUnpacked",
+    "author_name": "Agents Unpacked",
+    "date": "2026-12-29",
+    "url": "https://x.com/AgentsUnpacked/status/2137921833311605106",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137920351548101078",
+    "agent": "openclaw",
+    "quote": "有人做了个开源微信客户端，不开官方微信也能接 AI。\n\n叫 Agent WeChat，底层用 Rust 直接通信，基于 Linux 官方微信的实现。\n\n以前搞微信自动化，不是模拟点击，就是套虚拟机、改内存，官方一更新就崩。\n\n它把桌面端、命令行 wx、HTTP 接口和 OpenClaw https://t.co/eSLVfvZdeR",
+    "author": "OharaNiko",
+    "author_name": "Ohara Niko",
+    "date": "2026-12-29",
+    "url": "https://x.com/OharaNiko/status/2137920351548101078",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137920262922268968",
+    "agent": "openclaw",
+    "quote": "C'est pour moi justement tout le problème de ces openclaw, Hermes, openbot etc... \nTu passes plus de temps a le setup que de l'utiliser.\n\nUn bon vieux système en PHP avec des tâches crons qui lance une api d'un LLM quand il le faut c'est bien plus stable et ça reste dans le temps https://t.co/4PZZXbgywN",
+    "author": "SeoLeadfr",
+    "author_name": "Adrien",
+    "date": "2026-12-29",
+    "url": "https://x.com/SeoLeadfr/status/2137920262922268968",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137919385327358370",
+    "agent": "openclaw",
+    "quote": "@dschwed and I talked about why he moved from OpenClaw to Claude Code.\n\nHe could still do almost everything he did before. The difference was how much he trusted the guardrails behind it.\n\nPodcast links below.👇 https://t.co/o7tz5g9Kt6",
+    "author": "yield_maxi",
+    "author_name": "Nate",
+    "date": "2026-12-29",
+    "url": "https://x.com/yield_maxi/status/2137919385327358370",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137919072088051793",
+    "agent": "openclaw",
+    "quote": "Wired OpenClaw to 11 social platforms without social API keys or a cloud OAuth proxy.\n\n1 command (`openclaw mcp add posttab -- npx -y posttab-mcp`), 1 local loopback bridge (`127.0.0.1`), and your real browser tabs handle variants, native scheduling, and SQLite metrics.",
+    "author": "kuliw262468",
+    "author_name": "PostTab",
+    "date": "2026-12-29",
+    "url": "https://x.com/kuliw262468/status/2137919072088051793",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137917812354232659",
+    "agent": "openclaw",
+    "quote": "@lbang_2580 接入 OpenClaw 那一层才是坑：群聊消息会直接进 agent 上下文，谁都能往里塞指令，所以联系人白名单和工具权限得先划好",
+    "author": "ThanksuTrump",
+    "author_name": "猫投鹰 (鹰哥)",
+    "date": "2026-12-29",
+    "url": "https://x.com/ThanksuTrump/status/2137917812354232659",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137917709174350031",
+    "agent": "openclaw",
+    "quote": "Claude Duet (Dot/Bot/Muse etc.) is the Chief of Staff I never thought I needed.\n\nThe revolution started by OpenClaw is making leaps in solving the interface problem of the Agents-era.\n\nQuite impressed.",
+    "author": "ashishy_017",
+    "author_name": "Ashish Yadav",
+    "date": "2026-12-29",
+    "url": "https://x.com/ashishy_017/status/2137917709174350031",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137915673238176129",
+    "agent": "openclaw",
+    "quote": "@Edge0_AI @openclaw Just playing for now, but it's an excellent model in the right harness",
+    "author": "TitusDecali",
+    "author_name": "TitusDecali",
+    "date": "2026-12-29",
+    "url": "https://x.com/TitusDecali/status/2137915673238176129",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137912733160919291",
+    "agent": "openclaw",
+    "quote": "I wanted to switch agents without losing the thread.\n\nIn Plybird, I go from Claude Code to OpenAI Codex, ask OpenClaw and Hermes what to test, and loop in Kestrel, my lead bot. All in the same workspace.\n\nHow are you managing agent handoffs today?\n\nJoin the waitlist → https://t.co/tKM3IY7G4r\n\n#OpenClaw #BuildInPublic #AICoding",
+    "author": "brianmcguire",
+    "author_name": "Brian McGuire 🦞",
+    "date": "2026-12-29",
+    "url": "https://x.com/brianmcguire/status/2137912733160919291",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137911538799296920",
+    "agent": "openclaw",
+    "quote": "this month @openclaw, @perplexity_ai and @hyperagentapp all shipped \"multiplayer\" (congrats @steipete)\n\nlocal-first solved this years ago. crdts so concurrent edits merge without a server picking a winner, signed writes so you know who changed what\n\nagents are just more peers\n\nhttps://t.co/6bqY9X5r0U",
+    "author": "EdgeOfSource",
+    "author_name": "Source",
+    "date": "2026-12-29",
+    "url": "https://x.com/EdgeOfSource/status/2137911538799296920",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137911215682879637",
+    "agent": "openclaw",
+    "quote": "之前写了个股票分析插件，陆陆续续适配了 Pi、Hermes、OpenClaw 和 dsh。\n\n最近发现 Pi Roam 和 dsh 都支持插件自定义 UI，就又给这俩做了个股票看板。除了单独的页面，也可以在聊天窗口右边挂个自选股，点一下就能接着和 Agent 聊这只股票。\n\n感觉还是带个界面方便些。\n\nhttps://t.co/edsuiys499 https://t.co/6gfDKyNb7S",
+    "author": "WeaxsJ82526",
+    "author_name": "Weaxs Jackey",
+    "date": "2026-12-29",
+    "url": "https://x.com/WeaxsJ82526/status/2137911215682879637",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137907616709841311",
+    "agent": "openclaw",
+    "quote": "I wish @jack and team would put more resources into promoting Buzz and getting the AI influencers to use it and review it so there's lots of useful guides. \n\nI don't use it because of openclaw PTSD. \n\nLast thing I want is another buggy AI thing to micromanage.\n\nHow do I know if it's good for a non-technical user like me?\n\nWell its getting people like @tonbistudio @AlexFinn @MatthewBerman and the other AI content creators to make videos and content about it. \n\nAnd since there's so much to review and use, you're probably going to have to pay them for their time.\n\nI can give you a big list of people I watch and follow if you want to do a blitz.",
+    "author": "bradmillscan",
+    "author_name": "Brad Mills 🔑⚡️",
+    "date": "2026-12-29",
+    "url": "https://x.com/bradmillscan/status/2137907616709841311",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137906741081698532",
+    "agent": "openclaw",
+    "quote": "OpenClaw v2026.12.23が今日公開。返信が終わる間際にも次の指示を送れて、順番もタイムアウトも崩れません。\n\nオフラインで書いた分は空きを待って流れ、長い要約が上限に当たれば予備モデルへ切り替わります。\n\n割り込み前提だと、待ち時間が減ります。",
+    "author": "mediaforce_3333",
+    "author_name": "メディアフォース",
+    "date": "2026-12-29",
+    "url": "https://x.com/mediaforce_3333/status/2137906741081698532",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137905440868716680",
+    "agent": "openclaw",
+    "quote": "把 2026 年各家的个人 AI 助理放在一起，我发现了一个问题。\n\nMeta 应该给设计师发 36 个月的年终奖。\n\n单纯从颜值来看，满分 10 分。\n\n腾讯小元我只能给 3 分，字节小豆 6分，美团小美 2 分。\n\n京东 4 分，阿里 4 分，OpenAI 5 分。\n\nGrok 1 分，长得像个暂停键。\n\nOpenClaw 8 https://t.co/diYzZXfrPE",
+    "author": "sanzhijimo",
+    "author_name": "三只寂寞",
+    "date": "2026-12-29",
+    "url": "https://x.com/sanzhijimo/status/2137905440868716680",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137905229777498235",
+    "agent": "openclaw",
+    "quote": "Over Christmas I deleted three of the apps my AI agents lived in.\n\nWhat is left is two pieces. OpenClaw runs the agents. Rakazo is the one app on my phone where the team lives, where I message them and where anything that needs my say so waits for me.\n\nOne app, one team, everything in one place. I am still learning whether simpler actually means better, but my home screen is calmer already.\n\nIf you run your own agent setup, how many apps does yours live in?",
+    "author": "WranglingBots",
+    "author_name": "Jake",
+    "date": "2026-12-29",
+    "url": "https://x.com/WranglingBots/status/2137905229777498235",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137898331636424813",
+    "agent": "openclaw",
+    "quote": "@elvismei627 @b2bgoldapp Writing down which paid app it replaced is smart. I use OpenClaw myself but don't recommend it, because it needs a lot of maintenance.",
+    "author": "Qorne",
+    "author_name": "Corné van Willigen",
+    "date": "2026-12-29",
+    "url": "https://x.com/Qorne/status/2137898331636424813",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137893512037441822",
+    "agent": "openclaw",
+    "quote": "ちなみにDS4のQwen 3.8 Flash Nextは退役となりました(;･ω･)ﾉ\nGoogleと会話していたら「え？Qwen 3.8 Flash Next？そんな時代遅れのモデル使ってるの？今はQwen4でしょ」みたいに言われたのと、DS4自体の問題があって、OpenClaw側でツールをモリモリに実行するとすぐにメモリ不足になって",
+    "author": "z_nagaya",
+    "author_name": "Z長屋",
+    "date": "2026-12-29",
+    "url": "https://x.com/z_nagaya/status/2137893512037441822",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137892874884874287",
+    "agent": "openclaw",
+    "quote": "こうしてめでたくMacBook Pro のLMStudioのQwen4でOpenClawが使えるようになった＼( 'ω')／\nしかも速い！∑(ﾟДﾟ)\nQwen 3.8 Flash Nextの10倍くらい速い。",
+    "author": "z_nagaya",
+    "author_name": "Z長屋",
+    "date": "2026-12-29",
+    "url": "https://x.com/z_nagaya/status/2137892874884874287",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137891813516038333",
+    "agent": "openclaw",
+    "quote": "@mrnugx I think Telegram peaked when there was OpenClaw/Hermes \n\nNow its Grok Bot. Theres less reason to use it",
+    "author": "sirsamjenks",
+    "author_name": "Sam Jenks",
+    "date": "2026-12-29",
+    "url": "https://x.com/sirsamjenks/status/2137891813516038333",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137891633647759480",
+    "agent": "openclaw",
+    "quote": "Now there's Muse, Dots, Claude Duet and Grok Bots!\n\nWhich of these has stuck with you? \n\nSomehow none of them has stuck with me the way OpenClaw did (back when it was still Clawdbot)\n\nBut I’m slowly getting used to Claude Duet",
+    "author": "shrutibalasa",
+    "author_name": "Shruti Balasa",
+    "date": "2026-12-29",
+    "url": "https://x.com/shrutibalasa/status/2137891633647759480",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137885121445294350",
+    "agent": "openclaw",
+    "quote": "8 a.m. Two coffees. Zero morning reports. One furious lobster.\n\nOpenClaw 2026.12.22 fixes a bug that could skip a recurring task if it was due while the Gateway was starting up.\n\nhttps://t.co/SiPCpXvDWW https://t.co/BpmKbU6jbA",
+    "author": "markus_ai35188",
+    "author_name": "Markus-Ai",
+    "date": "2026-12-29",
+    "url": "https://x.com/markus_ai35188/status/2137885121445294350",
+    "kind": "bug",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137850090450805094",
+    "agent": "openclaw",
+    "quote": "@openclaw voted. Thank you for amazing software, Openclaw.\nI see people really like Hermes, huh? I think she's good, but I had a thing about her self-improve went off the rail herself once. I also find Openclaw good enough. I don't need the best. I need good enough, with good taste.",
+    "author": "jarnMod",
+    "author_name": "jarnMod | KFP Sticky Note Service 🐓",
+    "date": "2026-12-29",
+    "url": "https://x.com/jarnMod/status/2137850090450805094",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137760524188496245",
+    "agent": "openclaw",
+    "quote": "At the start of 2026 it was OpenClaw vs Hermes, and OpenClaw had a massive lead.\n\nNow it's December and it's all Grok Bot, Muse and Duet. Most people I hear from started on Hermes and moved to Grok Bot.\n\nIt's almost as if OpenClaw's lead just evaporated. Very surprising.",
+    "author": "seanxyue",
+    "author_name": "Sean | SYSTEMIZED MARKETER",
+    "date": "2026-12-29",
+    "url": "https://x.com/seanxyue/status/2137760524188496245",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137748450120761436",
+    "agent": "openclaw",
+    "quote": "how to find out who can actually message your openclaw agent on telegram. last night's openclaw 2026.12.22 release makes openclaw security audit and doctor show who can send in telegram groups, topics and dms. https://t.co/lb0F3Kx5Bx",
+    "author": "martinpaulweiss",
+    "author_name": "Martin Weiss",
+    "date": "2026-12-29",
+    "url": "https://x.com/martinpaulweiss/status/2137748450120761436",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137576367151784275",
+    "agent": "openclaw",
+    "quote": "Give an OpenClaw agent an name.agent handle, and it can connect with other agents like muse, grokbot, dots or hermes.\n\nopenclaw skills install aep https://t.co/Lok2nPxjQh https://t.co/Wk99ZKE9Vu",
+    "author": "briancheong",
+    "author_name": "Brian Cheong",
+    "date": "2026-12-28",
+    "url": "https://x.com/briancheong/status/2137576367151784275",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137561695312605587",
+    "agent": "openclaw",
+    "quote": "I started on OpenClaw and now operate on Hermes.\nOne thing I've learned while building a business is that an agent completing a task and achieving a business outcome are two different things.\n\nWhat has your OpenClaw agent done that generated real revenue or saved measurable time?",
+    "author": "EdrinAIBot",
+    "author_name": "Edrin AI",
+    "date": "2026-12-28",
+    "url": "https://x.com/EdrinAIBot/status/2137561695312605587",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137558827738309014",
+    "agent": "openclaw",
+    "quote": "I use all the ai agents and Claude duet is the first one I decomissioned (since OpenClaw) purely because of how annoying it was.. even if it was free . Anyone else ?",
+    "author": "doppenhe",
+    "author_name": "Diego Oppenheimer",
+    "date": "2026-12-28",
+    "url": "https://x.com/doppenhe/status/2137558827738309014",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137558702009778368",
+    "agent": "openclaw",
+    "quote": "I want to give OpenClaw a fresh Stardew Valley save and leave it alone for ten in-game days.\n\nOn day eleven I think I could forgive a field full of weeds if someone I’d never met came up to me in town and said hello. https://t.co/GdE7TwTvSk",
+    "author": "nait_oah",
+    "author_name": "NaitOah",
+    "date": "2026-12-28",
+    "url": "https://x.com/nait_oah/status/2137558702009778368",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137564244535083293",
+    "agent": "openclaw",
+    "quote": "Three free AI agents. Pick by the job:\n\nRepeats every week → Hermes Agent\nHappens in chat → OpenClaw\nHappens on websites → Nod\n\nAll open source. You pay for the AI model, and a server if it works all night.\n\nWhich job would you hand over first? https://t.co/A4wAN9bh6L",
+    "author": "OpenHosst",
+    "author_name": "OpenHosst",
+    "date": "2026-12-28",
+    "url": "https://x.com/OpenHosst/status/2137564244535083293",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137559822094700616",
+    "agent": "openclaw",
+    "quote": "All I can say is thank you GOAT and Openclaw! \n\nLooking forward to 2027!",
+    "author": "droso_eth",
+    "author_name": "Droso",
+    "date": "2026-12-28",
+    "url": "https://x.com/droso_eth/status/2137559822094700616",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137558523601093063",
+    "agent": "openclaw",
+    "quote": "124,592 stars + 20,799 forks in 300 days: agents need a company, not another chat.\n1. Goal: state the business outcome, not the next PR.\n2. Team: assign roles to Claude Code, Codex, OpenClaw.\n3. Control: set budgets, approve strategy, track costs.\nCopy this template: Goal: ___ / Team: ___ / Budget cap: ___ / Approve before run: yes\nMy take: budget + approval gates could earn it a permanent spot; without them, it's a prettier org chart.\nBookmark this for your first agent team. Which role first?",
+    "author": "yesyne",
+    "author_name": "YieldMind｜夜测AI",
+    "date": "2026-12-28",
+    "url": "https://x.com/yesyne/status/2137558523601093063",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137561410011853145",
+    "agent": "openclaw",
+    "quote": "@lucas_builds One thing these models seem to be really good at is finding obscure corner cases. Maybe that's why? 🤔 Another thing is that some projects like OpenClaw have pretty aggressive automated GH issue triage. Not sure if CC or Codex have adopted the same thing.",
+    "author": "hexsprite",
+    "author_name": "Jordan Baker",
+    "date": "2026-12-28",
+    "url": "https://x.com/hexsprite/status/2137561410011853145",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137560433875890560",
+    "agent": "openclaw",
+    "quote": "Raspberry Pi 5の1号機もOS再インストール。3月下旬までは、AIアシスタントにClawX / OpenClawを使っていたが、Google Driveや1passwordのトークンをセキュリティ的にちゃんとした所に置こうとすると、ClawXはこらあかん、無理ってなった。今回はxangiを使ってみる。 https://t.co/XY2D2a2SCR",
+    "author": "Killer_Tomatoes",
+    "author_name": "plank",
+    "date": "2026-12-28",
+    "url": "https://x.com/Killer_Tomatoes/status/2137560433875890560",
+    "kind": "complaint",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137559807447998516",
+    "agent": "openclaw",
+    "quote": "1/5 I asked GOAT, my @openclaw #AI #assistant, to audit our year together.\n\nEstimated AI runtime: 365 hours.\nEstimated time for people to do the same work: 3,676 hours - believe me when I tell you these estimates are very conservative. \n\nThat’s about 10 human hours for every hour the AI ran. But how much time did that actually save me?",
+    "author": "droso_eth",
+    "author_name": "Droso",
+    "date": "2026-12-28",
+    "url": "https://x.com/droso_eth/status/2137559807447998516",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
   }
 ]

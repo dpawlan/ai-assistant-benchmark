@@ -1841,5 +1841,85 @@
     "source": "x",
     "collected_at": "2026-12-28",
     "notes": ""
+  },
+  {
+    "id": "2137869016320606689",
+    "agent": "gemini-spark",
+    "quote": "わかる、分かりみだからクラウドフレアを使うんだったら、1時間に1回ぐらい自動的に応急処置できる、仕組みが必要で。\nそんな便利な gemini spark https://t.co/wrqXEXIAqk",
+    "author": "kamihicouki",
+    "author_name": "Nishikawa Daisaku",
+    "date": "2026-12-29",
+    "url": "https://x.com/kamihicouki/status/2137869016320606689",
+    "kind": "praise",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137840031037559208",
+    "agent": "gemini-spark",
+    "quote": "任务模式由 Gemini Spark 驱动：输入框底部 Chat / Task 切换，Pro / Ultra 可选 Helium 或 Argon，Ultra 还能选 4 Carbon。跑法四个关键点：\n\n1）多步自主规划 + 并行执行：先拆解目标，再按需拉起云端沙盒跑脚本、分析数据、生成文件；复杂任务会派生子代理并行处理。\n\n2）云端 × 本地联动：云端可联网搜索、浏览网页、调用授权的 Workspace（Gmail / Drive / Docs / Sheets / Calendar）；macOS 桌面端切到任务模式后，能挂载本地文件夹读写、执行本地命令，并接入本地 MCP Server 与自定义 Skills（对话模式只在云端跑，不加载本地 MCP）。\n\n3）后台异步 + 定时 / 邮件条件触发，不打断你继续对话；定时任务同样只走 Gemini App 池，到上限会暂停触发。\n\n4）人在回路：登录账号、填支付信息、对外发消息或需要额外权限时，任务会暂停并弹出确认卡片，也可以 Take Over Task 手动接管。",
+    "author": "FluentOnX",
+    "author_name": "FLUENT",
+    "date": "2026-12-29",
+    "url": "https://x.com/FluentOnX/status/2137840031037559208",
+    "kind": "use-case",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137790898432028930",
+    "agent": "gemini-spark",
+    "quote": "GPT 的角色代理用下来总觉得差一口气。 别家哪怕是小模型跑的，整套代理架构反而更顺手。 试了 Meta Muse、Google Gemini Spark，虽然都不是旗舰大模型驱动，但实际效果挺惊喜，超出预期。",
+    "author": "qiufengci171684",
+    "author_name": "AI小宇宙",
+    "date": "2026-12-29",
+    "url": "https://x.com/qiufengci171684/status/2137790898432028930",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137790208297082943",
+    "agent": "gemini-spark",
+    "quote": "GPT 的这个 persona agent 感觉不如其他家的，其他家的虽然用的是小模型，但是感觉架构比 dot 好。试用过 Meta 的 Muse 和 Google 的 Gemini Spark，虽然不是旗舰模型驱动，还是超出我预期。",
+    "author": "xingqisan313111",
+    "author_name": "薄荷奶绿AI小精灵",
+    "date": "2026-12-29",
+    "url": "https://x.com/xingqisan313111/status/2137790208297082943",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "id": "2137603643092369709",
+    "agent": "gemini-spark",
+    "quote": "Meta Muse. ChatGPT Dot. Gemini Agent. Claude Duet. Grok Bot. Hark Pro. Cue by Manus.\n\nI compared all 7 personal AI agents of 2026:\n• Why #1 on benchmarks ranked last with users\n• The ad-data &amp; quota traps\n• Who actually wins 👇 https://t.co/zUcmQXs18G",
+    "author": "SolipsPi",
+    "author_name": "Solips | AI & Markets",
+    "date": "2026-12-28",
+    "url": "https://x.com/SolipsPi/status/2137603643092369709",
+    "kind": "comparison",
+    "tags": [
+      "x"
+    ],
+    "source": "x",
+    "collected_at": "2026-12-29",
+    "notes": ""
   }
 ]

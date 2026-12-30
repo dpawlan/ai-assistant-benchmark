@@ -534,3 +534,10 @@ _Updated 2026-12-29 vault scan (+9 rows)._
 - Comparisons: delegation-first with Town/Muse; one Hermes+local-27B migration off Instinct; light praise for scientist WhatsApp demos.
 
 **Feedback rows:** 438 (as of 2026-12-29)
+
+_Updated 2026-12-30 vault scan (+1 rows)._
+
+**New this scan:**
+- Complaint/pushback thread: rejecting blanket “AI agent is bad” framing aimed at Instinct.
+
+**Feedback rows:** 439 (as of 2026-12-30)

@@ -770,3 +770,13 @@ _Updated 2026-12-29 vault scan (+48 rows)._
 - Comparisons: OpenClaw’s open-source heir; non-coder preference for Grok Bot; Claude-tax / Declaude memes.
 
 **Feedback rows:** 843 (as of 2026-12-29)
+
+_Updated 2026-12-30 vault scan (+100 rows)._
+
+**New this scan:**
+- Use cases dominate: Hermes Wrapped rap videos; NetBird on-the-go without open ports; Iowa custodian shipping 7 official plugins; Goofy Tiger on-device monetization; local stacks and builder catalogs.
+- Praise for open-source builder momentum, context-trimming tests, Hermes+GPT-6.3 Astra “closest to AGI,” and custom Hermes companion apps.
+- Light complaints: Opus regressing after app updates; Hermes Plus ($20) limits too tight for agentic work.
+- Comparisons with Muse/Grok Bot/ECC/AutoGPT; Hong Kong model-access workarounds; Hermes as lesson-builder vs daily tool.
+
+**Feedback rows:** 943 (as of 2026-12-30)

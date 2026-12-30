@@ -634,3 +634,13 @@ _Updated 2026-12-29 vault scan (+38 rows)._
 - Comparisons: Hermes as open-source heir; Grok Bot winning non-coders; Claude Code guardrail trust moves.
 
 **Feedback rows:** 529 (as of 2026-12-29)
+
+_Updated 2026-12-30 vault scan (+48 rows)._
+
+**New this scan:**
+- Use cases: Agent WeChat Rust bridges; A-share research skills with mandatory backtests; Hatcher GitHub morning digests; Sirao/Oniria agent products.
+- Praise: named agents that always attach links; walk-and-talk idea bouncing; January open-source blow-up origin stories; more family time since early-2026 OpenClaw.
+- Complaints/bugs: open-source ≠ safe; founder-block drama; slow/retarded framing; Contabo VPS Polymarket losses; unsent-message retry delivering stale notes for 3h.
+- Comparisons: still-running OpenClaw fleets vs Hermes convenience; OC better-but-harder; WhatsApp lane in six-agent job splits.
+
+**Feedback rows:** 577 (as of 2026-12-30)

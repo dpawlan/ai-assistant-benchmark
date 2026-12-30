@@ -978,3 +978,13 @@ _Updated 2026-12-29 vault scan (+89 rows)._
 - Comparisons: delegation-first (Town/Instinct/Muse) vs team bots; Telegram peaking on OpenClaw/Hermes then Grok Bot; bake-offs with Dots/Gemini Tasks.
 
 **Feedback rows:** 2335 (as of 2026-12-29)
+
+_Updated 2026-12-30 vault scan (+94 rows)._
+
+**New this scan:**
+- Use cases: marketplace haggle bots (Facebook/eBay/Vinted); family multi-bot collaboration asks; long agent-team architecture threads; field/attitude handoff beyond chat logs.
+- Praise: 76-year-old mother tech-support bots; Bible-study time wins; Brazil Portuguese phone-call asks; post-SpaceXAI acquisition “power-up” love.
+- Complaints: frequent app redesign churn; Ultra usage still careful; “Grokbot ruined real-user signal” notes.
+- Comparisons: Grok Bot product shape for Dots; Muse for general tasks; Hermes/Muse personal-agent field.
+
+**Feedback rows:** 2429 (as of 2026-12-30)

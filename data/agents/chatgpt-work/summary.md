@@ -415,3 +415,13 @@ _Updated 2026-12-29 vault scan (+30 rows)._
 - Complaints: free/Go engagement near zero; paid Dots still needing a human assistant; Plus paywall surprises; one praise for Astra 6.3 medium limits.
 
 **Feedback rows:** 346 (as of 2026-12-29)
+
+_Updated 2026-12-30 vault scan (+46 rows)._
+
+**New this scan:**
+- Use cases: custom ops dashboards stitching accounting/sales/inbox; RAW develop via Dots; Codex video→game pipelines; Excel+Work demo videos with FFmpeg.
+- Praise for Dots marketing pipelines, monorepo Dot/Claude Code splits, and e-commerce dashboards built by new coders.
+- Bugs/complaints: macOS UI churn; credit burn; Codex blast radius on codebases; messy long-term project org; persistent caching / endless permissions / Work↔Codex switch gaps.
+- Comparisons: Dots as “Grok Bot with GPT models”; Grok Bot product vs Dots/Muse replay quality; Claude Duet / Dots / Grok Bot hardware asks.
+
+**Feedback rows:** 392 (as of 2026-12-30)

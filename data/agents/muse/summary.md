@@ -857,3 +857,13 @@ _Updated 2026-12-29 vault scan (+40 rows)._
 - Praise for finishing instructed work; complaints calling free Muse “4/10” and hard free-tier pairing reality checks.
 
 **Feedback rows:** 897 (as of 2026-12-29)
+
+_Updated 2026-12-30 vault scan (+52 rows)._
+
+**New this scan:**
+- Use cases: Apple Health walking dashboards; January target split ownership; Kroger high-protein sale shopping; CarPlay hands-free Muse.
+- Praise as free parallel to Grok Bot and preferred over Claude Duet; brand-deal email fraud catches.
+- Complaints: weak guardrails / safety concerns; $2 human-verify “thiefry”; WhatsApp popup fatigue; Muse needing another AI to debug itself.
+- Comparisons: after a full $30 Grok Bot month, Dots/Muse value; laundry-machine time liberation with Dots/Grok Bot; Muse Spark vs Wonder model notes.
+
+**Feedback rows:** 949 (as of 2026-12-30)

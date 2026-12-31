@@ -780,3 +780,13 @@ _Updated 2026-12-30 vault scan (+100 rows)._
 - Comparisons with Muse/Grok Bot/ECC/AutoGPT; Hong Kong model-access workarounds; Hermes as lesson-builder vs daily tool.
 
 **Feedback rows:** 943 (as of 2026-12-30)
+
+_Updated 2026-12-31 vault scan (+117 rows)._
+
+**New this scan:**
+- Use cases: official app↔VPS Cloudflare tunnel; 1.1.2 file-version restore; Slack morning briefs on own server; PDF editor surprise; Obsidian/Grok second-brain 7am wiki; `hermes verify`; homelab log watch; podcast edit handoff; Invox portfolio.
+- Praise: merged community fix; TinyASR default local STT; Blood rebuild (43k files→1); 16GB RAM now usable; self-improvement notes; Android/iOS apps; Gitea pairing.
+- Complaints/bugs: Google Workspace MCP cutoff before Feb 1 2027; Plus usage gone in 1–2 hours; dashboard command-injection bug (fixed); desktop browser popup sign-in dead end; porn-block lockout.
+- Comparisons: OpenClaw return after Hermes trial; model-flexibility vs Grok Bot; token-cost harness bake-off; Paseo+Pi preferred; Muse daily / Hermes PC split.
+
+**Feedback rows:** 1060 (as of 2026-12-31)

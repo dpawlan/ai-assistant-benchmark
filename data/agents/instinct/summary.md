@@ -541,3 +541,12 @@ _Updated 2026-12-30 vault scan (+1 rows)._
 - Complaint/pushback thread: rejecting blanket “AI agent is bad” framing aimed at Instinct.
 
 **Feedback rows:** 439 (as of 2026-12-30)
+
+_Updated 2026-12-31 vault scan (+8 rows)._
+
+**New this scan:**
+- Use cases: one-line Instinct site ad from an AI video editor; “meat proxying” between agents.
+- Bugs/complaints: flight booking moved without asking; morning outage messages; more mistakes after an impressive start.
+- Comparisons: Muse explains its build while Instinct refuses; AapkaKaju called faster than other personal agents.
+
+**Feedback rows:** 447 (as of 2026-12-31)

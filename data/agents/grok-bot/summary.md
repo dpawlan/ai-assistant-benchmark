@@ -988,3 +988,13 @@ _Updated 2026-12-30 vault scan (+94 rows)._
 - Comparisons: Grok Bot product shape for Dots; Muse for general tasks; Hermes/Muse personal-agent field.
 
 **Feedback rows:** 2429 (as of 2026-12-30)
+
+_Updated 2026-12-31 vault scan (+143 rows)._
+
+**New this scan:**
+- Use cases: silence-cut video edits; Drive Docs living briefs; 9am news routines; iMessage group restaurant polls; X-account ops with human review; Robinhood/agentic trading; sourced research teams; law-firm intake confidence gates; WhatsApp/T3 MCP connectors.
+- Praise: follower/bot cleanup; Verizon repair booking vs a fake “resolved”; $5K car-deal catch; bill cuts ($1,300/year, internet $64.99→$19.99); first App Store app from a non-coder; tap-to-approve buttons.
+- Complaints/bugs: unsolicited DMs that cannot be deleted; weekly usage burn (50% in a day); phone-only limit upgrades; bookkeeper bot “dumber”; pinned pages missing; group-chat image history.
+- Comparisons: Dots usage vs Grok Bot limits; Muse vs Grok Bot 3-strike switch; Hermes model flexibility vs Grok Bot defaults; Mac computer-use 1.17.0 vs OpenClaw.
+
+**Feedback rows:** 2572 (as of 2026-12-31)

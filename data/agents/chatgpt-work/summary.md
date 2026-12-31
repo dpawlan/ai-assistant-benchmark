@@ -425,3 +425,13 @@ _Updated 2026-12-30 vault scan (+46 rows)._
 - Comparisons: Dots as “Grok Bot with GPT models”; Grok Bot product vs Dots/Muse replay quality; Claude Duet / Dots / Grok Bot hardware asks.
 
 **Feedback rows:** 392 (as of 2026-12-30)
+
+_Updated 2026-12-31 vault scan (+28 rows)._
+
+**New this scan:**
+- Bugs: Work “Processing” stalled 31+ minutes; chats inaccessible; “Noise relay stream reset” / Work down for hours.
+- Complaints: long research jobs filling context then going read-only; phone cannot open apps/settings; token burn after the Work merge.
+- Use cases: Astra video+audio in Codex/Work; 3D rain-alley cat clips; image-faithful Dots generation; founder Dots with email/computer/tools.
+- Comparisons/praise: Dots vs Grok Bot usage; Duet vs Dots month-long life management; Dots team-of-agents vs Grok Bot; unlimited Dots usage notes; Fitness Wrapped from food/WHOOP logs.
+
+**Feedback rows:** 420 (as of 2026-12-31)

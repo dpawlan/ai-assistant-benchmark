@@ -867,3 +867,13 @@ _Updated 2026-12-30 vault scan (+52 rows)._
 - Comparisons: after a full $30 Grok Bot month, Dots/Muse value; laundry-machine time liberation with Dots/Grok Bot; Muse Spark vs Wonder model notes.
 
 **Feedback rows:** 949 (as of 2026-12-30)
+
+_Updated 2026-12-31 vault scan (+59 rows)._
+
+**New this scan:**
+- Use cases: 4-koma comic system for Muse; New Year cards; Hinglish spoken daily plans; saved-post sorting; quota-approval gates; Drive docs shared with Grok; Muse→Hermes Telegram control; Apple Watch cycling dashboards.
+- Praise: generous free plan; holiday bookings; clipping workflows; cute mascot/voice; year-end “AI king” notes.
+- Complaints/bugs: Facebook activity-pattern changes without warning; Nigeria region lock; muse_prep.py default model missing; OpenClaw restart vs holding off on Muse.
+- Comparisons: Muse vs Grok Bot/Dots/Duet pick-one polls; Instinct refuses to explain itself; Muse 3-strike switch to Grok Bot; harness split (Muse daily / Hermes PC / ChatGPT coding).
+
+**Feedback rows:** 1008 (as of 2026-12-31)

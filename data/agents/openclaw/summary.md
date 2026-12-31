@@ -644,3 +644,13 @@ _Updated 2026-12-30 vault scan (+48 rows)._
 - Comparisons: still-running OpenClaw fleets vs Hermes convenience; OC better-but-harder; WhatsApp lane in six-agent job splits.
 
 **Feedback rows:** 577 (as of 2026-12-30)
+
+_Updated 2026-12-31 vault scan (+38 rows)._
+
+**New this scan:**
+- Use cases: Tailscale home access with local history; local Qwen tax-receipt ZIPs; ops offload agent “walter”; TRON token-billed runs; Oya safe-browser next step.
+- Praise: 2026 as the OpenClaw year; v2026.12.25 gateway restart keeps answers; rollback/knowledge-base restore/plugin review; 200–650x Ghidra-speed factory; year-end still shipping.
+- Bugs/complaints: OpenRouter embedding redact silently broke; year-end comms error restart; January hype vs late-year star growth.
+- Comparisons: still most plugin/options depth; Grok Bot proactive VM vs OpenClaw; Muse taking daily-driver share; harness token-cost bake-off; Paperclip as “AI company” vs OpenClaw employee.
+
+**Feedback rows:** 615 (as of 2026-12-31)
